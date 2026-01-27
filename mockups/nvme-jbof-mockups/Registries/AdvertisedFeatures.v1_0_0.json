@@ -10,8 +10,8 @@
         {
             "FeatureName": "SNIA.Swordfish.PCIeJBOF",
             "Description": "Supports the PCIe JBOF Feature set.",
-            "Version": "1.1.0",
-            "CorrespondingProfileDefinition": "SwordfishPCIeJBOF.v1_1_0.json"
+            "Version": "1.2.0",
+            "CorrespondingProfileDefinition": "SwordfishPCIeJBOF.v1_2_0.json"
         }
     ]
 }

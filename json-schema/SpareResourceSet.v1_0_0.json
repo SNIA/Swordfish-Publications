@@ -138,7 +138,7 @@
                 },
                 "TimeToProvision": {
                     "description": "Amount of time needed to make an on-hand resource available as a spare.",
-                    "longDescription": "Amount of time  needed to make an on-hand resource available as a spare.",
+                    "longDescription": "Amount of time needed to make an on-hand resource available as a spare.",
                     "pattern": "^P(\\d+D)?(T(\\d+H)?(\\d+M)?(\\d+(.\\d+)?S)?)?$",
                     "readonly": false,
                     "type": [
@@ -148,7 +148,7 @@
                 },
                 "TimeToReplenish": {
                     "description": "Amount of time needed to get more on-hand resources.",
-                    "longDescription": "Amount of time to needed replenish consumed on-hand resources.",
+                    "longDescription": "Amount of time needed to replenish consumed on-hand resources.",
                     "pattern": "^P(\\d+D)?(T(\\d+H)?(\\d+M)?(\\d+(.\\d+)?S)?)?$",
                     "readonly": false,
                     "type": [

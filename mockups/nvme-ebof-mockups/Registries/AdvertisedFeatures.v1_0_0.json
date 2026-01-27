@@ -10,8 +10,8 @@
         {
             "FeatureName": "SNIA.Swordfish.NVMeEBOF",
             "Description": "Supports the NVMe EBOF Feature set.",
-            "Version": "1.1.0",
-            "CorrespondingProfileDefinition": "SwordfishNVMeEBOF.v1_1_0.json"
+            "Version": "1.2.0",
+            "CorrespondingProfileDefinition": "SwordfishNVMeEBOF.v1_2_0.json"
         }
     ]
 }

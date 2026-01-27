@@ -34,6 +34,17 @@
                 "@odata.id": "/redfish/v1/Chassis/StorageChassis1"
             }
         ],
+        "ManagerForServers": [
+            {
+                "@odata.id": "/redfish/v1/Systems/2/Storage/HBA"
+            },
+            {
+                "@odata.id": "/redfish/v1/Systems/556ST22255E/Storage/1"
+            },
+            {
+                "@odata.id": "/redfish/v1/Systems/Complex/Storage/HBA1"
+            }
+        ],
         "Oem": {}
     },
     "Actions": {

@@ -16,8 +16,8 @@
         {
             "FeatureName": "SNIA.Swordfish.NVMeDriveAdvancedFeatures",
             "Description": "Supports Advanced Features functionality for NVMe Drives.",
-            "Version": "1.1.0",
-            "CorrespondingProfileDefinition": "SwordfishNVMeDriveAdvancedFeatures.v1_1_0.json"
+            "Version": "1.1.1",
+            "CorrespondingProfileDefinition": "SwordfishNVMeDriveAdvancedFeatures.v1_1_1.json"
         }
     ]
 }

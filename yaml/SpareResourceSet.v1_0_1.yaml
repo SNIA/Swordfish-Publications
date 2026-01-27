@@ -126,7 +126,7 @@ components:
           pattern: ^P(\d+D)?(T(\d+H)?(\d+M)?(\d+(.\d+)?S)?)?$
           readOnly: false
           type: string
-          x-longDescription: Amount of time  needed to make an on-hand resource available
+          x-longDescription: Amount of time needed to make an on-hand resource available
             as a spare.
         TimeToReplenish:
           description: Amount of time needed to get more on-hand resources.
@@ -134,7 +134,7 @@ components:
           pattern: ^P(\d+D)?(T(\d+H)?(\d+M)?(\d+(.\d+)?S)?)?$
           readOnly: false
           type: string
-          x-longDescription: Amount of time to needed replenish consumed on-hand resources.
+          x-longDescription: Amount of time needed to replenish consumed on-hand resources.
       required:
       - '@odata.id'
       - '@odata.type'

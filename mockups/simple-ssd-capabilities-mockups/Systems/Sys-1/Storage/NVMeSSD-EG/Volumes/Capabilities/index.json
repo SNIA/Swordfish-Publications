@@ -17,14 +17,26 @@
             {
                 "LBAFormatType": "LBAFormat0",
                 "RelativePerformance": "Best",
-                "LBADataSizeBytes": 512,
+                "LBADataSizeBytes": 4096,
                 "LBAMetadataSizeBytes": 0
             },
             {
                 "LBAFormatType": "LBAFormat1",
                 "RelativePerformance": "Better",
                 "LBADataSizeBytes": 1024,
-                "LBAMetadataSizeBytes": 1024
+                "LBAMetadataSizeBytes": 0
+            },
+            {
+                "LBAFormatType": "LBAFormat2",
+                "RelativePerformance": "Better",
+                "LBADataSizeBytes": 512,
+                "LBAMetadataSizeBytes": 0
+            },
+            {
+                "LBAFormatType": "LBAFormat3",
+                "RelativePerformance": "Good",
+                "LBADataSizeBytes": 512,
+                "LBAMetadataSizeBytes": 512
             }
         ]
     },

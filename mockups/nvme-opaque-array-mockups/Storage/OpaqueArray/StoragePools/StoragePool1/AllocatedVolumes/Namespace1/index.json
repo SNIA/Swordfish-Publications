@@ -49,8 +49,12 @@
             "SupportsNGUIDReuse": false,
             "SupportsIOPerformanceHints": false
         },
-        "NumberLBAFormats": 0,
-        "FormattedLBASize": "LBAFormat0Support",
+        "LBAFormat": {
+            "LBAFormatType": "LBAFormat0",
+            "RelativePerformance": "Best",
+            "LBADataSizeBytes": 4096,
+            "LBAMetadataSizeBytes": 0
+        },
         "MetadataTransferredAtEndOfDataLBA": false,
         "NVMeVersion": "1.4",
         "IsShareable": false
