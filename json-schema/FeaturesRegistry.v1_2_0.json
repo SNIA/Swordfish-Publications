@@ -83,7 +83,7 @@
                 "Resources": {
                     "description": "An array of resources in the service containing the set that are related to support for the specified feature.",
                     "items": {
-                        "type": "string"
+                        "$ref": "http://redfish.dmtf.org/schemas/v1/Resource.json#/definitions/Resource"
                     },
                     "longDescription": "The value shall contain an array of resources in the service containing the set that are related to support for the specified feature. For globally applied features, implementations should not implement the `Resources` property for the specified feature.",
                     "readonly": true,

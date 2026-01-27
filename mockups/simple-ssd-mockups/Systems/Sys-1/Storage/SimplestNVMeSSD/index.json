@@ -9,7 +9,7 @@
         "HealthRollup": "OK"
     },
     "ConfigurationLock": "Partial",
-    "TargetConfigurationLockLevel": "Standard",
+    "TargetConfigurationLockLevel": "Baseline",
     "NVMeSubsystemProperties": {
         "ConfigurationLockState": {
             "FirmwareCommit": "Unlocked",

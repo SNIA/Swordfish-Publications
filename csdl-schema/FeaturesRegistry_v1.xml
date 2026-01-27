@@ -230,15 +230,19 @@
           <Annotation Term="OData.LongDescription" String="The value shall define a profile definition that contains the named profile declaration."/>
         </Property>
 
-        <NavigationProperty Name="Resources" Type="Collection(Edm.String)">
+        <NavigationProperty Name="Resources" Type="Collection(Resource.Resource)">
           <Annotation Term="OData.Permissions" EnumMember="OData.Permission/Read"/>
           <Annotation Term="OData.Description" String="An array of resources in the service containing the set that are related to support for the specified feature."/>
           <Annotation Term="OData.LongDescription" String="The value shall contain an array of resources in the service containing the set that are related to support for the specified feature. For globally applied features, implementations should not implement the `Resources` property for the specified feature."/>
 
         </NavigationProperty>
       </ComplexType>
+    </Schema>
 
-
+    <Schema xmlns="http://docs.oasis-open.org/odata/ns/edm" Namespace="FeaturesRegistry.v1_2_1">
+      <Annotation Term="Redfish.OwningEntity" String="SNIA"/>
+      <Annotation Term="OData.Description" String="This version was added to correct the type of the 'Resources' collection."/>
+      <EntityType Name="FeaturesRegistry" BaseType="FeaturesRegistry.v1_2_0.FeaturesRegistry"/>
     </Schema>
 
   </edmx:DataServices>

@@ -47,7 +47,7 @@ components:
           description: An array of resources in the service containing the set that
             are related to support for the specified feature.
           items:
-            type: string
+            $ref: http://redfish.dmtf.org/schemas/v1/odata-v4.yaml#/components/schemas/odata-v4_idRef
           readOnly: true
           type: array
           x-longDescription: The value shall contain an array of resources in the
@@ -103,7 +103,7 @@ components:
           oneOf:
           - $ref: http://redfish.dmtf.org/schemas/v1/Resource.yaml#/components/schemas/Resource_Description
           - enum:
-            - 'null'
+            - null
           readOnly: true
         FeatureMappings:
           description: The pattern property indicates that a free-form string is the

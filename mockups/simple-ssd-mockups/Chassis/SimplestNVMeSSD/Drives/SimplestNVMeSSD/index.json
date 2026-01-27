@@ -15,7 +15,7 @@
         }
     ],
     "ConfigurationLock": "Partial",
-    "TargetConfigurationLockLevel": "Standard",
+    "TargetConfigurationLockLevel": "Baseline",
     "NVMe": {
         "ConfigurationLockState": {
             "FirmwareCommit": "Unlocked",
