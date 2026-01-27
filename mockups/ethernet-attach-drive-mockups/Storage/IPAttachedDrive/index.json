@@ -1,5 +1,5 @@
 {
-    "@odata.type": "#Storage.v1_13_0.Storage",
+    "@odata.type": "#Storage.v1_16_0.Storage",
     "Id": "1",
     "Name": "NVMe IP Attached Drive Configuration",
     "Description": "An NVM Express Subsystem is an NVMe device that contains one or more NVM Express controllers and may contain one or more namespaces.",
@@ -14,6 +14,10 @@
             "DurableName": "nqn.2014-08.org.nvmexpress:uuid:6c5fe566-10e6-4fb6-aad4-8b4159f50245"
         }
     ],
+    "NVMeSubsystemProperties": {
+        "MaxNamespacesSupported": 2,
+        "SharedNamespaceControllerAttachmentSupported": true
+    },
     "Controllers": {
         "@odata.id": "/redfish/v1/Storage/IPAttachedDrive/Controllers"
     },
@@ -33,5 +37,5 @@
         ]
     },
     "@odata.id": "/redfish/v1/Storage/IPAttachedDrive",
-    "@Redfish.Copyright": "Copyright 2015-2023 SNIA. All rights reserved."
+    "@Redfish.Copyright": "Copyright 2015-2024 SNIA. All rights reserved."
 }
