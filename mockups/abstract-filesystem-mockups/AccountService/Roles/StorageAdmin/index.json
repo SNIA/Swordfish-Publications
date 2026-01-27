@@ -1,0 +1,18 @@
+{
+    "@odata.type": "#Role.v1_1_0.Role",
+    "Id": "Storage Administrator",
+    "Name": "User Role",
+    "Description": "Storage Admin User Role",
+    "IsPredefined": true,
+    "AssignedPrivileges": [
+        "Login",
+        "ConfigureSelf",
+        "AdministrateStorage"
+    ],
+    "OemPrivileges": [
+        "OemClearLog",
+        "OemPowerControl"
+    ],
+    "@odata.id": "/redfish/v1/AccountService/Roles/StorageAdmin",
+    "@Redfish.Copyright": "Copyright 2015-2025 SNIA. All rights reserved."
+}

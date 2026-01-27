@@ -12,34 +12,38 @@
     "SwordfishDiscovery": {
       "Repository": "https://redfish.dmtf.org/profiles/swordfish",
       "MinVersion": "1.1.4",
-      "ConditionalRequirements": [{
-        "Purpose": "Either SwordfishDiscovery or SwordfishCoSDiscovery must be supported.",
-        "CompareProfile": "CoSDiscovery",
-        "CompareType": "Absent",
-        "ReadRequirement": "Mandatory"
-      }]
+      "ConditionalRequirements": [
+        {
+          "Purpose": "Either SwordfishDiscovery or SwordfishCoSDiscovery must be supported.",
+          "CompareProfile": "CoSDiscovery",
+          "CompareType": "Absent",
+          "ReadRequirement": "Mandatory"
+        }
+      ]
     },
     "CoSDiscovery": {
       "Repository": "https://redfish.dmtf.org/profiles/swordfish",
       "MinVersion": "1.1.4",
-      "ConditionalRequirements": [{
-        "Purpose": "Either SwordfishDiscovery or SwordfishCoSDiscovery must be supported.",
-        "CompareProfile": "SwordfishDiscovery",
-        "CompareType": "Absent",
-        "ReadRequirement": "Mandatory"
-      }]
+      "ConditionalRequirements": [
+        {
+          "Purpose": "Either SwordfishDiscovery or SwordfishCoSDiscovery must be supported.",
+          "CompareProfile": "SwordfishDiscovery",
+          "CompareType": "Absent",
+          "ReadRequirement": "Mandatory"
+        }
+      ]
     }
   },
   "Registries": {
     "Features": {
-      "MinVersion": "1.7.0",
+      "MinVersion": "1.8.0",
       "Repository": "https://redfish.dmtf.org/registries/swordfish/v1",
       "SupportedFeatures": {
         "SNIA.Swordfish.EventNotification": {}
       }
     },
     "Base": {
-      "MinVersion": "1.4.0",
+      "MinVersion": "1.21.1",
       "Repository": "https://redfish.dmtf.org/registries/v1",
       "Messages": {
         "ResourceTypeIncompatible": {
@@ -48,7 +52,7 @@
       }
     },
     "ResourceEvent": {
-      "MinVersion": "1.2.0",
+      "MinVersion": "1.4.3",
       "Repository": "https://redfish.dmtf.org/registries/v1",
       "Messages": {
         "ResourceCreated": {
@@ -84,11 +88,32 @@
         "ResourceStatusChangedCritical": {
           "Purpose": "The ResourceStatusChangedCritical event shall be sent when the Status.State has changed and the Status.Health of the resource is Critical. The value of the State is reported in the Event message. This shall apply to all instantiated resources that implements Status.State."
         },
+        "ResourceStateChanged": {
+          "Purpose": "The ResourceStateChanged event shall be sent when the value of the State property of a resource has changed."
+        },
+        "ResourcePoweredOn": {
+          "Purpose": "The ResourcePoweredOn event shall be sent when the value of the PowerState property of a resource has changed to `On`."
+        },
+        "ResourcePoweringOn": {
+          "Purpose": "The ResourcePoweringOn event shall be sent when the value of the PowerState property of a resource has changed to `PoweringOn`.  This event should not be used if the PowerState transition to `On` will occur immediately."
+        },
+        "ResourcePoweredOff": {
+          "Purpose": "The ResourcePoweredOff event shall be sent when the value of the PowerState property of a resource has changed to `Off`."
+        },
+        "ResourcePoweringOff": {
+          "LongDescription": "The ResourcePaused event shall be sent when the value of the PowerState property of a resource has changed to `PoweringOff`.  This message should not be used if the PowerState transition to `Off` will occur immediately."
+        },
+        "ResourcePaused": {
+          "Purpose": "The ResourcePaused event shall be sent when the value of the PowerState property of a resource has changed to `Paused`."
+        },
         "URIForResourceChanged": {
           "Purpose": "The URIForResourceChanged event shall be sent when the URI for the model resource has changed. Examples for this would be physical component replacement or redistribution."
         },
         "ResourceChanged": {
           "Purpose": "The ResourceChanged event shall be sent when one or more properties of a resource have changed.  This shall not be used whenever there is another event message for that specific change, such as only the state has changed. If multiple resource properties have changed, the event notification should be grouped together whenever possible. This should not be sent for changes related to fine-grained volatile values (eg., capacity, power, temperature). In the case of threshold crossings, other mechanisms should be employed, such as logging or threshold triggers."
+        },
+        "PropertyValueModifiedByClient": {
+          "Purpose": "This message shall indicate that the value of a property was modified by a client.  For example, 'LowSpaceWarningThresholdPercents' property was assigned the value `70` by a client."
         },
         "ResourceVersionIncompatible": {
           "Purpose": "The ResourceVersionIncompatible event shall be sent when an incompatible version of software has been detected. This corresponds to schema that have a 'Version' or 'Revision' property, generally presenting either firmware or software version information. As there are no schema properties that specifically reflect compatibility, this may be mapped to OEM properties or device-specific events, until standard properties are defined."
@@ -98,6 +123,63 @@
         },
         "ResourceSelfTestCompleted": {
           "Purpose": "The ResourceSelfTestCompleted event shall be sent when a self-test has completed. As there are no schema properties that reflect self-test controls, these may be mapped to OEM properties or device-specific events, until standard properties are defined."
+        },
+        "TestMessage": {
+          "Purpose": "The TestMessage event shall be sent to indicate a test of an event delivery mechanism, such as the creation of a LogEntry resource or an event transmission."
+        }
+      }
+    },
+    "License": {
+      "MinVersion": "1.0.4",
+      "Repository": "https://redfish.dmtf.org/registries/v1",
+      "Messages": {
+        "LicenseExpired": {
+          "Purpose": "The LicenseExpired event shall be sent when a license has expired.  The event information includes license detail information. As there are no schema properties that reflect license information, these may be mapped to OEM properties or device-specific events, until standard properties are defined."
+        },
+        "LicenseChanged": {
+          "Purpose": "The LicenseChanged event shall be sent when a license has changed.  The event information includes license detail information. As there are no schema properties that reflect license information, these may be mapped to OEM properties or device-specific events, until standard properties are defined."
+        },
+        "LicenseAdded": {
+          "Purpose": "The LicenseAdded event shall be sent when a license has been added. The event information includes license detail information. As there are no schema properties that reflect license information, these may be mapped to OEM properties or device-specific events, until standard properties are defined."
+        }
+      }
+    },
+    "StorageConnection": {
+      "MinVersion": "1.0.0",
+      "Repository": "https://redfish.dmtf.org/registries/v1",
+      "Messages": {
+        "ConnectionMappingAdded": {
+          "Purpose": "The ConnectionMappingAdded event shall be sent when a new connection mapping (VolumeInfo entry) has been added to the Connection."
+        },
+        "ConnectionMappingRemoved": {
+          "Purpose": "The ConnectionMappingRemoved event shall be sent when a connection mapping (VolumeInfo entry) has been removed from the Connection."
+        },
+        "ConnectionMappingModified": {
+          "Purpose": "The ConnectionMappingModified event shall be sent when a connection mapping (VolumeInfo entry) has been modified on the Connection."
+        }
+      }
+    },
+    "Storage": {
+      "MinVersion": "1.0.0",
+      "Repository": "https://redfish.dmtf.org/registries/swordfish/v1",
+      "Messages": {
+        "LowSpaceWarningThresholdTriggered": {
+          "Purpose": "The LowSpaceWarningThresholdTriggered event shall be sent when a LowSpaceWarningThreshold has been triggered. For some resource types, adding more capacity may resolve the low space warning. Other suggested resolutions may be provided as OEM data."
+        },
+        "LowSpaceWarningThresholdCleared": {
+          "Purpose": "The LowSpaceWarningThresholdCleared event shall be sent when a LowSpaceWarningThreshold condition has been cleared."
+        },
+        "ReservationsLostAcrossPowerCycle": {
+          "Purpose": "The ReservationsLostAcrossPowerCycle event should be sent when persistent reservation key and holder information was lost during powercycle."
+        },
+        "BackgroundOperationFailed": {
+          "Purpose": "The BackgroundOperationFailed event should be sent when a background operation has failed."
+        },
+        "BackgroundOperationSuspended": {
+          "Purpose": "The BackgroundOperationSuspended event should be sent when a background operation has been suspended."
+        },
+        "BackgroundOperationResumed": {
+          "Purpose": "The BackgroundOperationResumed event should be sent when a background operation has been resumed."
         }
       }
     }

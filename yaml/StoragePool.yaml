@@ -42,7 +42,7 @@ components:
         conforming to one of its supported classes of service. The storage pool does
         not support IO to its data storage.
 title: '#StoragePool.StoragePool'
-x-copyright: Copyright 2015-2025 Storage Networking Industry Association (SNIA), USA.
+x-copyright: Copyright 2015-2026 Storage Networking Industry Association (SNIA), USA.
   All rights reserved.
 x-language: en
 x-owningEntity: SNIA

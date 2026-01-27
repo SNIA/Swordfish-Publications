@@ -1,5 +1,5 @@
 {
-    "@odata.type": "#Volume.v1_10_0.Volume",
+    "@odata.type": "#Volume.v1_11_0.Volume",
     "Id": "1",
     "Name": "Namespace 1",
     "LogicalUnitNumber": 1,
@@ -43,6 +43,31 @@
     },
     "OptimumIOSizeBytes": 1024,
     "RAIDType": "None",
+    "ReservationState": {
+        "ReservationType": "WriteExclusive",
+        "RegisteredKeys": [
+            {
+                "KeyValue": 2271560481,
+                "RelatedEndpoint": {
+                    "@odata.id": "/redfish/v1/Fabrics/NVMeoF/Endpoints/Initiator1"
+                }
+            },
+            {
+                "KeyValue": 2271560482,
+                "RelatedEndpoint": {
+                    "@odata.id": "/redfish/v1/Fabrics/NVMeoF/Endpoints/Initiator2"
+                }
+            }
+        ],
+        "ReservationHolder": [
+            {
+                "KeyValue": 2271560481,
+                "RelatedEndpoint": {
+                    "@odata.id": "/redfish/v1/Fabrics/NVMeoF/Endpoints/Initiator1"
+                }
+            }
+        ]
+    },
     "Links": {
         "Drives": [
             {
@@ -56,5 +81,5 @@
         ]
     },
     "@odata.id": "/redfish/v1/Storage/IPAttachedDrive1/Volumes/SimpleNamespace",
-    "@Redfish.Copyright": "Copyright 2015-2025 SNIA. All rights reserved."
+    "@Redfish.Copyright": "Copyright 2015-2026 SNIA. All rights reserved."
 }

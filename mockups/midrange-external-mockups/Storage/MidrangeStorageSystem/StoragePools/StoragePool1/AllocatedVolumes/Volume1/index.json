@@ -1,5 +1,5 @@
 {
-    "@odata.type": "#Volume.v1_10_0.Volume",
+    "@odata.type": "#Volume.v1_11_0.Volume",
     "Id": "1",
     "Name": "Volume 1",
     "Description": "Volume 1 in Midrange System",
@@ -45,6 +45,37 @@
             "@odata.id": "/redfish/v1/Storage/MidrangeStorageSystem/StoragePools/StoragePool1/AllocatedVolumes/Volume1/CapacitySources/Source1"
         }
     ],
+    "ReservationState": {
+        "ReservationType": "WriteExclusiveRegistrantsOnly",
+        "RegisteredKeys": [
+            {
+                "KeyValue": 98273487629486980,
+                "RelatedEndpoint": {
+                    "@odata.id": "/redfish/v1/Storage/MidrangeStorageSystem/Endpoints/TargetEndpoint1"
+                }
+            },
+            {
+                "KeyValue": 982734876294863500,
+                "RelatedEndpoint": {
+                    "@odata.id": "/redfish/v1/Storage/MidrangeStorageSystem/Endpoints/TargetEndpoint2"
+                }
+            },
+            {
+                "KeyValue": 234769237643976,
+                "RelatedEndpoint": {
+                    "@odata.id": "/redfish/v1/Storage/MidrangeStorageSystem/Endpoints/TargetEndpoint3"
+                }
+            }
+        ],
+        "ReservationHolder": [
+            {
+                "KeyValue": 234769237643976,
+                "RelatedEndpoint": {
+                    "@odata.id": "/redfish/v1/Storage/MidrangeStorageSystem/Endpoints/TargetEndpoint3"
+                }
+            }
+        ]
+    },
     "Links": {
         "OwningStorageResource": {
             "@odata.id": "/redfish/v1/Storage/MidrangeStorageSystem"
@@ -54,5 +85,5 @@
         }
     },
     "@odata.id": "/redfish/v1/Storage/MidrangeStorageSystem/StoragePools/StoragePool1/AllocatedVolumes/Volume1",
-    "@Redfish.Copyright": "Copyright 2015-2025 SNIA. All rights reserved."
+    "@Redfish.Copyright": "Copyright 2015-2026 SNIA. All rights reserved."
 }

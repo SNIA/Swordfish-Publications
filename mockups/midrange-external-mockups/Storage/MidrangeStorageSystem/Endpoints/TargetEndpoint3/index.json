@@ -1,8 +1,8 @@
 {
     "@odata.type": "#Endpoint.v1_7_0.Endpoint",
-    "Id": "TargetEndpoint1",
-    "Name": "TargetEndpoint1",
-    "Description": "iSCSI target Endpoint 1",
+    "Id": "TargetEndpoint3",
+    "Name": "TargetEndpoint3",
+    "Description": "iSCSI target Endpoint 3",
     "Identifiers": [
         {
             "DurableName": "4289a3dd-ba52-41b8-9d3d-38de196e059c",
@@ -22,7 +22,7 @@
     "IPTransportDetails": [
         {
             "IPv4Address": {
-                "Address": "192.168.1.65"
+                "Address": "192.168.1.62"
             }
         }
     ],
@@ -31,5 +31,5 @@
         "Health": "OK"
     },
     "@odata.id": "/redfish/v1/Storage/MidrangeStorageSystem/Endpoints/TargetEndpoint1",
-    "@Redfish.Copyright": "Copyright 2015-2025 SNIA. All rights reserved."
+    "@Redfish.Copyright": "Copyright 2015-2026 SNIA. All rights reserved."
 }

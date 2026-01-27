@@ -1,5 +1,5 @@
 {
-    "@odata.type": "#Volume.v1_10_0.Volume",
+    "@odata.type": "#Volume.v1_11_0.Volume",
     "Id": "1",
     "Name": "Namespace 1",
     "LogicalUnitNumber": 1,
@@ -57,6 +57,37 @@
         "NVMeVersion": "2.0",
         "SupportsMultipleNamespaceAttachments": true
     },
+    "ReservationState": {
+        "ReservationType": "WriteExclusiveRegistrantsOnly",
+        "RegisteredKeys": [
+            {
+                "KeyValue": 98273487629486980,
+                "RelatedEndpoint": {
+                    "@odata.id": "/redfish/v1/Fabrics/NVMe-oF/Endpoints/NVMeSubsystemEndpoint"
+                }
+            },
+            {
+                "KeyValue": 982734876294863500,
+                "RelatedEndpoint": {
+                    "@odata.id": "/redfish/v1/Fabrics/NVMe-oF/Endpoints/NVMeSubsystemEndpoint1"
+                }
+            },
+            {
+                "KeyValue": 234769237643976,
+                "RelatedEndpoint": {
+                    "@odata.id": "/redfish/v1/Fabrics/NVMe-oF/Endpoints/NVMeSubsystemEndpoint2"
+                }
+            }
+        ],
+        "ReservationHolder": [
+            {
+                "KeyValue": 234769237643976,
+                "RelatedEndpoint": {
+                    "@odata.id": "/redfish/v1/Fabrics/NVMe-oF/Endpoints/NVMeSubsystemEndpoint"
+                }
+            }
+        ]
+    },
     "Links": {
         "Controllers": [
             {
@@ -65,5 +96,5 @@
         ]
     },
     "@odata.id": "/redfish/v1/Systems/Sys-1/Storage/NVMeSSD-EG/Volumes/Namespace1",
-    "@Redfish.Copyright": "Copyright 2015-2025 SNIA. All rights reserved."
+    "@Redfish.Copyright": "Copyright 2015-2026 SNIA. All rights reserved."
 }

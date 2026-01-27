@@ -26,5 +26,5 @@
         }
     },
     "@odata.id": "/redfish/v1/Storage/StorageSystem/FileSystems/FS1/ExportedFileShares/MyShare",
-    "@Redfish.Copyright": "Copyright 2015-2025 SNIA. All rights reserved."
+    "@Redfish.Copyright": "Copyright 2015-2026 SNIA. All rights reserved."
 }

@@ -1,7 +1,7 @@
 {
     "@odata.type": "#Endpoint.v1_7_0.Endpoint",
-    "Id": "InitiatorEndpoint1",
-    "Name": "InitiatorEndpoint1",
+    "Id": "TargetEndpoint1",
+    "Name": "TargetEndpoint1",
     "Description": "iSCSI target Endpoint 1",
     "Identifiers": [
         {
@@ -31,5 +31,5 @@
         "Health": "OK"
     },
     "@odata.id": "/redfish/v1/Storage/MidrangeStorageSystem/Endpoints/InitiatorEndpoint1",
-    "@Redfish.Copyright": "Copyright 2015-2025 SNIA. All rights reserved."
+    "@Redfish.Copyright": "Copyright 2015-2026 SNIA. All rights reserved."
 }
