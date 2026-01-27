@@ -1,5 +1,5 @@
 {
-    "@odata.type": "#Volume.v1_8_0.Volume",
+    "@odata.type": "#Volume.v1_9_0.Volume",
     "Id": "1",
     "Name": "Namespace 1",
     "LogicalUnitNumber": 1,
@@ -21,18 +21,18 @@
     },
     "CapacitySources": [
         {
-          "@odata.type": "#Capacity.v1_2_0.CapacitySource",
-          "Id": "Source1",
-          "Name": "Capacity Source for NVMeSSD",
-          "ProvidedCapacity": {
-              "Data": {
-                  "AllocatedBytes": 10737418240
-              }
-          },
-          "ProvidingPools": {
-              "@odata.id": "/redfish/v1/Systems/Sys-1/Storage/NVMeSSD-EG/Volumes/Namespace1/CapacitySources/Source1/ProvidingPools"
-          },
-          "@odata.id": "/redfish/v1/Systems/Sys-1/Storage/NVMeSSD-EG/Volumes/Namespace1/CapacitySources/Source1"
+            "@odata.type": "#Capacity.v1_2_0.CapacitySource",
+            "Id": "Source1",
+            "Name": "Capacity Source for NVMeSSD",
+            "ProvidedCapacity": {
+                "Data": {
+                    "AllocatedBytes": 10737418240
+                }
+            },
+            "ProvidingPools": {
+                "@odata.id": "/redfish/v1/Systems/Sys-1/Storage/NVMeSSD-EG/Volumes/Namespace1/CapacitySources/Source1/ProvidingPools"
+            },
+            "@odata.id": "/redfish/v1/Systems/Sys-1/Storage/NVMeSSD-EG/Volumes/Namespace1/CapacitySources/Source1"
         }
     ],
     "NVMeNamespaceProperties": {
@@ -49,7 +49,13 @@
         "MetadataTransferredAtEndOfDataLBA": false,
         "NVMeVersion": "1.4"
     },
-    "Links": {},
+    "Links": {
+        "Controllers": [
+            {
+                "@odata.id": "/redfish/v1/Systems/Sys-1/Storage/NVMeSSD-EG/Controllers/NVMeIOController"
+            }
+        ]
+    },
     "@odata.id": "/redfish/v1/Systems/Sys-1/Storage/NVMeSSD-EG/Volumes/Namespace1",
-    "@Redfish.Copyright": "Copyright 2015-2022 SNIA. All rights reserved."
+    "@Redfish.Copyright": "Copyright 2015-2023 SNIA. All rights reserved."
 }

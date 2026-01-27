@@ -1,6 +1,6 @@
 {
     "@odata.type": "#Endpoint.v1_7_0.Endpoint",
-    "Id": "1",
+    "Id": "NVMeSubsystemEndpoint",
     "Name": "NVMeSubsystemEndpoint",
     "Description": "Endpoint connected NVMe-oF Subsystem (used in Zone)",
     "EndpointProtocol": "NVMeOverFabrics",
@@ -23,7 +23,7 @@
     "Identifiers": [
         {
             "DurableNameFormat": "NQN",
-            "DurableName": "nqn.2014-08.org.nvmexpress:uuid:6c5fe566-10e6-4fb6-aad4-8b4159f50245"
+            "DurableName": "nqn.2014-08.org.nvmexpress:uuid:6c5fe566-10e6-4fb6-aad4-8b4159f50244"
         }
     ],
     "IPTransportDetails": [
@@ -35,6 +35,7 @@
             "Port": 4420
         }
     ],
+    "Links": {},
     "@odata.id": "/redfish/v1/Fabrics/NVMe-oF/Endpoints/NVMeSubsystemEndpoint",
-    "@Redfish.Copyright": "Copyright 2015-2022 SNIA. All rights reserved."
+    "@Redfish.Copyright": "Copyright 2015-2023 SNIA. All rights reserved."
 }

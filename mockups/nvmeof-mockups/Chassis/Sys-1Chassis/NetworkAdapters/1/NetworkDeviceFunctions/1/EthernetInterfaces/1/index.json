@@ -36,11 +36,11 @@
     "EthernetInterfaceType": "Virtual",
     "LinkStatus": "LinkUp",
     "Links": {
-      "Chassis": {
-        "@odata.id": "/redfish/v1/Chassis/Sys-1Chassis"
-      }
+        "Chassis": {
+            "@odata.id": "/redfish/v1/Chassis/Sys-1Chassis"
+        }
     },
     "Oem": {},
     "@odata.id": "/redfish/v1/Chassis/Sys-1Chassis/NetworkAdapters/1/NetworkDeviceFunctions/1/EthernetInterfaces/1",
-    "@Redfish.Copyright": "Copyright 2015-2022 SNIA. All rights reserved."
+    "@Redfish.Copyright": "Copyright 2015-2023 SNIA. All rights reserved."
 }
