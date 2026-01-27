@@ -1,7 +1,5 @@
 {
-    "@Redfish.Copyright": "Copyright 2015-2021 SNIA. All rights reserved.",
-    "@odata.id": "/redfish/v1/StorageServices/FileService/DataSecurityLoSCapabilities",
-    "@odata.type": "#DataSecurityLoSCapabilities.v1_0_0.DataSecurityLoSCapabilities",
+    "@odata.type": "#DataSecurityLoSCapabilities.v1_2_0.DataSecurityLoSCapabilities",
     "Name": "DataSecurityLoSCapabilities",
     "SupportedMediaEncryptionStrengths": [
         "Bits_0",
@@ -35,5 +33,7 @@
         {
             "@odata.id": "/redfish/v1/StorageServices/FileService/LinesOfService/DataSecurityLinesOfService"
         }
-    ]
+    ],
+    "@odata.id": "/redfish/v1/StorageServices/FileService/DataSecurityLoSCapabilities",
+    "@Redfish.Copyright": "Copyright 2015-2022 SNIA. All rights reserved."
 }

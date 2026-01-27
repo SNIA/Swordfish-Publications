@@ -1,6 +1,4 @@
 {
-    "@Redfish.Copyright": "Copyright 2015-2021 SNIA. All rights reserved.",
-    "@odata.id": "/redfish/v1/Storage/OpaqueArray/Controllers/NVMeIOController1",
     "@odata.type": "#StorageController.v1_3_0.StorageController",
     "Name": "NVMe I/O Controller",
     "Description": "An NVM IO controller is a general-purpose controller that provides access to logical block data and metadata stored on an NVM subsystem’s non-volatile storage medium. IO Controllers may also support management capabilities.",
@@ -27,6 +25,7 @@
             "ReportsUUIDList": false,
             "SupportsSQAssociations": false,
             "ReportsNamespaceGranularity": false,
+            "SupportsReservations": true,
             "SupportsTrafficBasedKeepAlive": false,
             "SupportsPredictableLatencyMode": false,
             "SupportsEnduranceGroups": false,
@@ -59,5 +58,7 @@
                 "@odata.id": "/redfish/v1/Chassis/NVMeOpaqueArray/NetworkAdapters/OpaqueArrayNetworkAdapter/NetworkDeviceFunctions/11103"
             }
         ]
-    }
+    },
+    "@odata.id": "/redfish/v1/Storage/OpaqueArray/Controllers/NVMeIOController1",
+    "@Redfish.Copyright": "Copyright 2015-2022 SNIA. All rights reserved."
 }

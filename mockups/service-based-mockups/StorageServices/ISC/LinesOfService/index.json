@@ -1,6 +1,4 @@
 {
-    "@Redfish.Copyright": "Copyright 2015-2021 SNIA. All rights reserved.",
-    "@odata.id": "/redfish/v1/StorageServices/ISC/LinesOfService",
     "@odata.type": "#LineOfServiceCollection.LineOfServiceCollection",
     "Id": "1",
     "Name": "LinesOfService",
@@ -9,5 +7,7 @@
         {
             "@odata.id": "/redfish/v1/StorageServices/ISC/LinesOfService/IOConnectivityLinesOfService"
         }
-    ]
+    ],
+    "@odata.id": "/redfish/v1/StorageServices/ISC/LinesOfService",
+    "@Redfish.Copyright": "Copyright 2015-2022 SNIA. All rights reserved."
 }

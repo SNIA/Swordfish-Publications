@@ -1,6 +1,4 @@
 {
-    "@Redfish.Copyright": "Copyright 2015-2021 SNIA. All rights reserved.",
-    "@odata.id": "/redfish/v1/Systems/FileServer",
     "@odata.type": "#ComputerSystem.v1_5_0.ComputerSystem",
     "Id": "FileServer",
     "Name": "My File Server",
@@ -89,5 +87,7 @@
                 "PushPowerButton"
             ]
         }
-    }
+    },
+    "@odata.id": "/redfish/v1/Systems/FileServer",
+    "@Redfish.Copyright": "Copyright 2015-2022 SNIA. All rights reserved."
 }

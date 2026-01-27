@@ -1,6 +1,4 @@
 {
-    "@Redfish.Copyright": "Copyright 2015-2021 SNIA. All rights reserved.",
-    "@odata.id": "/redfish/v1/Systems/1/LogServices/Log1/Entries/2",
     "@odata.type": "#LogEntry.v1_1_0.LogEntry",
     "Id": "2",
     "Name": "Log Entry 2",
@@ -22,5 +20,7 @@
         },
         "Oem": {}
     },
-    "Oem": {}
+    "Oem": {},
+    "@odata.id": "/redfish/v1/Systems/1/LogServices/Log1/Entries/2",
+    "@Redfish.Copyright": "Copyright 2015-2022 SNIA. All rights reserved."
 }

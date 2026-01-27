@@ -8,7 +8,7 @@
     "RegistryPrefix": "SwordfishFeatures",
     "RegistryVersion": "1.0.2",
     "OwningEntity": "SNIA",
-    "Features": {
+    "Features": [{
         "SNIA.Swordfish.Discovery": {
             "Description": "Supports discovery of resources in a Swordfish system.",
             "Version": "1.0.1",
@@ -84,5 +84,5 @@
             "Version": "1.0.0",
             "CorrespondingProfileDefinition": "SwordfishBlockCoSRemoteReplication.json"
         }
-    }
+    }]
 }

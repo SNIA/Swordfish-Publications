@@ -1,7 +1,5 @@
 {
-    "@Redfish.Copyright": "Copyright 2015-2021 SNIA. All rights reserved.",
-    "@odata.id": "/redfish/v1/StorageServices/1/StorageGroups/4",
-    "@odata.type": "#StorageGroup.v1_2_0.StorageGroup",
+    "@odata.type": "#StorageGroup.v1_5_0.StorageGroup",
     "Id": "4",
     "Name": "S01_SG00",
     "Description": "Storage Group example for LUN mapping/masking creation and CHAP information",
@@ -42,5 +40,7 @@
             "TargetCHAPUser": "iqn.201801.com.snia:diskarray-sn-s7529046",
             "TargetPassword": "arraysecret"
         }
-    ]
+    ],
+    "@odata.id": "/redfish/v1/StorageServices/1/StorageGroups/4",
+    "@Redfish.Copyright": "Copyright 2015-2022 SNIA. All rights reserved."
 }

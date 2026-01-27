@@ -1,7 +1,5 @@
 {
-    "@Redfish.Copyright": "Copyright 2015-2021 SNIA. All rights reserved.",
-    "@odata.id": "/redfish/v1/StorageServices/1/Volumes/5",
-    "@odata.type": "#Volume.v1_4_0.Volume",
+    "@odata.type": "#Volume.v1_8_0.Volume",
     "Name": "Volume 5",
     "Id": "5",
     "Description": "Volume 5.",
@@ -56,5 +54,7 @@
         "SourceReplica": {
             "@odata.id": "https://10.1.22.18/redfish/v1/StorageServices/X/Volumes/A1x2"
         }
-    }
+    },
+    "@odata.id": "/redfish/v1/StorageServices/1/Volumes/5",
+    "@Redfish.Copyright": "Copyright 2015-2022 SNIA. All rights reserved."
 }

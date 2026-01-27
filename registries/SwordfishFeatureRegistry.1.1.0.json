@@ -1,6 +1,6 @@
 {
     "@Redfish.Copyright": "Copyright 2019-2021 SNIA. All rights reserved.",
-    "@odata.type": "#FeaturesRegistry.v1_0_0.FeaturesRegistry",
+    "@odata.type": "#FeaturesRegistry.v1_1_0.FeaturesRegistry",
     "Id": "SwordfishFeatures.1.1.0",
     "Name": "Swordfish Features Registry",
     "Language": "en",
@@ -8,7 +8,7 @@
     "RegistryPrefix": "SwordfishFeatures",
     "RegistryVersion": "1.1.0",
     "OwningEntity": "SNIA",
-    "Features": {
+    "Features": [{
         "SNIA.Swordfish.Discovery": {
             "Description": "Supports discovery of resources in a Swordfish system.",
             "Version": "1.101",
@@ -94,5 +94,5 @@
             "Version": "1.0.0",
             "CorrespondingProfileDefinition": "SwordfishNVMeDriveEthernetAttach.json"
         }
-    }
+    }]
 }

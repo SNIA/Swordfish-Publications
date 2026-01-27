@@ -1,6 +1,4 @@
 {
-    "@Redfish.Copyright": "Copyright 2015-2021 SNIA. All rights reserved.",
-    "@odata.id": "/redfish/v1/Systems/Complex",
     "@odata.type": "#ComputerSystem.v1_5_0.ComputerSystem",
     "Id": "Complex",
     "Name": "My Storage System",
@@ -92,5 +90,7 @@
             ]
         }
     },
-    "Oem": {}
+    "Oem": {},
+    "@odata.id": "/redfish/v1/Systems/Complex",
+    "@Redfish.Copyright": "Copyright 2015-2022 SNIA. All rights reserved."
 }

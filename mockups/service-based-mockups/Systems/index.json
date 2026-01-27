@@ -1,6 +1,4 @@
 {
-    "@Redfish.Copyright": "Copyright 2015-2021 SNIA. All rights reserved.",
-    "@odata.id": "/redfish/v1/Systems",
     "@odata.type": "#ComputerSystemCollection.ComputerSystemCollection",
     "Name": "Computer System Collection",
     "Members@odata.count": 6,
@@ -23,5 +21,7 @@
         {
             "@odata.id": "/redfish/v1/Systems/556ST22255E"
         }
-    ]
+    ],
+    "@odata.id": "/redfish/v1/Systems",
+    "@Redfish.Copyright": "Copyright 2015-2022 SNIA. All rights reserved."
 }

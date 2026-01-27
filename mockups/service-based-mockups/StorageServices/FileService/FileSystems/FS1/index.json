@@ -1,7 +1,5 @@
 {
-    "@Redfish.Copyright": "Copyright 2015-2021 SNIA. All rights reserved.",
-    "@odata.id": "/redfish/v1/StorageServices/FileService/FileSystems/FS1",
-    "@odata.type": "#FileSystem.v1_1_0.FileSystem",
+    "@odata.type": "#FileSystem.v1_2_2.FileSystem",
     "Id": "FS1",
     "Name": "Root",
     "Description": "Root FileSystem, not replicated.",
@@ -51,5 +49,7 @@
         "ClassOfService": {
             "@odata.id": "/redfish/v1/StorageServices/FileService/ClassesOfService/GoldDallas"
         }
-    }
+    },
+    "@odata.id": "/redfish/v1/StorageServices/FileService/FileSystems/FS1",
+    "@Redfish.Copyright": "Copyright 2015-2022 SNIA. All rights reserved."
 }

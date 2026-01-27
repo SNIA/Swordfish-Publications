@@ -1,6 +1,4 @@
 {
-    "@Redfish.Copyright": "Copyright 2015-2021 SNIA. All rights reserved.",
-    "@odata.id": "/redfish/v1/Systems/Complex/Processors/2",
     "@odata.type": "#Processor.v1_0_0.Processor",
     "Name": "Processor",
     "Id": "1",
@@ -24,5 +22,7 @@
     "Status": {
         "State": "Enabled",
         "Health": "OK"
-    }
+    },
+    "@odata.id": "/redfish/v1/Systems/Complex/Processors/2",
+    "@Redfish.Copyright": "Copyright 2015-2022 SNIA. All rights reserved."
 }

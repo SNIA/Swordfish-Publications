@@ -1,6 +1,4 @@
 {
-    "@Redfish.Copyright": "Copyright 2015-2021 SNIA. All rights reserved.",
-    "@odata.id": "/redfish/v1/Chassis/NVMeOpaqueArray/NetworkAdapters/OpaqueArrayNetworkAdapter/NetworkDeviceFunctions",
     "@odata.type": "#NetworkDeviceFunctionCollection.NetworkDeviceFunctionCollection",
     "Name": "Network Device Function Collection",
     "Members@odata.count": 4,
@@ -17,5 +15,7 @@
         {
             "@odata.id": "/redfish/v1/Chassis/NVMeOpaqueArray/NetworkAdapters/OpaqueArrayNetworkAdapter/NetworkDeviceFunctions/11103"
         }
-    ]
+    ],
+    "@odata.id": "/redfish/v1/Chassis/NVMeOpaqueArray/NetworkAdapters/OpaqueArrayNetworkAdapter/NetworkDeviceFunctions",
+    "@Redfish.Copyright": "Copyright 2015-2022 SNIA. All rights reserved."
 }

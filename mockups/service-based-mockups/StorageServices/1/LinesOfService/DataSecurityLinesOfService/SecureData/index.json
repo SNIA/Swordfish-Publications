@@ -1,7 +1,5 @@
 {
-    "@Redfish.Copyright": "Copyright 2015-2021 SNIA. All rights reserved.",
-    "@odata.id": "/redfish/v1/StorageServices/1/LinesOfService/DataSecurityLinesOfService/SecureData",
-    "@odata.type": "#DataSecurityLineOfService.v1_0_0.DataSecurityLineOfService",
+    "@odata.type": "#DataSecurityLineOfService.v1_1_1.DataSecurityLineOfService",
     "Name": "SecureData",
     "MediaEncryptionStrength": "Bits_256",
     "ChannelEncryptionStrength": "Bits_128",
@@ -9,5 +7,7 @@
     "UserAuthenticationType": "Password",
     "SecureChannelProtocol": "TLS",
     "AntivirusScanPolicies": [],
-    "DataSanitizationPolicy": "CryptographicErase"
+    "DataSanitizationPolicy": "CryptographicErase",
+    "@odata.id": "/redfish/v1/StorageServices/1/LinesOfService/DataSecurityLinesOfService/SecureData",
+    "@Redfish.Copyright": "Copyright 2015-2022 SNIA. All rights reserved."
 }

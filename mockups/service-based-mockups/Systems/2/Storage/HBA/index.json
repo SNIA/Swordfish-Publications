@@ -1,6 +1,4 @@
 {
-    "@Redfish.Copyright": "Copyright 2015-2021 SNIA. All rights reserved.",
-    "@odata.id": "/redfish/v1/Systems/2/Storage/HBA",
     "@odata.type": "#Storage.v1_0_0.Storage",
     "Id": "2",
     "Name": "Simple HBA",
@@ -40,5 +38,7 @@
         "@odata.id": "/redfish/v1/Systems/2/Storage/HBA/Volumes"
     },
     "Links": {},
-    "Actions": {}
+    "Actions": {},
+    "@odata.id": "/redfish/v1/Systems/2/Storage/HBA",
+    "@Redfish.Copyright": "Copyright 2015-2022 SNIA. All rights reserved."
 }

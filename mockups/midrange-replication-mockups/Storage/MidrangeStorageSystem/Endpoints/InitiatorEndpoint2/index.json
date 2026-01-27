@@ -1,6 +1,4 @@
 {
-    "@Redfish.Copyright": "Copyright 2015-2021 SNIA. All rights reserved.",
-    "@odata.id": "/redfish/v1/Storage/MidrangeStorageSystem/Endpoints/InitiatorEndpoint1",
     "@odata.type": "#Endpoint.v1_4_0.Endpoint",
     "Id": "InitiatorEndpoint1",
     "Name": "InitiatorEndpoint1",
@@ -28,5 +26,7 @@
     "Status": {
         "State": "Enabled",
         "Health": "OK"
-    }
+    },
+    "@odata.id": "/redfish/v1/Storage/MidrangeStorageSystem/Endpoints/InitiatorEndpoint1",
+    "@Redfish.Copyright": "Copyright 2015-2022 SNIA. All rights reserved."
 }

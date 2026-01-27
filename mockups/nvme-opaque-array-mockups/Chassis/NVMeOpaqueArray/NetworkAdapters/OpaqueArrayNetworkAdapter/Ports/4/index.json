@@ -1,17 +1,14 @@
 {
-    "@odata.id": "/redfish/v1/Chassis/NVMeOpaqueArray/NetworkAdapters/OpaqueArrayNetworkAdapter/Ports/4",
-    "@odata.type": "#Port.v1_3_1.Port",
+    "@odata.type": "#Port.v1_6_0.Port",
     "Id": "4",
     "Name": "Port View",
     "CurrentSpeedGbps": 12,
     "Description": "Port in embedded network interface for opaque array.",
     "Ethernet": {
-        "SupportedEthernetCapabilities": [
-            "WakeOnLAN",
-            "EEE"
-        ],
+        "EEEEnabled": false,
         "FlowControlStatus": "None",
-        "FlowControlConfiguration": "None"
+        "FlowControlConfiguration": "None",
+        "WakeOnLANEnabled": false
     },
     "LinkConfiguration": [
         {
@@ -34,5 +31,6 @@
     "MaxSpeedGbps": 100,
     "PortMedium": "Electrical",
     "SignalDetected": true,
-    "@Redfish.Copyright": "Copyright 2015-2021 SNIA. All rights reserved."
+    "@odata.id": "/redfish/v1/Chassis/NVMeOpaqueArray/NetworkAdapters/OpaqueArrayNetworkAdapter/Ports/4",
+    "@Redfish.Copyright": "Copyright 2015-2022 SNIA. All rights reserved."
 }

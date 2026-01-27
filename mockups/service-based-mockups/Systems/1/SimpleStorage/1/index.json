@@ -1,6 +1,4 @@
 {
-    "@Redfish.Copyright": "Copyright 2015-2021 SNIA. All rights reserved.",
-    "@odata.id": "/redfish/v1/Systems/1/SimpleStorage/1",
     "@odata.type": "#SimpleStorage.v1_0_0.SimpleStorage",
     "Id": "1",
     "Name": "Simple Storage Controller",
@@ -42,5 +40,7 @@
                 "State": "Absent"
             }
         }
-    ]
+    ],
+    "@odata.id": "/redfish/v1/Systems/1/SimpleStorage/1",
+    "@Redfish.Copyright": "Copyright 2015-2022 SNIA. All rights reserved."
 }

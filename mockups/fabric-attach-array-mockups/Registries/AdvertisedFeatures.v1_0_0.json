@@ -1,0 +1,16 @@
+{
+  "@odata.type": "#FeaturesRegistry.v1_1_1.FeaturesRegistry",
+  "Id": "AdvertisedFeatures.v1_0_0",
+  "Name": "Global Swordfish Features Registry",
+  "Language": "en",
+  "RegistryPrefix": "SwordfishFeatureRegistry",
+  "RegistryVersion": "1.2.0",
+  "OwningEntity": "SNIA",
+  "Features": [{
+    "FeatureName": "SNIA.Swordfish.Discovery",
+    "Description": "Supports discovery of resources in a Swordfish system.",
+    "Version": "1.1.0",
+    "CorrespondingProfileDefinition": "SwordfishDiscovery.json"
+  }],
+  "@Redfish.Copyright": "Copyright 2019-2021 SNIA. All rights reserved."
+}

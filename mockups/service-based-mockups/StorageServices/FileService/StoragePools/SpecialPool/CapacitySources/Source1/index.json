@@ -1,7 +1,5 @@
 {
-    "@Redfish.Copyright": "Copyright 2015-2021 SNIA. All rights reserved.",
-    "@odata.id": "/redfish/v1/StorageServices/FileService/StoragePools/SpecialPool/CapacitySources/Source1",
-    "@odata.type": "#Capacity.v1_1_2.CapacitySource",
+    "@odata.type": "#Capacity.v1_2_0.CapacitySource",
     "ProvidedCapacity": {
         "Data": {
             "ConsumedBytes": 70368744177664,
@@ -12,5 +10,7 @@
     },
     "ProvidingPools": {
         "@odata.id": "/redfish/v1/StorageServices/FileService/StoragePools/BasePool"
-    }
+    },
+    "@odata.id": "/redfish/v1/StorageServices/FileService/StoragePools/SpecialPool/CapacitySources/Source1",
+    "@Redfish.Copyright": "Copyright 2015-2022 SNIA. All rights reserved."
 }

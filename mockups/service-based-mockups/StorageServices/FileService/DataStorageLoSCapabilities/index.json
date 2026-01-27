@@ -1,7 +1,5 @@
 {
-    "@Redfish.Copyright": "Copyright 2015-2021 SNIA. All rights reserved.",
-    "@odata.id": "/redfish/v1/StorageServices/FileService/DataStorageLoSCapabilities",
-    "@odata.type": "#DataStorageLoSCapabilities.v1_0_0.DataStorageLoSCapabilities",
+    "@odata.type": "#DataStorageLoSCapabilities.v1_2_2.DataStorageLoSCapabilities",
     "Name": "DataStorageLoSCapabilities",
     "SupportedAccessCapabilities": [
         "Read",
@@ -17,5 +15,7 @@
         {
             "@odata.id": "/redfish/v1/StorageServices/FileService/LinesOfService/DataSecurityLinesOfService"
         }
-    ]
+    ],
+    "@odata.id": "/redfish/v1/StorageServices/FileService/DataStorageLoSCapabilities",
+    "@Redfish.Copyright": "Copyright 2015-2022 SNIA. All rights reserved."
 }

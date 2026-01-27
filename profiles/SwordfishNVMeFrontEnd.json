@@ -1,34 +1,38 @@
 {
-  "SchemaDefinition": "./RedfishInteroperabilityProfile.v1_3_1.json",
+  "SchemaDefinition": "./SwordfishInteroperabilityProfile.v1_0_0.json",
   "ProfileName": "SwordfishNVMeFrontEnd",
-  "ProfileVersion": "1.0.0",
+  "ProfileVersion": "1.1.0",
   "OwningEntity": "SNIA.org",
   "Purpose": "Defines requirements for Swordfish implementations with NVMe front-end interfaces, such as storage arrays.",
   "ContactInfo": "SNIA.org",
-  "ConditionalRequirements": [{
-    "Purpose": "Either SwordfishDiscovery or SwordfishCoSDiscovery must be supported.",
-    "CompareProperty": "RequiredProfiles",
-    "CompareType": "AnyOf",
-    "CompareValues": [
-      [{
-        "SwordfishDiscovery": {
-          "OwningEntity": "SNIA.org",
-          "Repository": "https://redfish.dmtf.org/profiles/swordfish",
-          "MinVersion": "1.1.1"
-        }
-      }],
-      [{
-        "CoSDiscovery": {
-          "OwningEntity": "SNIA.org",
-          "Repository": "https://redfish.dmtf.org/profiles/swordfish",
-          "MinVersion": "1.1.1"
-        }
+  "RequiredProfiles": {
+    "SwordfishDiscovery": {
+      "Repository": "https://redfish.dmtf.org/profiles/swordfish",
+      "MinVersion": "1.1.2",
+      "ConditionalRequirements": [{
+        "Purpose": "Either SwordfishDiscovery or SwordfishCoSDiscovery must be supported.",
+        "CompareProfile": "CoSDiscovery",
+        "CompareType": "Absent",
+        "ReadRequirement": "Mandatory"
       }]
-    ]
-  }],
+    },
+    "CoSDiscovery": {
+      "Repository": "https://redfish.dmtf.org/profiles/swordfish",
+      "MinVersion": "1.1.2",
+      "ConditionalRequirements": [{
+        "Purpose": "Either SwordfishDiscovery or SwordfishCoSDiscovery must be supported.",
+        "CompareProfile": "SwordfishDiscovery",
+        "CompareType": "Absent",
+        "ReadRequirement": "Mandatory"
+      }]
+    }
+  },
+  "Protocol": {
+    "MinVersion": "1.14.0"
+  },
   "Registries": {
     "Features": {
-      "MinVersion": "1.2.0",
+      "MinVersion": "1.3.0",
       "Repository": "https://redfish.dmtf.org/registries/swordfish/v1",
       "SupportedFeatures": {
         "SNIA.Swordfish.SwordfishNVMeFrontEnd": {}
@@ -118,9 +122,9 @@
         "StorageGroups": {
           "ReadRequirement": "None",
           "Purpose": "This resource is recommended as 'Do not implement' for this device and protocol type. Note that this function has been deprecated and replaced by Connections in Fabrics."
-        }
-      },
-      "Volumes": {}
+        },
+        "Volumes": {}
+      }
     },
     "StorageController": {
       "PropertyRequirements": {
@@ -223,6 +227,25 @@
             "ReadRequirement": "Recommended"
           }]
         },
+        "SpeedGbps": {
+          "ReadRequirement": "None",
+          "Purpose": "This resource is recommended as 'Do not implement' for this device and protocol type."
+        },
+        "SKU": {
+          "ReadRequirement": "None",
+          "Purpose": "This resource is recommended as 'Do not implement' for this device and protocol type."
+        },
+        "Status": {
+          "PropertyRequirements": {
+            "Health": {},
+            "State": {}
+          }
+        },
+        "SupportedControllerProtocols": {},
+        "SupportedDeviceProtocols": {
+          "ReadRequirement": "None",
+          "Purpose": "This resource is recommended as 'Do not implement' for this device and protocol type."
+        },
         "NVMeControllerProperties": {
           "PropertyRequirements": {
             "ControllerType": {},
@@ -242,6 +265,7 @@
                     },
                     "PowerBackupFailed": {},
                     "SpareCapacityWornOut": {},
+                    "SupportsReservations": {},
                     "SupportsTrafficBasedKeepAlive": {}
                   }
                 },
@@ -251,25 +275,6 @@
                 "Supports128BitHostId": {}
               }
             }
-          },
-          "SpeedGbps": {
-            "ReadRequirement": "None",
-            "Purpose": "This resource is recommended as 'Do not implement' for this device and protocol type."
-          },
-          "SKU": {
-            "ReadRequirement": "None",
-            "Purpose": "This resource is recommended as 'Do not implement' for this device and protocol type."
-          },
-          "Status": {
-            "PropertyRequirements": {
-              "Health": {},
-              "State": {}
-            }
-          },
-          "SupportedControllerProtocols": {},
-          "SupportedDeviceProtocols": {
-            "ReadRequirement": "None",
-            "Purpose": "This resource is recommended as 'Do not implement' for this device and protocol type."
           }
         }
       }

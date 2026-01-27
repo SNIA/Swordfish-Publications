@@ -1,0 +1,14 @@
+{
+  "@odata.type": "#Volume.v1_8_0.Volume",
+  "Id": "LogicalNS1",
+  "Name": "LogicalNamespace1",
+
+  "Status": {
+    "State": "Enabled"
+  },
+  "CapacitySources": [{
+    "@odata.id": "/redfish/v1/Storage/NVMeoF-SS1/Volumes/LogicalNS1/CapacitySources"
+  }],
+  "@odata.id": "/redfish/v1/Storage/NVMeoF-SS1/Volumes/LogicalNS1",
+  "@Redfish.Copyright": "Copyright 2015-2022 SNIA. All rights reserved."
+}

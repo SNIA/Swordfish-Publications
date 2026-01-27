@@ -1,6 +1,4 @@
 {
-    "@Redfish.Copyright": "Copyright 2015-2021 SNIA. All rights reserved.",
-    "@odata.id": "/redfish/v1/Storage/OpaqueArray/Controllers/NVMeAdminController",
     "@odata.type": "#StorageController.v1_3_0.StorageController",
     "Name": "NVMe Admin Controller",
     "Description": "Single NVMe Admin Controller for in-band admin command access.",
@@ -42,5 +40,7 @@
                 "@odata.id": "/redfish/v1/Chassis/NVMeOpaqueArray/NetworkAdapters/OpaqueArrayNetworkAdapter/NetworkDeviceFunctions/11103"
             }
         ]
-    }
+    },
+    "@odata.id": "/redfish/v1/Storage/OpaqueArray/Controllers/NVMeAdminController",
+    "@Redfish.Copyright": "Copyright 2015-2022 SNIA. All rights reserved."
 }

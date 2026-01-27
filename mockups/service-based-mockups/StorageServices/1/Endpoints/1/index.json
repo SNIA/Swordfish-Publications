@@ -1,6 +1,4 @@
 {
-    "@Redfish.Copyright": "Copyright 2015-2021 SNIA. All rights reserved.",
-    "@odata.id": "/redfish/v1/StorageServices/1/Endpoints/1",
     "@odata.type": "#Endpoint.v1_5_1.Endpoint",
     "Description": "This instance represents a SCSI implemented over FC",
     "Name": "SCSI2",
@@ -20,5 +18,7 @@
             "EntityType": "Volume",
             "EntityRole": "Target"
         }
-    ]
+    ],
+    "@odata.id": "/redfish/v1/StorageServices/1/Endpoints/1",
+    "@Redfish.Copyright": "Copyright 2015-2022 SNIA. All rights reserved."
 }

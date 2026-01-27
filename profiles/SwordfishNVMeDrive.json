@@ -1,19 +1,22 @@
 {
-  "SchemaDefinition": "./RedfishInteroperabilityProfile.v1_3_1.json",
+  "SchemaDefinition": "./SwordfishInteroperabilityProfile.v1_0_0.json",
   "ProfileName": "SwordfishNVMeDrive",
-  "ProfileVersion": "1.0.0",
+  "ProfileVersion": "1.0.1",
   "OwningEntity": "SNIA.org",
   "Purpose": "Define requirements for resources and relationships that are common to all Swordfish conformant implementations of NVMe Drives.",
   "ContactInfo": "SNIA.org",
   "RequiredProfiles": {},
   "Registries": {
     "Features": {
-      "MinVersion": "1.1.0",
+      "MinVersion": "1.3.0",
       "Repository": "https://redfish.dmtf.org/profiles/swordfish",
       "SupportedFeatures": {
         "SNIA.Swordfish.NVMeDrive": {}
       }
     }
+  },
+  "Protocol": {
+    "MinVersion": "1.14.0"
   },
   "Resources": {
     "ServiceRoot": {
@@ -53,6 +56,10 @@
       }
     },
     "Assembly": {
+      "ConditionalRequirements": [{
+          "SubordinateToResource": ["Drive"],
+          "ReadRequirement": "Mandatory"
+      }],
       "ReadRequirement": "Recommended",
       "PropertyRequirements": {
         "BinaryDataURI": {
@@ -66,16 +73,28 @@
       }
     },
     "Drive": {
+      "ConditionalRequirements": [{
+          "SubordinateToResource": ["Chassis"],
+          "ReadRequirement": "Mandatory"
+      }],
       "ActionRequirements": {
         "Reset": {
           "Purpose": "This action resets this drive.",
           "Parameters": {
             "ResetType": {
-              "ParameterValues": ["ForceOff", "GracefulShutdown", "ForceRestart"]
+              "ParameterValues": ["ForceOff", "GracefulShutdown", "ForceRestart"],
+              "RecommendedValues": ["PowerCycle"]
             }
           }
         },
-        "SecureErase": {}
+        "SecureErase": {
+          "Purpose": "This action securely erases the contents of the drive.",
+          "Parameters": {
+            "SanitizationType": {
+              "RecommendedValues": ["BlockErase", "CryptographicErase", "Overwrite"]
+            }
+          }
+        }
       },
       "PropertyRequirements": {
         "Assembly": {
@@ -211,9 +230,9 @@
         "StorageGroups": {
           "ReadRequirement": "None",
           "Purpose": "This resource is recommended as 'Do not implement' for this device and protocol type. Note that this function has been deprecated and replaced by Connections in Fabrics."
-        }
-      },
-      "Volumes": {}
+        },
+        "Volumes": {}
+      }
     },
     "StorageController": {
       "PropertyRequirements": {
@@ -340,22 +359,22 @@
                 },
                 "Supports128BitHostId": {}
               }
-            }
-          },
-          "SpeedGbps": {
-            "ReadRequirement": "None",
-            "Purpose": "This resource is recommended as 'Do not implement' for this device and protocol type."
-          },
-          "SKU": {
-            "ReadRequirement": "None",
-            "Purpose": "This resource is recommended as 'Do not implement' for this device and protocol type."
-          },
-          "SupportedControllerProtocols": {},
-          "SupportedDeviceProtocols": {
-            "ReadRequirement": "None",
-            "Purpose": "This resource is recommended as 'Do not implement' for this device and protocol type."
-          },
-          "SupportedRAIDTypes": {}
+            },
+            "SpeedGbps": {
+              "ReadRequirement": "None",
+              "Purpose": "This resource is recommended as 'Do not implement' for this device and protocol type."
+            },
+            "SKU": {
+              "ReadRequirement": "None",
+              "Purpose": "This resource is recommended as 'Do not implement' for this device and protocol type."
+            },
+            "SupportedControllerProtocols": {},
+            "SupportedDeviceProtocols": {
+              "ReadRequirement": "None",
+              "Purpose": "This resource is recommended as 'Do not implement' for this device and protocol type."
+            },
+            "SupportedRAIDTypes": {}
+          }
         },
         "PCIeInterface": {
           "Purpose": "This property is required for implementations that connect via PCIe (e.g., do not implement for Ethernet-Attach drives).",
@@ -370,6 +389,10 @@
       }
     },
     "Volume": {
+      "ConditionalRequirements": [{
+          "SubordinateToResource": ["Storage", "StorageCollection"],
+          "ReadRequirement": "Mandatory"
+      }],
       "PropertyRequirements": {
         "BlockSizeBytes": {},
         "Capacity": {

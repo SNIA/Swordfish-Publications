@@ -1,7 +1,5 @@
 {
-    "@Redfish.Copyright": "Copyright 2015-2021 SNIA. All rights reserved.",
-    "@odata.id": "/redfish/v1/Storage/MidrangeStorageSystem/StoragePools/StoragePool1/AllocatedVolumes/Volume2-Snap4",
-    "@odata.type": "#Volume.v1_5_0.Volume",
+    "@odata.type": "#Volume.v1_8_0.Volume",
     "Id": "Volume2-Snap4",
     "Name": "Volume 2 Snap4",
     "Description": "Snapshot of Volume 2 in Midrange System",
@@ -42,5 +40,7 @@
         "OwningStorageResource": {
             "@odata.id": "/redfish/v1/Storage/MidrangeStorageSystem"
         }
-    }
+    },
+    "@odata.id": "/redfish/v1/Storage/MidrangeStorageSystem/StoragePools/StoragePool1/AllocatedVolumes/Volume2-Snap4",
+    "@Redfish.Copyright": "Copyright 2015-2022 SNIA. All rights reserved."
 }

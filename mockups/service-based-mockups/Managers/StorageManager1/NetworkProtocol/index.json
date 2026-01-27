@@ -1,6 +1,4 @@
 {
-    "@Redfish.Copyright": "Copyright 2015-2021 SNIA. All rights reserved.",
-    "@odata.id": "/redfish/v1/Managers/StorageManager1/NetworkProtocol",
     "@odata.type": "#ManagerNetworkProtocol.v1_0_0.ManagerNetworkProtocol",
     "Id": "NetworkProtocol",
     "Name": "Manager Network Protocol",
@@ -38,5 +36,7 @@
         "ProtocolEnabled": true,
         "Port": 23
     },
-    "Oem": {}
+    "Oem": {},
+    "@odata.id": "/redfish/v1/Managers/StorageManager1/NetworkProtocol",
+    "@Redfish.Copyright": "Copyright 2015-2022 SNIA. All rights reserved."
 }

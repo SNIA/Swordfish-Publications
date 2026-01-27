@@ -1,7 +1,5 @@
 {
-    "@Redfish.Copyright": "Copyright 2015-2021 SNIA. All rights reserved.",
-    "@odata.id": "/redfish/v1/StorageServices/1/Volumes/4",
-    "@odata.type": "#Volume.v1_4_0.Volume",
+    "@odata.type": "#Volume.v1_8_0.Volume",
     "Name": "Volume 4",
     "Id": "4",
     "Description": "Volume with remote replica",
@@ -48,5 +46,7 @@
     ],
     "StorageGroups": {
         "@odata.id": "/redfish/v1/StorageServices/1/Volumes/4/StorageGroups"
-    }
+    },
+    "@odata.id": "/redfish/v1/StorageServices/1/Volumes/4",
+    "@Redfish.Copyright": "Copyright 2015-2022 SNIA. All rights reserved."
 }

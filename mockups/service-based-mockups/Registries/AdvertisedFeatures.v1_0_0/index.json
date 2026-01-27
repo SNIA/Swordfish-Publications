@@ -1,0 +1,16 @@
+{
+  "@odata.id": "/redfish/v1/Registries/AdvertisedFeatures.v1_0_0",
+  "@odata.type": "#MessageRegistryFile.v1_1_3.MessageRegistryFile",
+  "Id": "AdvertisedFeatures.v1_0_0",
+  "Name": "Swordfish Feature Registry File",
+  "Description": "Swordfish Feature Registry File locations",
+
+  "Registry": "SwordfishFeaturesRegistry.1.2.1",
+  "Location": [{
+    "Language": "en",
+    "PublicationUri": "https://contoso.com/productX/featureinfo/AdvertisedFeatures.v1_0_0.json",
+    "Uri": "/redfish/v1/Registries/AdvertisedFeatures.v1_0_0.json"
+  }],
+  "Oem": {},
+    "@Redfish.Copyright": "Copyright 2015-2022 SNIA. All rights reserved."
+}

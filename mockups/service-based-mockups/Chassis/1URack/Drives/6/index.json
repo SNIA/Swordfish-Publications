@@ -1,6 +1,4 @@
 {
-    "@odata.id": "/redfish/v1/Chassis/1URack/Drives/6",
-    "@Redfish.Copyright": "Copyright 2015-2021 SNIA. All rights reserved.",
     "@odata.type": "#Drive.v1_12_0.Drive",
     "Id": "6",
     "Name": "Drive 6",
@@ -31,5 +29,7 @@
                 "@odata.id": "/redfish/v1/StorageServices/ISC/Volumes/1"
             }
         ]
-    }
+    },
+    "@odata.id": "/redfish/v1/Chassis/1URack/Drives/6",
+    "@Redfish.Copyright": "Copyright 2015-2022 SNIA. All rights reserved."
 }

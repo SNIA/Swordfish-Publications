@@ -1,6 +1,5 @@
 {
-    "@odata.id": "/redfish/v1/Chassis/NVMeOpaqueArray/NetworkAdapters/OpaqueArrayNetworkAdapter/NetworkDeviceFunctions/11102",
-    "@odata.type": "#NetworkDeviceFunction.v1_5_1.NetworkDeviceFunction",
+    "@odata.type": "#NetworkDeviceFunction.v1_8_0.NetworkDeviceFunction",
     "Id": "11102",
     "Name": "Network Device Function View",
     "Description": "Network Device function for opaque array.",
@@ -20,11 +19,13 @@
         "Ethernet"
     ],
     "NetDevFuncType": "Ethernet",
-    "PhysicalNetworkPortAssignment": {
-        "@odata.id": "/redfish/v1/Chassis/NVMeOpaqueArray/NetworkAdapters/OpaqueArrayNetworkAdapter/Ports/3"
-    },
+
     "Links": {
+      "PhysicalNetworkPortAssignment": {
+          "@odata.id": "/redfish/v1/Chassis/NVMeOpaqueArray/NetworkAdapters/OpaqueArrayNetworkAdapter/Ports/3"
+      },
         "Endpoints": []
     },
-    "@Redfish.Copyright": "Copyright 2015-2021 SNIA. All rights reserved."
+    "@odata.id": "/redfish/v1/Chassis/NVMeOpaqueArray/NetworkAdapters/OpaqueArrayNetworkAdapter/NetworkDeviceFunctions/11102",
+    "@Redfish.Copyright": "Copyright 2015-2022 SNIA. All rights reserved."
 }

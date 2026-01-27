@@ -1,7 +1,5 @@
 {
-    "@Redfish.Copyright": "Copyright 2015-2021 SNIA. All rights reserved.",
-    "@odata.id": "/redfish/v1/StorageServices/2/Volumes/4",
-    "@odata.type": "#Volume.v1_4_0.Volume",
+    "@odata.type": "#Volume.v1_8_0.Volume",
     "Id": "4",
     "Name": "Logical Disk 2",
     "Identifiers": [
@@ -28,5 +26,7 @@
                 "@odata.id": "/redfish/v1/StorageServices/2/StorageGroups/2"
             }
         ]
-    }
+    },
+    "@odata.id": "/redfish/v1/StorageServices/2/Volumes/4",
+    "@Redfish.Copyright": "Copyright 2015-2022 SNIA. All rights reserved."
 }

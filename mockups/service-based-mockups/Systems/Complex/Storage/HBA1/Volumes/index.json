@@ -1,6 +1,4 @@
 {
-    "@Redfish.Copyright": "Copyright 2015-2021 SNIA. All rights reserved.",
-    "@odata.id": "/redfish/v1/Systems/Complex/Storage/HBA1/Volumes",
     "@odata.type": "#VolumeCollection.VolumeCollection",
     "Name": "Volume Collection",
     "Description": "Storage Volume Collection",
@@ -13,5 +11,7 @@
             "@odata.id": "/redfish/v1/StorageServices/1/Volumes/4"
         }
     ],
-    "Oem": {}
+    "Oem": {},
+    "@odata.id": "/redfish/v1/Systems/Complex/Storage/HBA1/Volumes",
+    "@Redfish.Copyright": "Copyright 2015-2022 SNIA. All rights reserved."
 }

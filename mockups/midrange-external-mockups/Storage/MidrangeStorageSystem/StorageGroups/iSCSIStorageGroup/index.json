@@ -1,7 +1,5 @@
 {
-    "@Redfish.Copyright": "Copyright 2015-2021 SNIA. All rights reserved.",
-    "@odata.id": "/redfish/v1/Storage/MidrangeStorageSystem/StorageGroups/iSCSIStorageGroup",
-    "@odata.type": "#StorageGroup.v1_3_0.StorageGroup",
+    "@odata.type": "#StorageGroup.v1_5_0.StorageGroup",
     "Id": "iSCSIStorageGroup",
     "Name": "iSCSI Storage Group",
     "Description": "Storage Group for MidrangeStorageSystem - iSCSI.",
@@ -58,5 +56,7 @@
             "CHAPUser": "bob",
             "CHAPPassword": "arraysecret"
         }
-    ]
+    ],
+    "@odata.id": "/redfish/v1/Storage/MidrangeStorageSystem/StorageGroups/iSCSIStorageGroup",
+    "@Redfish.Copyright": "Copyright 2015-2022 SNIA. All rights reserved."
 }

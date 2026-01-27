@@ -1,6 +1,4 @@
 {
-    "@Redfish.Copyright": "Copyright 2015-2021 SNIA. All rights reserved.",
-    "@odata.id": "/redfish/v1/Chassis/StorageEnclosure1",
     "@odata.type": "#Chassis.v1_15_0.Chassis",
     "Id": "1",
     "Name": "Storage System Chassis",
@@ -33,5 +31,7 @@
         ],
         "Oem": {}
     },
-    "Oem": {}
+    "Oem": {},
+    "@odata.id": "/redfish/v1/Chassis/StorageEnclosure1",
+    "@Redfish.Copyright": "Copyright 2015-2022 SNIA. All rights reserved."
 }

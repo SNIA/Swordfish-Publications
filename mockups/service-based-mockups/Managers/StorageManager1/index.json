@@ -1,6 +1,4 @@
 {
-    "@Redfish.Copyright": "Copyright 2015-2021 SNIA. All rights reserved.",
-    "@odata.id": "/redfish/v1/Managers/StorageManager1",
     "@odata.type": "#Manager.v1_1_0.Manager",
     "Id": "StorageManager1",
     "Name": "Manager",
@@ -44,5 +42,7 @@
         },
         "Oem": {}
     },
-    "Oem": {}
+    "Oem": {},
+    "@odata.id": "/redfish/v1/Managers/StorageManager1",
+    "@Redfish.Copyright": "Copyright 2015-2022 SNIA. All rights reserved."
 }

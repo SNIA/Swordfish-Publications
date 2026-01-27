@@ -1,7 +1,5 @@
 {
-    "@Redfish.Copyright": "Copyright 2015-2021 SNIA. All rights reserved.",
-    "@odata.id": "/redfish/v1/StorageServices/1/StorageGroups/3",
-    "@odata.type": "#StorageGroup.v1_2_1.StorageGroup",
+    "@odata.type": "#StorageGroup.v1_5_0.StorageGroup",
     "Id": "3",
     "Name": "SG_abc_456",
     "Description": "System SATA",
@@ -19,5 +17,7 @@
                 "@odata.id": "/redfish/v1/StorageServices/1/Volumes/5"
             }
         }
-    ]
+    ],
+    "@odata.id": "/redfish/v1/StorageServices/1/StorageGroups/3",
+    "@Redfish.Copyright": "Copyright 2015-2022 SNIA. All rights reserved."
 }

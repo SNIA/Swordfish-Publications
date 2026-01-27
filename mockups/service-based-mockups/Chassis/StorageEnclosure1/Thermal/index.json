@@ -1,6 +1,4 @@
 {
-    "@Redfish.Copyright": "Copyright 2015-2021 SNIA. All rights reserved.",
-    "@odata.id": "/redfish/v1/Chassis/StorageEnclosure1/Thermal",
     "@odata.type": "#Thermal.v1_1_0.Thermal",
     "Id": "Thermal",
     "Name": "Thermal",
@@ -130,5 +128,7 @@
             "MinNumNeeded": 1,
             "MaxNumSupported": 2
         }
-    ]
+    ],
+    "@odata.id": "/redfish/v1/Chassis/StorageEnclosure1/Thermal",
+    "@Redfish.Copyright": "Copyright 2015-2022 SNIA. All rights reserved."
 }

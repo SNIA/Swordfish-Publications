@@ -31,5 +31,5 @@
         ]
     },
     "@odata.id": "/redfish/v1/Chassis/IPAttachedDrive",
-    "@Redfish.Copyright": "Copyright 2015-2021 SNIA. All rights reserved."
+    "@Redfish.Copyright": "Copyright 2015-2022 SNIA. All rights reserved."
 }

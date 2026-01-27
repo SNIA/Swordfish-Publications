@@ -1,7 +1,5 @@
 {
-    "@Redfish.Copyright": "Copyright 2015-2021 SNIA. All rights reserved.",
-    "@odata.id": "/redfish/v1/StorageServices/ISC/StoragePools/SATAPool",
-    "@odata.type": "#StoragePool.v1_1_0.StoragePool",
+    "@odata.type": "#StoragePool.v1_7_1.StoragePool",
     "Id": "SATAPool",
     "Name": "SATAPool",
     "Description": "SATA storage pool",
@@ -31,5 +29,7 @@
         "DefaultClassOfService": {
             "@odata.id": "/redfish/v1/StorageServices/ISC/ClassesOfService/SATA"
         }
-    }
+    },
+    "@odata.id": "/redfish/v1/StorageServices/ISC/StoragePools/SATAPool",
+    "@Redfish.Copyright": "Copyright 2015-2022 SNIA. All rights reserved."
 }

@@ -1,7 +1,5 @@
 {
-    "@Redfish.Copyright": "Copyright 2015-2021 SNIA. All rights reserved.",
-    "@odata.id": "/redfish/v1/StorageServices/1/DataProtectionLoSCapabilities",
-    "@odata.type": "#DataProtectionLoSCapabilities.v1_0_0.DataProtectionLoSCapabilities",
+    "@odata.type": "#DataProtectionLoSCapabilities.v1_2_0.DataProtectionLoSCapabilities",
     "Name": "DataProtectionLoSCapabilites",
     "SupportedRecoveryGeographicObjectives": [
         "Rack",
@@ -30,5 +28,7 @@
         {
             "@odata.id": "/redfish/v1/StorageServices/1/LinesOfService/DataProtectionLinesOfService"
         }
-    ]
+    ],
+    "@odata.id": "/redfish/v1/StorageServices/1/DataProtectionLoSCapabilities",
+    "@Redfish.Copyright": "Copyright 2015-2022 SNIA. All rights reserved."
 }

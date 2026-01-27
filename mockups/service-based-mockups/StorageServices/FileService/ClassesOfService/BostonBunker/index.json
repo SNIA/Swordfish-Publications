@@ -1,6 +1,4 @@
 {
-    "@Redfish.Copyright": "Copyright 2015-2021 SNIA. All rights reserved.",
-    "@odata.id": "/redfish/v1/StorageServices/FileService/ClassesOfService/BostonBunker",
     "@odata.type": "#ClassOfService.v1_2_0.ClassOfService",
     "Id": "BostonBunker",
     "Name": "BostonBunker",
@@ -30,5 +28,7 @@
         {
             "@odata.id": "/redfish/v1/StorageServices/FileService/ClassesOfService/BostonBunker/IOPerformanceLinesOfService"
         }
-    ]
+    ],
+    "@odata.id": "/redfish/v1/StorageServices/FileService/ClassesOfService/BostonBunker",
+    "@Redfish.Copyright": "Copyright 2015-2022 SNIA. All rights reserved."
 }

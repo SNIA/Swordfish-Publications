@@ -1,6 +1,4 @@
 {
-    "@Redfish.Copyright": "Copyright 2015-2021 SNIA. All rights reserved.",
-    "@odata.id": "/redfish/v1/Managers/StorageManager1/EthernetInterfaces/1/SD",
     "@odata.type": "#EthernetInterface.v1_0_0.EthernetInterface",
     "Id": "SD",
     "Name": "Manager Ethernet Interface",
@@ -53,5 +51,7 @@
     "NameServers": [
         "TheNameServer"
     ],
-    "Oem": {}
+    "Oem": {},
+    "@odata.id": "/redfish/v1/Managers/StorageManager1/EthernetInterfaces/1/SD",
+    "@Redfish.Copyright": "Copyright 2015-2022 SNIA. All rights reserved."
 }

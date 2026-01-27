@@ -1,6 +1,4 @@
 {
-    "@Redfish.Copyright": "Copyright 2015-2021 SNIA. All rights reserved.",
-    "@odata.id": "/redfish/v1/Storage/MidrangeStorageSystem/Endpoints/TargetEndpoint1",
     "@odata.type": "#Endpoint.v1_4_0.Endpoint",
     "Id": "TargetEndpoint1",
     "Name": "TargetEndpoint1",
@@ -31,5 +29,7 @@
     "Status": {
         "State": "Disabled",
         "Health": "OK"
-    }
+    },
+    "@odata.id": "/redfish/v1/Storage/MidrangeStorageSystem/Endpoints/TargetEndpoint1",
+    "@Redfish.Copyright": "Copyright 2015-2022 SNIA. All rights reserved."
 }

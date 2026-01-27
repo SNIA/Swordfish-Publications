@@ -1,5 +1,4 @@
 {
-    "@odata.id": "/redfish/v1/Chassis/IPAttachedDrive/Drives/IPAttachedDrive",
     "@odata.type": "#Drive.v1_12_0.Drive",
     "Name": "NVMe IPAttachedDrive Drive",
     "Id": "IPAttachedDrive",
@@ -52,5 +51,6 @@
             "target": "/redfish/v1/Chassis/IPAttachedDrive/Drives/IPAttachedDrive/Actions/Drive.SecureErase"
         }
     },
-    "@Redfish.Copyright": "Copyright 2015-2021 SNIA. All rights reserved."
+    "@odata.id": "/redfish/v1/Chassis/IPAttachedDrive/Drives/IPAttachedDrive",
+    "@Redfish.Copyright": "Copyright 2015-2022 SNIA. All rights reserved."
 }

@@ -1,6 +1,4 @@
 {
-    "@Redfish.Copyright": "Copyright 2015-2021 SNIA. All rights reserved.",
-    "@odata.id": "/redfish/v1/Managers/StorageManager1/EthernetInterfaces",
     "@odata.type": "#EthernetInterfaceCollection.EthernetInterfaceCollection",
     "Name": "Ethernet Network Interface Collection",
     "Description": "Collection of EthernetInterfaces for this Manager",
@@ -10,5 +8,7 @@
             "@odata.id": "/redfish/v1/Managers/StorageManager1/EthernetInterfaces/1"
         }
     ],
-    "Oem": {}
+    "Oem": {},
+    "@odata.id": "/redfish/v1/Managers/StorageManager1/EthernetInterfaces",
+    "@Redfish.Copyright": "Copyright 2015-2022 SNIA. All rights reserved."
 }

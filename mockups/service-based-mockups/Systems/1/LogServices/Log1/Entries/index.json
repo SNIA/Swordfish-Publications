@@ -1,6 +1,4 @@
 {
-    "@Redfish.Copyright": "Copyright 2015-2021 SNIA. All rights reserved.",
-    "@odata.id": "/redfish/v1/Systems/1/LogServices/Log1/Entries",
     "@odata.type": "#LogEntryCollection.LogEntryCollection",
     "Name": "Log Service Collection",
     "Description": "Collection of Logs for this System",
@@ -57,5 +55,7 @@
             "Oem": {}
         }
     ],
-    "@odata.nextLink": "/redfish/v1/Systems/1/LogServices/Log1/Entries?$skiptoken=2"
+    "@odata.nextLink": "/redfish/v1/Systems/1/LogServices/Log1/Entries?$skiptoken=2",
+    "@odata.id": "/redfish/v1/Systems/1/LogServices/Log1/Entries",
+    "@Redfish.Copyright": "Copyright 2015-2022 SNIA. All rights reserved."
 }

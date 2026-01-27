@@ -1,5 +1,4 @@
 {
-    "@odata.id": "/redfish/v1/Chassis/NVMeDrive1/Drives/NVMeDrive1",
     "@odata.type": "#Drive.v1_12_0.Drive",
     "Name": "NVMe SSD Drive",
     "Id": "NVMeDrive1",
@@ -51,5 +50,7 @@
         "#Drive.SecureErase": {
             "target": "/redfish/v1/Chassis/NVMeDrive1/Drives/NVMeDrive1/Actions/Drive.SecureErase"
         }
-    }
+    },
+    "@odata.id": "/redfish/v1/Chassis/NVMeDrive1/Drives/NVMeDrive1",
+    "@Redfish.Copyright": "Copyright 2015-2022 SNIA. All rights reserved."
 }

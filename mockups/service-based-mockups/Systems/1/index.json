@@ -1,6 +1,4 @@
 {
-    "@Redfish.Copyright": "Copyright 2015-2021 SNIA. All rights reserved.",
-    "@odata.id": "/redfish/v1/Systems/1",
     "@odata.type": "#ComputerSystem.v1_2_0.ComputerSystem",
     "Id": "1",
     "Name": "My Computer System",
@@ -115,5 +113,7 @@
             "@odata.type": "http://Chipwise.com/Schema#Chipwise.ComputerSystem",
             "Style": "Executive"
         }
-    }
+    },
+    "@odata.id": "/redfish/v1/Systems/1",
+    "@Redfish.Copyright": "Copyright 2015-2022 SNIA. All rights reserved."
 }

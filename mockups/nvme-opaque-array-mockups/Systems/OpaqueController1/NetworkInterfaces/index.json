@@ -8,5 +8,5 @@
         }
     ],
     "@odata.id": "/redfish/v1/Systems/OpaqueController1/NetworkInterfaces",
-    "@Redfish.Copyright": "Copyright 2015-2021 "
+    "@Redfish.Copyright": "Copyright 2015-2022 SNIA. All rights reserved."
 }

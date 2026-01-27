@@ -1,7 +1,5 @@
 {
-    "@Redfish.Copyright": "Copyright 2015-2021 SNIA. All rights reserved.",
-    "@odata.id": "/redfish/v1/StorageServices/FileService/LinesOfService/IOPerformanceLinesOfService/Lite-OLTP-HDD",
-    "@odata.type": "#IOPerformanceLineOfService.v1_1_0.IOPerformanceLineOfService",
+    "@odata.type": "#IOPerformanceLineOfService.v1_1_1.IOPerformanceLineOfService",
     "Name": "Lite-OLTP-HDD",
     "IOOperationsPerSecondIsLimited": false,
     "SamplePeriod": "PT1M",
@@ -9,5 +7,7 @@
     "AverageIOOperationLatencyMicroseconds": 5000,
     "IOWorkload": {
         "Name": "Duplicon:OLTP"
-    }
+    },
+    "@odata.id": "/redfish/v1/StorageServices/FileService/LinesOfService/IOPerformanceLinesOfService/Lite-OLTP-HDD",
+    "@Redfish.Copyright": "Copyright 2015-2022 SNIA. All rights reserved."
 }

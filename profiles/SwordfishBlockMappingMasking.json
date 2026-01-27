@@ -1,34 +1,35 @@
 {
-  "SchemaDefinition": "./RedfishInteroperabilityProfile.v1_3_1.json",
+  "SchemaDefinition": "./SwordfishInteroperabilityProfile.v1_0_0.json",
   "ProfileName": "SwordfishBlockMappingMasking",
-  "ProfileVersion": "1.1.1",
+  "ProfileVersion": "1.1.2",
   "OwningEntity": "SNIA.org",
   "Purpose": "Defines the Swordfish Block Mapping and Masking Feature details.",
   "ContactInfo": "SNIA.org",
-  "ConditionalRequirements": [{
-    "Purpose": "Either SwordfishDiscovery or SwordfishCoSDiscovery must be supported.",
-    "CompareProperty": "RequiredProfiles",
-    "CompareType": "AnyOf",
-    "CompareValues": [
-      [{
-        "SwordfishDiscovery": {
-          "OwningEntity": "SNIA.org",
-          "Repository": "https://redfish.dmtf.org/profiles/swordfish",
-          "MinVersion": "1.1.1"
-        }
-      }],
-      [{
-        "CoSDiscovery": {
-          "OwningEntity": "SNIA.org",
-          "Repository": "https://redfish.dmtf.org/profiles/swordfish",
-          "MinVersion": "1.1.1"
-        }
+  "RequiredProfiles": {
+    "SwordfishDiscovery": {
+      "Repository": "https://redfish.dmtf.org/profiles/swordfish",
+      "MinVersion": "1.1.2",
+      "ConditionalRequirements": [{
+        "Purpose": "Either SwordfishDiscovery or SwordfishCoSDiscovery must be supported.",
+        "CompareProfile": "CoSDiscovery",
+        "CompareType": "Absent",
+        "ReadRequirement": "Mandatory"
       }]
-    ]
-  }],
+    },
+    "CoSDiscovery": {
+      "Repository": "https://redfish.dmtf.org/profiles/swordfish",
+      "MinVersion": "1.1.2",
+      "ConditionalRequirements": [{
+        "Purpose": "Either SwordfishDiscovery or SwordfishCoSDiscovery must be supported.",
+        "CompareProfile": "SwordfishDiscovery",
+        "CompareType": "Absent",
+        "ReadRequirement": "Mandatory"
+      }]
+    }
+  },
   "Registries": {
     "Features": {
-      "MinVersion": "1.2.0",
+      "MinVersion": "1.3.0",
       "Repository": "https://redfish.dmtf.org/registries/swordfish/v1",
       "SupportedFeatures": {
         "SNIA.Swordfish.Block.MappingMasking": {}
@@ -36,7 +37,7 @@
     }
   },
   "Resources": {
-    "StorageGroup": {
+    "StorageGroupCollection": {
       "CreateResource": true,
       "DeleteResource": true,
       "UpdateResource": true,
@@ -46,31 +47,30 @@
       "PropertyRequirements": {
         "Members": {
           "MinCount": 0
-        },
-        "ClientEndpointGroups": {
-          "Members": {
-            "MinCount": 1
-          },
-          "CreateResource": true,
-          "DeleteResource": true,
-          "UpdateResource": true
-        },
-        "ServerEndpointGroups": {
-          "Members": {
-            "MinCount": 1
-          },
-          "CreateResource": true,
-          "DeleteResource": true,
-          "UpdateResource": true
-        },
+        }
+      }
+    },
+    "EndpointGroupsCollection": {
+      "PropertyRequirements": {
+        "Members": {
+          "MinCount": 1
+        }
+      },
+      "CreateResource": true,
+      "DeleteResource": true,
+      "UpdateResource": true
+    },
+
+    "StorageGroup": {
+      "PropertyRequirements": {
+        "ClientEndpointGroups": {},
+        "ServerEndpointGroups": {},
         "MappedVolumes": {
-          "Members": {
-            "MinCount": 1
-          },
-          "CreateResource": true,
-          "DeleteResource": true,
-          "UpdateResource": true,
+          "WriteRequirement": "Mandatory",
           "PropertyRequirements": {
+            "Members": {
+              "MinCount": 1
+            },
             "LogicalUnitNumber": {},
             "Volume": {}
           }

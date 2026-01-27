@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Copyright 2015-2021 -->
+<!-- Copyright 2015-2022 SNIA. All rights reserved.-->
 <edmx:Edmx xmlns:edmx="http://docs.oasis-open.org/odata/ns/edmx" Version="4.0">
 
   <edmx:Reference Uri="http://redfish.dmtf.org/schemas/swordfish/v1/Capacity_v1.xml">
     <edmx:Include Namespace="Capacity"/>
-    <edmx:Include Namespace="Capacity.v1_0_0"/>
+    <edmx:Include Namespace="Capacity.v1_2_0"/>
   </edmx:Reference>
 
   <edmx:Reference Uri="http://redfish.dmtf.org/schemas/v1/Chassis_v1.xml">
@@ -87,7 +87,7 @@
 
   <edmx:Reference Uri="http://redfish.dmtf.org/schemas/swordfish/v1/Volume_v1.xml">
     <edmx:Include Namespace="Volume"/>
-    <edmx:Include Namespace="Volume.v1_5_0"/>
+    <edmx:Include Namespace="Volume.v1_8_0"/>
   </edmx:Reference>
 
   <edmx:Reference Uri="http://redfish.dmtf.org/schemas/swordfish/v1/VolumeCollection_v1.xml">

@@ -1,7 +1,11 @@
 {
-    "@odata.type": "#FeaturesRegistry.v1_0_0.FeaturesRegistry",
-    "Id": "GlobalRegistry",
-    "Name": "Global Features Registry",
+    "@odata.type": "#FeaturesRegistry.v1_1_1.FeaturesRegistry",
+    "Id": "AdvertisedFeatures.v1_0_0",
+    "Name": "Global Swordfish Features Registry",
+    "Language": "en",
+    "RegistryPrefix": "SwordfishFeatureRegistry",
+    "RegistryVersion": "1.2.0",
+    "OwningEntity": "SNIA",
     "Features": [
         {
             "FeatureName": "SNIA.Swordfish.Discovery",

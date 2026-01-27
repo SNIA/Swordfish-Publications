@@ -1,7 +1,5 @@
 {
-    "@Redfish.Copyright": "Copyright 2015-2021 SNIA. All rights reserved.",
-    "@odata.id": "/redfish/v1/StorageServices/1/Volumes/3",
-    "@odata.type": "#Volume.v1_4_0.Volume",
+    "@odata.type": "#Volume.v1_8_0.Volume",
     "Name": "Snapshot1",
     "Id": "3",
     "Description": "",
@@ -48,5 +46,7 @@
         "ClassOfService": {
             "@odata.id": "/redfish/v1/StorageServices/1/ClassesOfService/BostonBunker"
         }
-    }
+    },
+    "@odata.id": "/redfish/v1/StorageServices/1/Volumes/3",
+    "@Redfish.Copyright": "Copyright 2015-2022 SNIA. All rights reserved."
 }

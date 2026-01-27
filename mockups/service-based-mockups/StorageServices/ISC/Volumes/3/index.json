@@ -1,7 +1,5 @@
 {
-    "@Redfish.Copyright": "Copyright 2015-2021 SNIA. All rights reserved.",
-    "@odata.id": "/redfish/v1/StorageServices/ISC/Volumes/1",
-    "@odata.type": "#Volume.v1_2_1.Volume",
+    "@odata.type": "#Volume.v1_8_0.Volume",
     "Id": "1",
     "Name": "Logical Disk 3",
     "Identifiers": [
@@ -27,5 +25,7 @@
         {
             "@odata.id": "/redfish/v1/StorageServices/ISC/Volumes/3/CapacitySources/Source1"
         }
-    ]
+    ],
+    "@odata.id": "/redfish/v1/StorageServices/ISC/Volumes/1",
+    "@Redfish.Copyright": "Copyright 2015-2022 SNIA. All rights reserved."
 }

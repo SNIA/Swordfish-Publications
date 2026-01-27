@@ -1,6 +1,4 @@
 {
-    "@Redfish.Copyright": "Copyright 2015-2021 SNIA. All rights reserved.",
-    "@odata.id": "/redfish/v1/StorageServices/FileService/LinesOfService/DataProtectionLinesOfService",
     "@odata.type": "#LineOfServiceCollection.LineOfServiceCollection",
     "Name": "DataProtectionLinesOfService Collection",
     "Members@odata.count": 4,
@@ -17,5 +15,7 @@
         {
             "@odata.id": "/redfish/v1/StorageServices/FileService/LinesOfService/DataProtectionLinesOfService/Providence-Weekly-Snapshot"
         }
-    ]
+    ],
+    "@odata.id": "/redfish/v1/StorageServices/FileService/LinesOfService/DataProtectionLinesOfService",
+    "@Redfish.Copyright": "Copyright 2015-2022 SNIA. All rights reserved."
 }

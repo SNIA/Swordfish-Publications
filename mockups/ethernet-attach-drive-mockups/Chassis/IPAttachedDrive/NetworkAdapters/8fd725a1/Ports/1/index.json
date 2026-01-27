@@ -1,18 +1,14 @@
 {
-    "@Redfish.Copyright": "Copyright 2015-2021 SNIA. All rights reserved.",
-    "@odata.id": "/redfish/v1/Chassis/IPAttachedDrive/NetworkAdapters/8fd725a1/Ports/1",
-    "@odata.type": "#Port.v1_3_1.Port",
+    "@odata.type": "#Port.v1_6_0.Port",
     "Id": "1",
     "Name": "Port View",
     "CurrentSpeedGbps": 12,
     "Description": "Port in embedded network interface for IP Attached drive.",
     "Ethernet": {
-        "SupportedEthernetCapabilities": [
-            "WakeOnLAN",
-            "EEE"
-        ],
+        "EEEEnabled": false,
         "FlowControlStatus": "None",
-        "FlowControlConfiguration": "None"
+        "FlowControlConfiguration": "None",
+        "WakeOnLANEnabled": false
     },
     "LinkConfiguration": [
         {
@@ -36,5 +32,7 @@
     "MaxSpeedGbps": 100,
     "PortMedium": "Electrical",
     "SignalDetected": true,
-    "Width": 4
+    "Width": 4,
+    "@odata.id": "/redfish/v1/Chassis/IPAttachedDrive/NetworkAdapters/8fd725a1/Ports/1",
+    "@Redfish.Copyright": "Copyright 2015-2022 SNIA. All rights reserved."
 }

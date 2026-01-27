@@ -1,6 +1,4 @@
 {
-    "@Redfish.Copyright": "Copyright 2015-2021 SNIA. All rights reserved.",
-    "@odata.id": "/redfish/v1/StorageServices/1/ClassesOfService/BostonVMs",
     "@odata.type": "#ClassOfService.v1_2_0.ClassOfService",
     "Id": "BostonVMs with snaps to Providence",
     "Name": "BostonVMs",
@@ -30,5 +28,7 @@
         {
             "@odata.id": "/redfish/v1/StorageServices/1/ClassesOfService/BostonVMs/IOPerformanceLinesOfService"
         }
-    ]
+    ],
+    "@odata.id": "/redfish/v1/StorageServices/1/ClassesOfService/BostonVMs",
+    "@Redfish.Copyright": "Copyright 2015-2022 SNIA. All rights reserved."
 }

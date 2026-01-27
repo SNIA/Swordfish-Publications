@@ -1,6 +1,4 @@
 {
-    "@Redfish.Copyright": "Copyright 2015-2021 SNIA. All rights reserved.",
-    "@odata.id": "/redfish/v1/Chassis/IPAttachedDrive/NetworkAdapters/8fd725a1",
     "@odata.type": "#NetworkAdapter.v1_6_0.NetworkAdapter",
     "Id": "9fa725a1",
     "Name": "Network Adapter View",
@@ -40,5 +38,7 @@
     },
     "SKU": "Globex TPS-Net 2-Port Base-T",
     "SerialNumber": "003BFLRT00023234",
-    "Oem": {}
+    "Oem": {},
+    "@odata.id": "/redfish/v1/Chassis/IPAttachedDrive/NetworkAdapters/8fd725a1",
+    "@Redfish.Copyright": "Copyright 2015-2022 SNIA. All rights reserved."
 }

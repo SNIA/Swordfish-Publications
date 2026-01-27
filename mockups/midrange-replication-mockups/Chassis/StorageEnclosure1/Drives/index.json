@@ -1,7 +1,5 @@
 {
-    "@Redfish.Copyright": "Copyright 2015-2021 SNIA. All rights reserved.",
     "@odata.type": "#DriveCollection.DriveCollection",
-    "@odata.id": "/redfish/v1/Chassis/StorageEnclosure1/Drives",
     "Name": "Drives",
     "Members@odata.count": 16,
     "Members": [
@@ -53,5 +51,7 @@
         {
             "@odata.id": "/redfish/v1/Chassis/StorageEnclosure1/Drives/Z1W0181K"
         }
-    ]
+    ],
+    "@odata.id": "/redfish/v1/Chassis/StorageEnclosure1/Drives",
+    "@Redfish.Copyright": "Copyright 2015-2022 SNIA. All rights reserved."
 }
