@@ -1,5 +1,5 @@
 {
-    "@odata.type": "#Drive.v1_12_0.Drive",
+    "@odata.type": "#Drive.v1_15_0.Drive",
     "Id": "6",
     "Name": "Drive 6",
     "Status": {
@@ -26,7 +26,7 @@
     "Links": {
         "Volumes": [
             {
-                "@odata.id": "/redfish/v1/StorageServices/ISC/Volumes/1"
+                "@odata.id": "/redfish/v1/StorageServices/ISC/StoragePools/SASPool/AllocatedVolumes/1"
             }
         ]
     },

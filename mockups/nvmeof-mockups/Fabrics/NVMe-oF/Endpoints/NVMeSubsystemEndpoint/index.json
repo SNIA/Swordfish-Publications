@@ -1,5 +1,5 @@
 {
-    "@odata.type": "#Endpoint.v1_4_0.Endpoint",
+    "@odata.type": "#Endpoint.v1_7_0.Endpoint",
     "Id": "1",
     "Name": "NVMeSubsystemEndpoint",
     "Description": "Endpoint connected NVMe-oF Subsystem (used in Zone)",
@@ -28,7 +28,7 @@
     ],
     "IPTransportDetails": [
         {
-            "TransportProtocol": "RoCEv2",
+            "TransportProtocol": "Ethernet",
             "IPv4Address": {
                 "Address": "192.168.155.22"
             },

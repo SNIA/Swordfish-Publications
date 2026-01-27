@@ -1,5 +1,5 @@
 {
-    "@odata.type": "#Endpoint.v1_5_1.Endpoint",
+    "@odata.type": "#Endpoint.v1_7_0.Endpoint",
     "Id": "Initiator1",
     "Name": "NVMe-oF Initiator (Host)",
     "EndpointProtocol": "NVMeOverFabrics",
@@ -17,7 +17,7 @@
     ],
     "IPTransportDetails": [
         {
-            "TransportProtocol": "TCP",
+            "TransportProtocol": "Ethernet",
             "IPv4Address": {
                 "Address": "10.3.5.205"
             },

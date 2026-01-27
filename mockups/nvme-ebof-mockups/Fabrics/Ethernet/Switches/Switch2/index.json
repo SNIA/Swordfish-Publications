@@ -1,7 +1,9 @@
 {
-    "@odata.type": "#Switch.v1_5_0.Switch",
+    "@odata.type": "#Switch.v1_8_0.Switch",
     "Id": "Switch2",
-    "Name": "EBOF Embedded Ethernet Switch",
+    "Name": "EBOF Embedded Ethernet Switch 2",
+    "Description": "EBOF Embedded Ethernet Switch",
+    "DomainID": 1,    
     "SwitchType": "Ethernet",
     "Status": {
         "State": "Enabled",

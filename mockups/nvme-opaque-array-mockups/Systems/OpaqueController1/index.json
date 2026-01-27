@@ -1,5 +1,5 @@
 {
-    "@odata.type": "#ComputerSystem.v1_15_0.ComputerSystem",
+    "@odata.type": "#ComputerSystem.v1_18_0.ComputerSystem",
     "Id": "OpaqueController1",
     "Name": "Array Controller 1",
     "Description": "Array Controller 1 for OpaqueArray. Array controller info.",
@@ -13,7 +13,9 @@
         "State": "Enabled",
         "Health": "OK"
     },
-    "IndicatorLED": "Off",
+    "HostingRoles": [
+        "StorageServer"
+    ],
     "PowerState": "On",
     "ProcessorSummary": {
         "Count": 2,
@@ -36,7 +38,24 @@
     },
     "Redundancy": [
         {
-            "@odata.id": "/redfish/v1/Systems/OpaqueController2"
+            "@odata.id": "/redfish/v1/Systems/OpaqueController2#/Redundancy/0",
+            "MemberId": "0",
+            "Name": "System Controllers",
+            "RedundancySet": [
+                {
+                    "@odata.id": "/redfish/v1/Systems/OpaqueController1"
+                },
+                {
+                    "@odata.id": "/redfish/v1/Systems/OpaqueController2"
+                }
+            ],
+            "Mode": "N+m",
+            "Status": {
+                "State": "Enabled",
+                "Health": "OK"
+            },
+            "MinNumNeeded": 1,
+            "MaxNumSupported": 2
         }
     ],
     "Links": {

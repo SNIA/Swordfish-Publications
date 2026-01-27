@@ -1,6 +1,7 @@
 {
     "@odata.type": "#DataStorageLoSCapabilities.v1_2_2.DataStorageLoSCapabilities",
     "Name": "DataStorageLoSCapabilities",
+    "Id": "DataStorageLoSCapabilities",
     "SupportedAccessCapabilities": [
         "Read",
         "Write"
@@ -13,7 +14,17 @@
     "SupportsSpaceEfficiency": true,
     "SupportedLinesOfService": [
         {
-            "@odata.id": "/redfish/v1/StorageServices/FileService/LinesOfService/DataSecurityLinesOfService"
+          "@odata.type": "#DataSecurityLineOfService.v1_1_1.DataSecurityLineOfService",
+          "Id": "SecureData",
+          "Name": "SecureData",
+          "MediaEncryptionStrength": "Bits_256",
+          "ChannelEncryptionStrength": "Bits_128",
+          "HostAuthenticationType": "Ticket",
+          "UserAuthenticationType": "Password",
+          "SecureChannelProtocol": "TLS",
+          "AntivirusScanPolicies": [],
+          "DataSanitizationPolicy": "CryptographicErase",
+          "@odata.id": "/redfish/v1/StorageServices/FileService/LinesOfService/DataSecurityLinesOfService/SecureData"
         }
     ],
     "@odata.id": "/redfish/v1/StorageServices/FileService/DataStorageLoSCapabilities",

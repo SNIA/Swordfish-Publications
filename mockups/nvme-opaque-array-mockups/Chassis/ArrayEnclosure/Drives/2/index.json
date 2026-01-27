@@ -1,5 +1,5 @@
 {
-    "@odata.type": "#Drive.v1_2_0.Drive",
+    "@odata.type": "#Drive.v1_15_0.Drive",
     "Id": "2",
     "Name": "Drive 2",
     "Status": {

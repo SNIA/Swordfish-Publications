@@ -1,6 +1,8 @@
 {
     "@odata.type": "#DataProtectionLineOfService.v1_3_0.DataProtectionLineOfService",
     "Name": "Dallas-Asynchronous-Mirror",
+    "Id": "Dallas-Asynchronous-Mirror",
+
     "RecoveryGeographicObjective": "Region",
     "RecoveryPointObjectiveTime": "PT4S",
     "RecoveryTimeObjective": "Nearline",
@@ -11,21 +13,8 @@
     },
     "ReplicaAccessLocation": {
         "PostalAddress": {
-            "Country": "",
-            "Territory": "",
-            "City": "Dallas",
-            "LeadingStreetDirection": "",
-            "Street": "",
-            "TrailingStreetSuffix": "",
-            "PostalCode": "",
-            "Building": "",
-            "Room": "",
-            "GPSCoords": ""
-        },
-        "Placement": {
-            "Row": "",
-            "Rack": ""
-        }
+            "City": "Dallas"
+          }
     },
     "@odata.id": "/redfish/v1/StorageServices/FileService/LinesOfService/DataProtectionLinesOfService/Dallas-Asynchronous-Mirror",
     "@Redfish.Copyright": "Copyright 2015-2022 SNIA. All rights reserved."

@@ -12,7 +12,8 @@
         }
     ],
     "ReplicaInfo": {
-        "ReplicaType": "Snapshot"
+        "ReplicaType": "Snapshot",
+        "ReplicaFaultDomain": "Local"
     },
     "ReplicaTargets": [
         {

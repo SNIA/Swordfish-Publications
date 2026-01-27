@@ -1,5 +1,6 @@
 {
     "@odata.type": "#DriveCollection.DriveCollection",
+    "Name": "ProvidingDrives",
     "Members@odata.count": 4,
     "Members": [
         {

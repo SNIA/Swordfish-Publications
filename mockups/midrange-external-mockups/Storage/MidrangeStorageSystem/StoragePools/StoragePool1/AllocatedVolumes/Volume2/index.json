@@ -11,7 +11,7 @@
     "Identifiers": [
         {
             "DurableNameFormat": "NAA",
-            "DurableName": "6545671545176100124407610013555"
+            "DurableName": "6006016094602800e07ff528b73ae011"
         }
     ],
     "BlockSizeBytes": 512,
@@ -29,7 +29,18 @@
     },
     "CapacitySources": [
         {
-            "@odata.id": "/redfish/v1/Storage/MidrangeStorageSystem/StoragePools/StoragePool1/AllocatedVolumes/Volume2/CapacitySources/Source1"
+          "@odata.type": "#Capacity.v1_2_0.CapacitySource",
+          "Id": "Source1",
+          "Name": "Source1",
+          "ProvidedCapacity": {
+              "Data": {
+                  "AllocatedBytes": 300067890136
+              }
+          },
+          "ProvidingPools": {
+              "@odata.id": "/redfish/v1/Storage/MidrangeStorageSystem/StoragePools/StoragePool1"
+          },
+          "@odata.id": "/redfish/v1/Storage/MidrangeStorageSystem/StoragePools/StoragePool1/AllocatedVolumes/Volume2/CapacitySources/Source1"
         }
     ],
     "Links": {

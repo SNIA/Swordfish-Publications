@@ -1,5 +1,6 @@
 {
     "@odata.type": "#DataProtectionLineOfService.v1_3_0.DataProtectionLineOfService",
+    "Id": "Providence-Synchronous-Mirror",
     "Name": "Providence-Synchronous-Mirror",
     "RecoveryGeographicObjective": "Region",
     "RecoveryPointObjectiveTime": "PT0S",
@@ -11,20 +12,7 @@
     },
     "ReplicaAccessLocation": {
         "PostalAddress": {
-            "Country": "",
-            "Territory": "",
-            "City": "Providence",
-            "LeadingStreetDirection": "",
-            "Street": "",
-            "TrailingStreetSuffix": "",
-            "PostalCode": "",
-            "Building": "",
-            "Room": "",
-            "GPSCoords": ""
-        },
-        "Placement": {
-            "Row": "",
-            "Rack": ""
+            "City": "Providence"
         }
     },
     "@odata.id": "/redfish/v1/StorageServices/FileService/LinesOfService/DataProtectionLinesOfService/Providence-Synchronous-Mirror",

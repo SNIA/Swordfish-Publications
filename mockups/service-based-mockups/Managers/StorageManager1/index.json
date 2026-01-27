@@ -1,5 +1,5 @@
 {
-    "@odata.type": "#Manager.v1_1_0.Manager",
+    "@odata.type": "#Manager.v1_15_0.Manager",
     "Id": "StorageManager1",
     "Name": "Manager",
     "ManagerType": "ManagementController",

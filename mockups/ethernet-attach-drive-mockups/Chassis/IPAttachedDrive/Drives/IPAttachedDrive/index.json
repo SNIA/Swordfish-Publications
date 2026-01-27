@@ -1,5 +1,5 @@
 {
-    "@odata.type": "#Drive.v1_12_0.Drive",
+    "@odata.type": "#Drive.v1_15_0.Drive",
     "Name": "NVMe IPAttachedDrive Drive",
     "Id": "IPAttachedDrive",
     "BlockSizeBytes": 512,

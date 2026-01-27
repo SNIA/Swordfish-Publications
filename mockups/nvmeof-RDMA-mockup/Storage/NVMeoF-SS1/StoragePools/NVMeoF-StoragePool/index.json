@@ -1,5 +1,4 @@
 {
-
   "@odata.type": "#StoragePool.v1_7_1.StoragePool",
   "Id": "1",
   "Name": "NVMe-oFStoragePool1",
@@ -14,7 +13,19 @@
     }
   },
   "CapacitySources": [{
-    "@odata.id": "/redfish/v1/Storage/NVMeoF-SS1/StoragePools/NVMeoF-StoragePool/CapacitySources"
+    "@odata.type": "#Capacity.v1_2_0.CapacitySource",
+    "Id": "Source1",
+    "Name": "Source1",
+    "ProvidedCapacity": {
+      "Data": {
+        "ConsumedBytes": 300067890136,
+        "AllocatedBytes": 600135780272
+      }
+    },
+    "ProvidingVolumes": {
+      "@odata.id": "/redfish/v1/Storage/NVMeoF-SS1/StoragePools/NVMeoF-StoragePool/CapacitySources/Source1/ProvidingVolumes"
+    },
+    "@odata.id": "/redfish/v1/Storage/NVMeoF-SS1/StoragePools/NVMeoF-StoragePool/CapacitySources/Source1"
   }],
   "AllocatedVolumes": {
     "@odata.id": "/redfish/v1/Storage/NVMeoF-SS1/Volumes"

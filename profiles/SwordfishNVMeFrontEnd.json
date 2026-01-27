@@ -70,7 +70,9 @@
     },
     "Chassis": {
       "PropertyRequirements": {
-        "NetworkAdapters": {}
+        "NetworkAdapters": {
+          "ReadRequirement": "IfImplemented"
+        }
       }
     },
     "Storage": {
@@ -81,7 +83,10 @@
         }
       },
       "PropertyRequirements": {
-        "Controllers": {},
+        "Controllers": {
+          "ReadRequirement": "IfImplemented",
+          "Purpose": "Controllers are required for Storage instances representing the NVMeFrontEnd.  They are not required for Storage instances representing embedded, or back-end NVMe devices."
+        },
         "Description": {
           "Comparison": "Equal",
           "Values": ["An NVM Express Subsystem is an NVMe device that contains one or more NVM Express controllers and may contain one or more namespaces."],
@@ -256,23 +261,23 @@
             "MaxQueueSize": {},
             "NVMeControllerAttributes": {
               "PropertyRequirements": {
-                "NVMeSMARTCriticalWarnings": {
-                  "PropertyRequirements": {
-                    "MediaInReadOnly": {},
-                    "OverallSubsystemDegraded": {},
-                    "PMRUnreliable": {
-                      "ReadRequirement": "Recommended"
-                    },
-                    "PowerBackupFailed": {},
-                    "SpareCapacityWornOut": {},
-                    "SupportsReservations": {},
-                    "SupportsTrafficBasedKeepAlive": {}
-                  }
-                },
                 "ReportsNamespaceGranularity": {
                   "ReadRequirement": "Recommended"
                 },
-                "Supports128BitHostId": {}
+                "Supports128BitHostId": {},
+                "SupportsReservations": {},
+                "SupportsTrafficBasedKeepAlive": {}
+              }
+            },
+            "NVMeSMARTCriticalWarnings": {
+              "PropertyRequirements": {
+                "MediaInReadOnly": {},
+                "OverallSubsystemDegraded": {},
+                "PMRUnreliable": {
+                  "ReadRequirement": "Recommended"
+                },
+                "PowerBackupFailed": {},
+                "SpareCapacityWornOut": {}
               }
             }
           }

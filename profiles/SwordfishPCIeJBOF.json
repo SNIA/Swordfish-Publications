@@ -1,7 +1,7 @@
 {
   "SchemaDefinition": "./SwordfishInteroperabilityProfile.v1_0_0.json",
   "ProfileName": "SwordfishPCIeJBOF",
-  "ProfileVersion": "1.0.0",
+  "ProfileVersion": "1.1.0",
   "OwningEntity": "SNIA.org",
   "Purpose": "Defines the Swordfish PCIe JBOF Requirements.",
   "ContactInfo": "SNIA.org",
@@ -16,7 +16,7 @@
     },
     "SwordfishFabricAccessRights": {
       "Repository": "https://redfish.dmtf.org/profiles/swordfish",
-      "MinVersion": "1.1.0"
+      "MinVersion": "1.0.0"
     },
     "SwordfishManagementController": {
       "Repository": "https://redfish.dmtf.org/profiles/swordfish",

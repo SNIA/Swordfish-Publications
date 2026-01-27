@@ -1,10 +1,13 @@
 {
     "@odata.type": "#FabricCollection.FabricCollection",
     "Name": "Fabric Collection",
-    "Members@odata.count": 1,
+    "Members@odata.count": 2,
     "Members": [
         {
             "@odata.id": "/redfish/v1/Fabrics/NVMeoF"
+        },
+        {
+          "@odata.id": "/redfish/v1/Fabrics/Ethernet"
         }
     ],
     "@odata.id": "/redfish/v1/Fabrics",

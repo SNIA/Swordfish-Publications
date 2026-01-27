@@ -1,5 +1,6 @@
 {
     "@odata.type": "#DataSecurityLineOfService.v1_1_1.DataSecurityLineOfService",
+    "Id": "SecureData",
     "Name": "SecureData",
     "MediaEncryptionStrength": "Bits_256",
     "ChannelEncryptionStrength": "Bits_128",

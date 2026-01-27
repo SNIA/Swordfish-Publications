@@ -1,6 +1,7 @@
 {
-    "@odata.type": "#Drive.v1_12_0.Drive",
-    "IndicatorLED": "Lit",
+    "@odata.type": "#Drive.v1_15_0.Drive",
+    "Id": "NVMeDrive3",
+    "Name": "NVMeDrive 3",
     "Model": "ST9146802SS",
     "Revision": "S20A",
     "Status": {

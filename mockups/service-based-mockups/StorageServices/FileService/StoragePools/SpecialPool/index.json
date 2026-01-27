@@ -14,7 +14,21 @@
     },
     "CapacitySources": [
         {
-            "@odata.id": "/redfish/v1/StorageServices/FileService/StoragePools/SpecialPool/CapacitySources/Source1"
+          "@odata.type": "#Capacity.v1_2_0.CapacitySource",
+          "Id": "Source1",
+          "Name": "Source1",
+          "ProvidedCapacity": {
+              "Data": {
+                  "ConsumedBytes": 70368744177664,
+                  "AllocatedBytes": 140737488355328,
+                  "GuaranteedBytes": 17592186044416,
+                  "ProvisionedBytes": 562949953421312
+              }
+          },
+          "ProvidingVolumes": {
+                  "@odata.id": "/redfish/v1/StorageServices/FileService/StoragePools/BasePool/CapacitySources/Source1/ProvidingVolumes"
+          },
+          "@odata.id": "/redfish/v1/StorageServices/FileService/StoragePools/SpecialPool/CapacitySources/Source1"
         }
     ],
     "LowSpaceWarningThresholdPercents": [
@@ -29,9 +43,6 @@
     },
     "ClassesOfService": {
         "@odata.id": "/redfish/v1/StorageServices/FileService/StoragePools/SpecialPool/ClassesOfService"
-    },
-    "AllocatedVolumes": {
-        "@odata.id": "/redfish/v1/StorageServices/FileService/StoragePools/SpecialPool/AllocatedVolumes"
     },
     "@odata.id": "/redfish/v1/StorageServices/FileService/StoragePools/SpecialPool",
     "@Redfish.Copyright": "Copyright 2015-2022 SNIA. All rights reserved."

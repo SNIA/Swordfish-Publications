@@ -2,6 +2,7 @@
     "@odata.type": "#Connection.v1_0_0.Connection",
     "Id": "Host",
     "Name": "Connection info for host 1",
+    "Description": "Connection info for host 1",
     "ConnectionType": "Storage",
     "VolumeInfo": [
         {

@@ -27,7 +27,7 @@
   }],
 
   "IPTransportDetails": [{
-    "TransportProtocol": "TCP",
+    "TransportProtocol": "Ethernet",
     "IPv4Address": {
       "Address": "192.168.166.66"
     },

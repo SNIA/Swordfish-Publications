@@ -37,8 +37,8 @@
     "ChassisCollection": {},
     "Endpoint": {
       "ConditionalRequirements": [{
-          "SubordinateToResource": ["Fabric", "EndpointCollection"],
-          "ReadRequirement": "Mandatory"
+        "SubordinateToResource": ["Fabric", "EndpointCollection"],
+        "ReadRequirement": "Mandatory"
       }],
       "PropertyRequirements": {
         "IPTransportDetails": {
@@ -48,34 +48,18 @@
               "Purpose": "TransportProtocol must exist and be set to 'Ethernet'",
               "Comparison": "Equal",
               "Values": ["Ethernet"]
-            },
-            "IPv4Address": {
-              "ReadRequirement": "Recommended",
-              "ConditionalRequirements": [{
-                "Purpose": "Either IPv4Address or IPv6Address must be supported.",
-                "CompareProperty": "IPv6Address",
-                "CompareType": "Absent",
-                "ReadRequirement": "Mandatory"
-              }]
-            },
-            "IPv6Address": {
-              "ReadRequirement": "Recommended",
-              "ConditionalRequirements": [{
-                "Purpose": "Either IPv4Address or IPv6Address must be supported.",
-                "CompareProperty": "IPv6Address",
-                "CompareType": "Absent",
-                "ReadRequirement": "Mandatory"
-              }]
-            },
-            "Port": {}
+            }
           }
+        },
+        "Port": {
+          "ReadRequirement": "Recommended"
         }
       }
     },
     "EthernetInterface": {
       "ConditionalRequirements": [{
-          "SubordinateToResource": ["Manager", "EthernetInterfaceCollection"],
-          "ReadRequirement": "Mandatory"
+        "SubordinateToResource": ["Manager", "EthernetInterfaceCollection"],
+        "ReadRequirement": "Mandatory"
       }],
       "PropertyRequirements": {
         "DHCPv4": {
@@ -152,6 +136,13 @@
                 "NetworkDeviceFunctionCount": {},
                 "NetworkPortCount": {}
               }
+            },
+            "Links": {
+              "PropertyRequirements": {
+                "Ports": {
+                  "ReadRequirement": "Recommended"
+                }
+              }
             }
           }
         },
@@ -195,9 +186,14 @@
           }
         },
         "Id": {},
+        "Links": {
+          "PropertyRequirements": {
+            "PhysicalNetworkPortAssignment": {}
+          }
+        },
         "MaxVirtualFunctions": {},
         "NetDevFuncCapabilities": {},
-        "PhysicalNetworkPortAssignment": {},
+
         "VirtualFunctionsEnabled": {}
       }
     },
@@ -206,15 +202,15 @@
       "ConditionalRequirements": [{
           "SubordinateToResource": ["NetworkAdapter"],
           "ReadRequirement": "Mandatory"
-      },
-      {
+        },
+        {
           "SubordinateToResource": ["Switch"],
           "ReadRequirement": "Mandatory"
-      }],
+        }
+      ],
       "Purpose": "The Port object is used by both NetworkAdapter and Switch. Requirements for both are represented in this set of property requirements.",
       "PropertyRequirements": {
         "CurrentSpeedGbps": {},
-        "Enabled": {},
         "Ethernet": {
           "PropertyRequirements": {
             "AssociatedMACAddresses": {
@@ -288,7 +284,7 @@
         "LinkConfiguration": {
           "PropertyRequirements": {
             "AutoSpeedNegotiationCapable": {},
-            "AutoSpeedNegotationEnabled": {},
+            "AutoSpeedNegotiationEnabled": {},
             "CapableLinkSpeedGbps": {},
             "ConfiguredNetworkLinks": {}
           }
@@ -317,6 +313,7 @@
           "Values": ["Ethernet"]
         },
         "SFP": {
+          "ReadRequirement": "IfImplemented",
           "PropertyRequirements": {
             "Status": {
               "PropertyRequirements": {

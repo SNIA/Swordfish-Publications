@@ -1,9 +1,15 @@
 {
-    "@odata.type": "#Endpoint.v1_4_0.Endpoint",
+    "@odata.type": "#Endpoint.v1_7_0.Endpoint",
     "Id": "Host",
     "Name": "Allowed Host",
     "Description": "Allowed Host (NVMe-oF)",
     "EndpointProtocol": "NVMeOverFabrics",
+    "Identifiers": [
+        {
+            "DurableNameFormat": "NQN",
+            "DurableName": "nqn.2014-08.org.nvmexpress:uuid:6c5f5466-10e6-4fb6-aad4-8b4159029392"
+        }
+    ],
     "ConnectedEntities": [
         {
             "EntityType": "NetworkController",
@@ -25,6 +31,7 @@
             "Port": 42
         }
     ],
+    "Links": {},
     "@odata.id": "/redfish/v1/Fabrics/NVMe-oF/Endpoints/Host",
     "@Redfish.Copyright": "Copyright 2015-2022 SNIA. All rights reserved."
 }

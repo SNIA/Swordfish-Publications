@@ -1,7 +1,8 @@
 {
-    "@odata.type": "#NetworkAdapter.v1_6_0.NetworkAdapter",
+    "@odata.type": "#NetworkAdapter.v1_9_0.NetworkAdapter",
     "Id": "1",
     "Name": "Network Adapter",
+    "Description": "Network Adapter for NVMeoF configuration",
     "Manufacturer": "Contoso",
     "Model": "NET4000",
     "SerialNumber": "296XR3973R5",

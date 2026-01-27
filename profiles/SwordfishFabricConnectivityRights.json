@@ -59,10 +59,8 @@
               "ConditionalRequirements": [{
                 "Purpose": "Reports Conditions when HealthRollup is not 'OK'.",
                 "CompareProperty": "HealthRollup",
-                "CompareType": "NotEqual",
-                "CompareValues": [
-                  "OK"
-                ],
+                "CompareType": "AnyOf",
+                "CompareValues": ["Warning", "Critical"],
                 "ReadRequirement": "Mandatory"
               }]
             },
@@ -73,8 +71,24 @@
             "State": {}
           }
         },
-        "Switches": {},
-        "Zones": {}
+        "Switches": {
+          "ReadRequirement": "Recommended",
+              "ConditionalRequirements": [{
+                "Purpose": "Required when Connections not defined for the fabric (connections are required only for access rights management).",
+                "CompareProperty": "Connections",
+                "CompareType": "Absent",
+                "ReadRequirement": "Mandatory"
+              }]
+            },
+        "Zones": {
+          "ReadRequirement": "Recommended",
+              "ConditionalRequirements": [{
+                "Purpose": "Required when Connections not defined for the fabric (connections are required only for access rights management).",
+                "CompareProperty": "Connections",
+                "CompareType": "Absent",
+                "ReadRequirement": "Mandatory"
+              }]
+        }
       }
     },
     "Endpoint": {
@@ -85,7 +99,9 @@
       "PropertyRequirements": {
         "ConnectedEntities": {
           "PropertyRequirements": {
-            "EntityLink": {},
+            "EntityLink": {
+              "ReadRequirement": "Recommended"
+            },
             "EntityRole": {},
             "EntityType": {}
           }
@@ -137,7 +153,6 @@
       ],
       "PropertyRequirements": {
         "CurrentSpeedGbps": {},
-        "Enabled": {},
         "Id": {},
         "Links": {
           "PropertyRequirements": {
@@ -162,7 +177,6 @@
       }],
       "PropertyRequirements": {
         "Description": {},
-        "Enabled": {},
         "FirmwareVersion": {},
         "Id": {},
         "IndicatorLED": {

@@ -1,5 +1,6 @@
 {
     "@odata.type": "#StoragePoolCollection.StoragePoolCollection",
+    "Name": "Storage Pool Collection",
     "Members@odata.count": 1,
     "Members": [
         {

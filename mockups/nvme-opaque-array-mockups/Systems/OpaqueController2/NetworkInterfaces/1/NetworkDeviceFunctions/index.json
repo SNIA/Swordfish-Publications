@@ -1,7 +1,7 @@
 {
     "@odata.type": "#NetworkDeviceFunctionCollection.NetworkDeviceFunctionCollection",
     "Name": "Network Device Function Collection",
-    "Members@odata.count": "4",
+    "Members@odata.count": 4,
     "Members": [
         {
             "@odata.id": "/redfish/v1/Chassis/NVMeOpaqueArray/NetworkAdapters/OpaqueArrayNetworkAdapter/NetworkDeviceFunctions/11100"

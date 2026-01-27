@@ -10,10 +10,10 @@
                     "$ref": "http://redfish.dmtf.org/schemas/v1/odata-v4.json#/definitions/idRef"
                 },
                 {
-                    "$ref": "http://redfish.dmtf.org/schemas/swordfish/v1/FeaturesRegistry.v1_0_0.json#/definitions/FeaturesRegistry"
+                    "$ref": "http://redfish.dmtf.org/schemas/swordfish/v1/FeaturesRegistry.v1_0_1.json#/definitions/FeaturesRegistry"
                 },
                 {
-                    "$ref": "http://redfish.dmtf.org/schemas/swordfish/v1/FeaturesRegistry.v1_1_0.json#/definitions/FeaturesRegistry"
+                    "$ref": "http://redfish.dmtf.org/schemas/swordfish/v1/FeaturesRegistry.v1_1_1.json#/definitions/FeaturesRegistry"
                 }
             ],
             "deletable": false,

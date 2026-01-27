@@ -1,5 +1,7 @@
 {
   "@odata.type": "#Capacity.v1_2_0.CapacitySource",
+  "Id": "NVMeoF_Source1",
+  "Name": "Capacity Source for NVMeoF",
   "ProvidedCapacity": {
     "Data": {
       "AllocatedBytes": 10737418240

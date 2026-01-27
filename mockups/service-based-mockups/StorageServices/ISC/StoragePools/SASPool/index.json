@@ -12,7 +12,18 @@
     },
     "CapacitySources": [
         {
-            "@odata.id": "/redfish/v1/StorageServices/ISC/StoragePools/SASPool/CapacitySources/Source1"
+          "Id": "Source1",
+          "Name": "Source1",
+          "ProvidedCapacity": {
+              "Data": {
+                  "AllocatedBytes": 1198027440128,
+                  "ConsumedBytes": 1198027440128
+              }
+          },
+          "ProvidingDrives": {
+              "@odata.id": "/redfish/v1/StorageServices/ISC/StoragePools/SASPool/CapacitySources/Source1/ProvidingDrives"
+          },
+          "@odata.id": "/redfish/v1/StorageServices/ISC/StoragePools/SASPool/CapacitySources/Source1"
         }
     ],
     "Status": {

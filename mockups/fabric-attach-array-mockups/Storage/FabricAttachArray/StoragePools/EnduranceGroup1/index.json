@@ -27,7 +27,22 @@
     },
     "CapacitySources": [
         {
-            "@odata.id": "/redfish/v1/Storage/FabricAttachArray/StoragePools/EnduranceGroup1/CapacitySources/Source1"
+          "@odata.type": "#Capacity.v1_2_0.CapacitySource",
+          "Name": "Source1",
+          "Id": "Source1",
+          "ProvidedCapacity": {
+              "Data": {
+                  "ConsumedBytes": 10995116277760,
+                  "AllocatedBytes": 10995116277760
+              }
+          },
+          "ProvidingDrives": {
+              "@odata.id": "/redfish/v1/Storage/FabricAttachArray/StoragePools/EnduranceGroup1/CapacitySources/Source1/ProvidingDrives"
+          },
+          "ProvidingPools": {
+              "@odata.id": "/redfish/v1/Storage/FabricAttachArray/StoragePools/EnduranceGroup1/CapacitySources/Source1/ProvidingPools"
+          },
+          "@odata.id": "/redfish/v1/Storage/FabricAttachArray/StoragePools/EnduranceGroup1/CapacitySources/Source1"
         }
     ],
     "@odata.id": "/redfish/v1/Storage/FabricAttachArray/StoragePools/EnduranceGroup1",

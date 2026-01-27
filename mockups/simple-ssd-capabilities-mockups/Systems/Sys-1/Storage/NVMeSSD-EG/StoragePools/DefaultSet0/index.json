@@ -1,6 +1,6 @@
 {
   "@odata.type": "#StoragePool.v1_7_1.StoragePool",
-  "Id": "0",
+  "Id": "DefaultSet0",
   "Name": "Default Set 0",
   "Description": "Default Set",
   "NVMeProperties": {

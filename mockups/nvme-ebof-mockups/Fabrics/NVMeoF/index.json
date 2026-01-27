@@ -3,6 +3,7 @@
     "@Redfish.ReleaseStatus": "WorkInProgress",
     "Id": "NVMeoF",
     "Name": "NVMe-oF Fabric",
+    "Description": "NVMeoF Fabric for EBOF",
     "FabricType": "NVMeOverFabrics",
     "Status": {
         "State": "Enabled",

@@ -1,5 +1,5 @@
 {
-    "@odata.type": "#Endpoint.v1_4_0.Endpoint",
+    "@odata.type": "#Endpoint.v1_7_0.Endpoint",
     "Id": "InitiatorEndpoint1",
     "Name": "InitiatorEndpoint1",
     "Description": "iSCSI Host / Initiator Endpoint 2 for backup server.",

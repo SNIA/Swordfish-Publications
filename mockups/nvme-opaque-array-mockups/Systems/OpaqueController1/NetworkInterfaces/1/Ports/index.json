@@ -1,7 +1,7 @@
 {
     "@odata.type": "#PortCollection.PortCollection",
     "Name": "Port Collection",
-    "Members@odata.count": "4",
+    "Members@odata.count": 4,
     "Members": [
         {
             "@odata.id": "/redfish/v1/Chassis/NVMeOpaqueArray/NetworkAdapters/OpaqueArrayNetworkAdapter/Ports/1"

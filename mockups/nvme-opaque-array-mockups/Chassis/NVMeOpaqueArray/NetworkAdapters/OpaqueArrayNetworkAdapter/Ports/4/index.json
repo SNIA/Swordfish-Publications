@@ -1,5 +1,5 @@
 {
-    "@odata.type": "#Port.v1_6_0.Port",
+    "@odata.type": "#Port.v1_6_1.Port",
     "Id": "4",
     "Name": "Port View",
     "CurrentSpeedGbps": 12,

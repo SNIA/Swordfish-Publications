@@ -10,6 +10,7 @@
       "CapabilitiesObject": {
         "@odata.id": "/redfish/v1/Systems/Sys-1/Storage/NVMeSSD-EG/Volumes/Capabilities"
       },
+      "UseCase": "VolumeCreation",
       "Links": {
         "TargetCollection": {
           "@odata.id": "/redfish/v1/Systems/Sys-1/Storage/NVMeSSD-EG/Controllers"

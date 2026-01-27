@@ -10,7 +10,6 @@
         "Slot": 4
     },
     "Status": {
-        "@odata.type": "#Resource.Status",
         "State": "Absent"
     },
     "@odata.id": "/redfish/v1/Systems/556ST22255E/Memory/DIMM4",

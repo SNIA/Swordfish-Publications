@@ -1,7 +1,7 @@
 {
     "@odata.type": "#StoragePool.v1_7_1.StoragePool",
-    "Id": "1",
-    "Name": "Endurance Group 1",
+    "Id": "EnduranceGroup2",
+    "Name": "Endurance Group 2",
     "Description": "Single Endurance Group",
     "NVMeProperties": {
         "NVMePoolType": "EnduranceGroup"
@@ -27,7 +27,22 @@
     },
     "CapacitySources": [
         {
-            "@odata.id": "/redfish/v1/Storage/FabricAttachArray/StoragePools/EnduranceGroup2/CapacitySources/Source1"
+          "@odata.type": "#Capacity.v1_2_0.CapacitySource",
+          "Id": "Source1",
+          "Name": "Source1",
+          "ProvidedCapacity": {
+              "Data": {
+                  "ConsumedBytes": 10995116277760,
+                  "AllocatedBytes": 10995116277760
+              }
+          },
+          "ProvidingDrives": {
+              "@odata.id": "/redfish/v1/Storage/FabricAttachArray/StoragePools/EnduranceGroup2/CapacitySources/Source1/ProvidingDrives"
+          },
+          "ProvidingPools": {
+              "@odata.id": "/redfish/v1/Storage/FabricAttachArray/StoragePools/EnduranceGroup2/CapacitySources/Source1/ProvidingPools"
+          },
+          "@odata.id": "/redfish/v1/Storage/FabricAttachArray/StoragePools/EnduranceGroup2/CapacitySources/Source1"
         }
     ],
     "@odata.id": "/redfish/v1/Storage/FabricAttachArray/StoragePools/EnduranceGroup2",

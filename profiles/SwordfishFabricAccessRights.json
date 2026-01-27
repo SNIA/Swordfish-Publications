@@ -40,7 +40,15 @@
     "EndpointCollection": {},
     "Fabric": {
       "PropertyRequirements": {
-        "Connections": {},
+        "Connections": {
+          "ReadRequirement": "Recommended",
+              "ConditionalRequirements": [{
+                "Purpose": "Required when Switches not defined for the fabric (switches are required for connectivity rights management).",
+                "CompareProperty": "Switches",
+                "CompareType": "Absent",
+                "ReadRequirement": "Mandatory"
+              }]
+        },
         "Description": {},
         "EndpointGroups": {
           "ReadRequirement": "Recommended"
@@ -63,7 +71,6 @@
         "Id": {},
         "Links": {
           "PropertyRequirements": {
-
             "InitiatorEndpointGroups": {
               "ReadRequirement": "Recommended",
               "ConditionalRequirements": [{
@@ -99,15 +106,14 @@
                 "CompareType": "Absent",
                 "ReadRequirement": "Mandatory"
               }]
-            },
-            "Name": {},
-            "VolumeInfo": {
-              "PropertyRequirements": {
-                "AccessCapabilities": {},
-                "AccessState": {},
-                "Volume": {}
-              }
             }
+          }
+        },
+        "Name": {},
+        "VolumeInfo": {
+          "PropertyRequirements": {
+            "AccessCapabilities": {},
+            "Volume": {}
           }
         }
       }
@@ -116,7 +122,9 @@
       "PropertyRequirements": {
         "ConnectedEntities": {
           "PropertyRequirements": {
-            "EntityLink": {},
+            "EntityLink": {
+              "ReadRequirement": "Recommended"
+            },
             "EntityRole": {},
             "EntityType": {}
           }

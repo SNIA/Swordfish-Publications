@@ -1,8 +1,9 @@
 {
     "@odata.type": "#IOPerformanceLineOfService.v1_1_1.IOPerformanceLineOfService",
+    "Id": "Lite-OLTP-HDD",
     "Name": "Lite-OLTP-HDD",
     "IOOperationsPerSecondIsLimited": false,
-    "SamplePeriod": "PT1M",
+    "SamplePeriod": "PT720H",
     "MaxIOOperationsPerSecondPerTerabyte": 133,
     "AverageIOOperationLatencyMicroseconds": 5000,
     "IOWorkload": {

@@ -25,8 +25,8 @@
     },
     "EthernetInterface": {
       "ConditionalRequirements": [{
-          "SubordinateToResource": ["Manager", "EthernetInterfaceCollection"],
-          "ReadRequirement": "Mandatory"
+        "SubordinateToResource": ["Manager", "EthernetInterfaceCollection"],
+        "ReadRequirement": "Mandatory"
       }],
       "PropertyRequirements": {
         "DHCPv4": {
@@ -120,98 +120,103 @@
               "Purpose": "Must have one of the 'ManagerFor' implemented.",
               "ReadRequirement": "Mandatory",
               "ConditionalRequirements": [{
-                "CompareProperty": "ManagerForChassis",
-                "CompareType": "Present",
-                "ReadRequirement": "Recommended"
-              },
-              {
-                "CompareProperty": "ManagerForSwitches",
-                "CompareType": "Present",
-                "ReadRequirement": "Recommended"
-              },
-              {
-                "CompareProperty": "ManagerForManagers",
-                "CompareType": "Present",
-                "ReadRequirement": "Recommended"
-              }]
+                  "CompareProperty": "ManagerForChassis",
+                  "CompareType": "Present",
+                  "ReadRequirement": "None"
+                },
+                {
+                  "CompareProperty": "ManagerForSwitches",
+                  "CompareType": "Present",
+                  "ReadRequirement": "None"
+                },
+                {
+                  "CompareProperty": "ManagerForManagers",
+                  "CompareType": "Present",
+                  "ReadRequirement": "None"
+                }
+              ]
             },
             "ManagerForChassis": {
               "Purpose": "Must have one of the 'ManagerFor' implemented.",
               "ReadRequirement": "Mandatory",
               "ConditionalRequirements": [{
-                "CompareProperty": "ManagerForServers",
-                "CompareType": "Present",
-                "ReadRequirement": "Recommended"
-              },
-              {
-                "CompareProperty": "ManagerForSwitches",
-                "CompareType": "Present",
-                "ReadRequirement": "Recommended"
-              },
-              {
-                "CompareProperty": "ManagerForManagers",
-                "CompareType": "Present",
-                "ReadRequirement": "Recommended"
-              }]
+                  "CompareProperty": "ManagerForServers",
+                  "CompareType": "Present",
+                  "ReadRequirement": "None"
+                },
+                {
+                  "CompareProperty": "ManagerForSwitches",
+                  "CompareType": "Present",
+                  "ReadRequirement": "None"
+                },
+                {
+                  "CompareProperty": "ManagerForManagers",
+                  "CompareType": "Present",
+                  "ReadRequirement": "None"
+                }
+              ]
             },
             "ManagerForSwitches": {
               "Purpose": "Must have one of the 'ManagerFor' implemented.",
               "ReadRequirement": "Mandatory",
               "ConditionalRequirements": [{
-                "CompareProperty": "ManagerForChassis",
-                "CompareType": "Present",
-                "ReadRequirement": "Recommended"
-              },
-              {
-                "CompareProperty": "ManagerForServers",
-                "CompareType": "Present",
-                "ReadRequirement": "Recommended"
-              },
-              {
-                "CompareProperty": "ManagerForManagers",
-                "CompareType": "Present",
-                "ReadRequirement": "Recommended"
-              }]
+                  "CompareProperty": "ManagerForChassis",
+                  "CompareType": "Present",
+                  "ReadRequirement": "None"
+                },
+                {
+                  "CompareProperty": "ManagerForServers",
+                  "CompareType": "Present",
+                  "ReadRequirement": "None"
+                },
+                {
+                  "CompareProperty": "ManagerForManagers",
+                  "CompareType": "Present",
+                  "ReadRequirement": "None"
+                }
+              ]
             },
             "ManagerForManagers": {
               "Purpose": "Must have one of the 'ManagerFor' implemented.",
               "ReadRequirement": "Mandatory",
               "ConditionalRequirements": [{
-                "CompareProperty": "ManagerForChassis",
-                "CompareType": "Present",
-                "ReadRequirement": "Recommended"
-              },
-              {
-                "CompareProperty": "ManagerForSwitches",
-                "CompareType": "Present",
-                "ReadRequirement": "Recommended"
-              },
-              {
-                "CompareProperty": "ManagerForServers",
-                "CompareType": "Present",
-                "ReadRequirement": "Recommended"
-              }]
-            },
-            "LocationIndicatorActive": {},
-            "ManagerType": {},
-            "Manufacturer": {},
-            "Model": {},
-            "Name": {},
-            "NetworkProtocol": {},
-            "SerialNumber": {},
-            "ServiceEntryPointUUID": {},
-            "Status": {
-              "PropertyRequirements": {
-                "Health": {},
-                "State": {}
-              }
-            },
-            "VirtualMedia": {
-              "ReadRequirement": "None",
-              "Purpose": "Deprecated.  Do not implement"
+                  "CompareProperty": "ManagerForChassis",
+                  "CompareType": "Present",
+                  "ReadRequirement": "None"
+                },
+                {
+                  "CompareProperty": "ManagerForSwitches",
+                  "CompareType": "Present",
+                  "ReadRequirement": "None"
+                },
+                {
+                  "CompareProperty": "ManagerForServers",
+                  "CompareType": "Present",
+                  "ReadRequirement": "None"
+                }
+              ]
             }
           }
+        },
+        "LocationIndicatorActive": {},
+        "ManagerType": {},
+        "Manufacturer": {},
+        "Model": {},
+        "Name": {},
+        "NetworkProtocol": {},
+        "SerialNumber": {},
+        "ServiceEntryPointUUID": {},
+        "Status": {
+          "PropertyRequirements": {
+            "Health": {},
+            "State": {}
+          }
+        },
+        "VirtualMedia": {
+          "ReadRequirement": "None",
+          "Purpose": "Deprecated.  Do not implement"
         }
+
       }
 
     },

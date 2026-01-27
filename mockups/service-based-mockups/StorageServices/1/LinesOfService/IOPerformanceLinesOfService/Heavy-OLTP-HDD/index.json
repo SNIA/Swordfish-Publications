@@ -1,8 +1,9 @@
 {
     "@odata.type": "#IOPerformanceLineOfService.v1_1_1.IOPerformanceLineOfService",
+    "Id": "Heavy-OLTP-HDD",
     "Name": "Heavy-OLTP-HDD",
     "IOOperationsPerSecondIsLimited": false,
-    "SamplePeriod": "PT1M",
+    "SamplePeriod": "PT720H",
     "MaxIOOperationsPerSecondPerTerabyte": 83,
     "AverageIOOperationLatencyMicroseconds": 8000,
     "IOWorkload": {

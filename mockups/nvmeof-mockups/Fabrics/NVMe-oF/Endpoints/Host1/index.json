@@ -1,5 +1,5 @@
 {
-  "@odata.type": "#Endpoint.v1_4_0.Endpoint",
+  "@odata.type": "#Endpoint.v1_7_0.Endpoint",
   "Id": "Host1",
   "Name": "Host",
   "Description": "Initiator Endpoint that can connect to NVMe-oF Subsystem (NVMe-oF)",
@@ -20,7 +20,7 @@
   }],
 
   "IPTransportDetails": [{
-    "TransportProtocol": "TCP",
+    "TransportProtocol": "Ethernet",
     "IPv4Address": {
       "Address": "192.168.155.5"
     },

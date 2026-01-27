@@ -1,6 +1,7 @@
 {
-    "@odata.type": "#Endpoint.v1_5_1.Endpoint",
+    "@odata.type": "#Endpoint.v1_7_0.Endpoint",
     "Description": "This instance represents a SCSI implemented over FC",
+    "Id": "1",
     "Name": "SCSI2",
     "EndpointProtocol": "FC",
     "Status": {
@@ -13,7 +14,7 @@
             "EntityRole": "Target",
             "Identifiers": [
                 {
-                    "DurableName": "60123456789abcdef60123456789abcdef",
+                    "DurableName": "300062B202B21849",
                     "DurableNameFormat": "NAA"
                 }
             ]

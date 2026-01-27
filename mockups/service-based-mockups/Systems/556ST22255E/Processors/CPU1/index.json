@@ -21,7 +21,7 @@
     "TotalCores": 8,
     "TotalThreads": 16,
     "Status": {
-        "@odata.type": "#Resource.Status",
+         
         "State": "Enabled",
         "Health": "OK"
     },

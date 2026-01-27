@@ -1,15 +1,16 @@
 {
     "@odata.type": "#DataProtectionLineOfService.v1_3_0.DataProtectionLineOfService",
+    "Id": "Providence-Weekly-Snapshot",
     "Name": "Providence-Weekly-Snapshot",
     "RecoveryGeographicObjective": "Region",
-    "RecoveryPointObjectiveTime": "P7D",
+    "RecoveryPointObjectiveTime": "PT168H",
     "RecoveryTimeObjective": "Nearline",
     "ReplicaType": "Snapshot",
-    "MinLifetime": "P3M",
+    "MinLifetime": "PT3M",
     "IsIsolated": true,
     "Schedule": {
         "InitialStartTime": "2020-01-01T01:00:00+06:00",
-        "RecurrenceInterval": "P1W",
+        "RecurrenceInterval": "PT168H",
         "EnabledDaysOfWeek": [
             "Saturday"
         ]
@@ -19,20 +20,7 @@
     },
     "ReplicaAccessLocation": {
         "PostalAddress": {
-            "Country": "",
-            "Territory": "",
-            "City": "Providence",
-            "LeadingStreetDirection": "",
-            "Street": "",
-            "TrailingStreetSuffix": "",
-            "PostalCode": "",
-            "Building": "",
-            "Room": "",
-            "GPSCoords": ""
-        },
-        "Placement": {
-            "Row": "",
-            "Rack": ""
+            "City": "Providence"
         }
     },
     "@odata.id": "/redfish/v1/StorageServices/1/LinesOfService/DataProtectionLinesOfService/Providence-Weekly-Snapshot",

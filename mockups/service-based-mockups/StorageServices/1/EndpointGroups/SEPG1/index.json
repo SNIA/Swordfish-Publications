@@ -1,5 +1,6 @@
 {
     "@odata.type": "#EndpointGroup.v1_2_0.EndpointGroup",
+    "Id": "SEPG1",
     "Name": "Server EP group",
     "Description": "Group of target endpoints for Storage Server 1",
     "AccessState": "Optimized",

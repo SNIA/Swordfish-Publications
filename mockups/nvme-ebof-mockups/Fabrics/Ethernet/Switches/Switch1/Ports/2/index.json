@@ -1,5 +1,5 @@
 {
-    "@odata.type": "#Port.v1_6_0.Port",
+    "@odata.type": "#Port.v1_6_1.Port",
     "Id": "2",
     "Name": "Ethernet Switch Port 2",
     "Description": "Ethernet Switch Port 2",
@@ -10,20 +10,35 @@
     "CurrentSpeedGbps": 100,
     "Ethernet": {
         "AssociatedMACAddresses": [],
+        "EEEEnabled": false,
         "FlowControlConfiguration": "None",
-        "FlowControlStatus": "None"
+        "FlowControlStatus": "None",
+        "WakeOnLANEnabled": false
     },
+    "LinkConfiguration": [{
+      "CapableLinkSpeedGbps": [
+        10000
+      ],
+      "AutoSpeedNegotiationCapable": true,
+      "AutoSpeedNegotiationEnabled": false,
+      "ConfiguredNetworkLinks": [{
+        "ConfiguredLinkSpeedGbps": 100,
+        "ConfiguredWidth": 4
+      }]
+    }],
     "PortId": "2",
     "PortProtocol": "Ethernet",
     "PortType": "BidirectionalPort",
     "PortMedium": "Electrical",
     "LinkNetworkTechnology": "Ethernet",
+    "MaxFrameSize": 1518,
     "InterfaceEnabled": true,
     "SignalDetected": true,
     "LinkTransitionIndicator": 4,
     "LinkState": "Enabled",
     "LinkStatus": "LinkUp",
     "MaxSpeedGbps": 400,
+    "Width": 4,
     "Actions": {
         "Oem": {}
     },

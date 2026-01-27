@@ -1,5 +1,6 @@
 {
     "@odata.type": "#EndpointGroup.v1_2_0.EndpointGroup",
+    "Id": "1",
     "Name": "Client/Initiator EP group",
     "Description": "Group of initiator endpoints for 2",
     "GroupType": "Client",

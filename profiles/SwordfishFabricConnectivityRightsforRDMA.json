@@ -37,38 +37,22 @@
     "ChassisCollection": {},
     "Endpoint": {
       "ConditionalRequirements": [{
-          "SubordinateToResource": ["Fabric", "EndpointCollection"],
-          "ReadRequirement": "Mandatory"
+        "SubordinateToResource": ["Fabric", "EndpointCollection"],
+        "ReadRequirement": "Mandatory"
       }],
       "PropertyRequirements": {
         "IPTransportDetails": {
           "PropertyRequirements": {
             "TransportProtocol": {
               "ReadRequirement": "Mandatory",
-              "Purpose": "TransportProtocol must exist and be set to 'Infiniband'",
+              "Purpose": "TransportProtocol must exist and be set to 'InfiniBand'",
               "Comparison": "Equal",
-              "Values": ["Infiniband"]
-            },
-            "IPv4Address": {
-              "ReadRequirement": "Recommended",
-              "ConditionalRequirements": [{
-                "Purpose": "Either IPv4Address or IPv6Address must be supported.",
-                "CompareProperty": "IPv6Address",
-                "CompareType": "Absent",
-                "ReadRequirement": "Mandatory"
-              }]
-            },
-            "IPv6Address": {
-              "ReadRequirement": "Recommended",
-              "ConditionalRequirements": [{
-                "Purpose": "Either IPv4Address or IPv6Address must be supported.",
-                "CompareProperty": "IPv6Address",
-                "CompareType": "Absent",
-                "ReadRequirement": "Mandatory"
-              }]
-            },
-            "Port": {}
+              "Values": ["InfiniBand"]
+            }
           }
+        },
+        "Port": {
+          "ReadRequirement": "Recommended"
         }
       }
     },
@@ -130,32 +114,36 @@
             "SystemGUID": {}
           }
         },
+        "Links": {
+          "PropertyRequirements": {
+            "PhysicalNetworkPortAssignment": {}
+          }
+        },
         "MaxVirtualFunctions": {},
         "NetDevFuncCapabilities": {},
-        "PhysicalNetworkPortAssignment": {},
         "VirtualFunctionsEnabled": {}
       }
     },
     "NetworkDeviceFunctionCollection": {},
     "Port": {
+      "ReadRequirement": "Recommended",
       "ConditionalRequirements": [{
-          "SubordinateToResource": ["NetworkAdapter"],
+          "SubordinateToResource": ["NetworkAdapter", "PortCollection"],
           "ReadRequirement": "Mandatory"
       },
       {
-          "SubordinateToResource": ["Switch"],
+          "SubordinateToResource": ["Switch", "PortCollection"],
           "ReadRequirement": "Mandatory"
       }],
       "Purpose": "The Port object is used by both NetworkAdapter and Switch. Requirements for both are represented in this set of property requirements.",
       "PropertyRequirements": {
         "CurrentSpeedGbps": {},
-        "Enabled": {},
         "Id": {},
         "InterfaceEnabled": {},
         "LinkConfiguration": {
           "PropertyRequirements": {
             "AutoSpeedNegotiationCapable": {},
-            "AutoSpeedNegotationEnabled": {},
+            "AutoSpeedNegotiationEnabled": {},
             "CapableLinkSpeedGbps": {},
             "ConfiguredNetworkLinks": {}
           }
@@ -186,6 +174,7 @@
           }]
         },
         "SFP": {
+          "ReadRequirement": "IfImplemented",
           "PropertyRequirements": {
             "Status": {
               "PropertyRequirements": {

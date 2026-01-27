@@ -1,6 +1,5 @@
 {
     "@odata.type": "#LineOfServiceCollection.LineOfServiceCollection",
-    "Id": "1",
     "Name": "LinesOfService",
     "Members@odata.count": 5,
     "Members": [

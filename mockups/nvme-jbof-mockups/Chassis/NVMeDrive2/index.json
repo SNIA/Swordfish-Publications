@@ -1,5 +1,5 @@
 {
-    "@odata.type": "#Chassis.v1_15_0.Chassis",
+    "@odata.type": "#Chassis.v1_20_0.Chassis",
     "Id": "NVMeDrive2",
     "Name": "NVMeDrive2",
     "ChassisType": "Module",
@@ -9,7 +9,7 @@
     "SerialNumber": "529QB9450R6",
     "PartNumber": "166480-S23",
     "PowerState": "On",
-    "IndicatorLED": "Off",
+
     "Status": {
         "State": "Enabled",
         "Health": "OK"

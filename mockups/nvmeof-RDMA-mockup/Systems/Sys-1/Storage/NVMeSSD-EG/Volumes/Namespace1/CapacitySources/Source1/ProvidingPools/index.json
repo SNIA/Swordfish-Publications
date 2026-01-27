@@ -1,6 +1,7 @@
 {
     "@odata.type": "#StoragePoolCollection.StoragePoolCollection",
     "Members@odata.count": 1,
+    "Name": "ProvidingPools",
     "Members": [
         {
             "@odata.id": "/redfish/v1/Systems/Sys-1/Storage/NVMeSSD-EG/StoragePools/EnduranceGroup0"

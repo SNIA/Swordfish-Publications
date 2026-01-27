@@ -2,7 +2,7 @@
     "@odata.type": "#Volume.v1_8_0.Volume",
     "Name": "Volume 5",
     "Id": "5",
-    "Description": "Volume 5.",
+    "Description": "Volume 5",
     "Identifiers": [
         {
             "DurableNameFormat": "NAA",
@@ -24,7 +24,21 @@
     "BlockSizeBytes": 512,
     "CapacitySources": [
         {
-            "@odata.id": "/redfish/v1/StorageServices/1/Volumes/5/CapacitySources/Source1"
+          "@odata.type": "#Capacity.v1_2_0.CapacitySource",
+          "Id": "Source1",
+          "Name": "Source1",
+          "ProvidedCapacity": {
+              "Data": {
+                  "ConsumedBytes": 0,
+                  "AllocatedBytes": 10737418240,
+                  "GuaranteedBytes": 536870912,
+                  "ProvisionedBytes": 1099511627776
+              }
+          },
+          "ProvidingPools": {
+              "@odata.id": "/redfish/v1/StorageServices/1/Volumes/5/CapacitySources/Source1/ProvidingPools"
+          },
+          "@odata.id": "/redfish/v1/StorageServices/1/Volumes/5/CapacitySources/Source1"
         }
     ],
     "Capacity": {
@@ -51,9 +65,7 @@
     "ReplicaInfo": {
         "ReplicaState": "Synchronized",
         "ReplicaProgressStatus": "Completed",
-        "SourceReplica": {
-            "@odata.id": "https://10.1.22.18/redfish/v1/StorageServices/X/Volumes/A1x2"
-        }
+        "RemoteSourceReplica": "https://10.1.22.18/redfish/v1/StorageServices/X/Volumes/A1x2"
     },
     "@odata.id": "/redfish/v1/StorageServices/1/Volumes/5",
     "@Redfish.Copyright": "Copyright 2015-2022 SNIA. All rights reserved."

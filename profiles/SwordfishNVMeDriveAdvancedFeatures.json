@@ -1,7 +1,7 @@
 {
   "SchemaDefinition": "./SwordfishInteroperabilityProfile.v1_0_0.json",
   "ProfileName": "SwordfishNVMeDriveAdvancedFeatures",
-  "ProfileVersion": "1.0.1",
+  "ProfileVersion": "1.1.0",
   "OwningEntity": "SNIA.org",
   "Purpose": "Define requirements for resources and relationships for Advanced Features (implementing NVMe Endurance Groups and NVM Sets) on Swordfish conformant implementations of NVMe Drives.",
   "ContactInfo": "SNIA.org",
@@ -97,12 +97,7 @@
           }]
         },
         "Id": {},
-        "Identifiers": {
-          "PropertyRequirements": {
-            "DurableName": {},
-            "DurableNameFormat": {}
-          }
-        },
+        "Identifiers": {},
         "Links": {
           "PropertyRequirements": {
             "OwningStorageResource": {}
@@ -224,7 +219,8 @@
                   }]
                 }
               }
-            }
+            },
+            "EnduranceGroupIdentifier": {}
           }
         },
         "NVMeSetProperties": {
@@ -297,16 +293,6 @@
             }
           }
         },
-        "RotationSpeedRPM": {
-          "ConditionalRequirements": [{
-            "Purpose": "Required when MediaType != SSD. If SSD, do not implement.",
-            "CompareProperty": "MediaType",
-            "CompareType": "NotEqual",
-            "CompareValues": ["SSD"],
-            "Comparison": "Present",
-            "ReadRequirement": "Mandatory"
-          }]
-        },
         "Status": {
           "PropertyRequirements": {
             "State": {
@@ -318,9 +304,7 @@
               "Purpose": "This property is recommended as 'Do not implement' for this device and protocol type."
             }
           }
-        },
-        "StatusIndicator": {},
-        "WriteCacheEnabled": {}
+        }
       }
     }
   }

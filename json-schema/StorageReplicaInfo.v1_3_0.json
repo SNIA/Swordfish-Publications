@@ -350,8 +350,8 @@
                 },
                 "SourceReplica": {
                     "$ref": "http://redfish.dmtf.org/schemas/v1/odata-v4.json#/definitions/idRef",
-                    "description": "The resource that is the source of this replica.",
-                    "longDescription": "The value shall reference the resource that is the source of this replica.",
+                    "description": "The URI to the source replica when located on a different Swordfish service instance.",
+                    "longDescription": "The value shall contain the URI to the source replica when located on a different Swordfish service instance.",
                     "readonly": true,
                     "versionAdded": "v1_2_0"
                 },

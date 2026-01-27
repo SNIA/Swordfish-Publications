@@ -41,9 +41,11 @@ components:
           nullable: true
           readOnly: true
         Features:
-          $ref: '#/components/schemas/FeaturesRegistry_v1_0_0_FeaturesRegistryProperty'
           description: The pattern property indicates that a free-form string is the
             unique identifier for the feature within the registry.
+          items:
+            $ref: '#/components/schemas/FeaturesRegistry_v1_0_0_SupportedFeature'
+          type: array
           x-longDescription: The pattern property shall represent the suffix to be
             used in the FeatureId and shall be unique within this message registry.
         Id:

@@ -46,7 +46,7 @@
               "ReadRequirement": "Recommended",
               "ConditionalRequirements": [{
                 "Purpose": "Either IPv4Address or IPv6Address must be supported.",
-                "CompareProperty": "IPv6Address",
+                "CompareProperty": "IPv4Address",
                 "CompareType": "Absent",
                 "ReadRequirement": "Mandatory"
               }]

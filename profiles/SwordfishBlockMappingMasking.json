@@ -68,9 +68,6 @@
         "MappedVolumes": {
           "WriteRequirement": "Mandatory",
           "PropertyRequirements": {
-            "Members": {
-              "MinCount": 1
-            },
             "LogicalUnitNumber": {},
             "Volume": {}
           }

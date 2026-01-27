@@ -1,7 +1,7 @@
 {
     "@odata.type": "#NetworkInterfaceCollection.NetworkInterfaceCollection",
     "Name": "Network Interface Collection",
-    "Members@odata.count": "1",
+    "Members@odata.count": 1,
     "Members": [
         {
             "@odata.id": "/redfish/v1/Systems/OpaqueController1/NetworkInterfaces/1"

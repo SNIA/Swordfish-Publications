@@ -1,5 +1,6 @@
 {
     "@odata.type": "#DataStorageLoSCapabilities.v1_2_2.DataStorageLoSCapabilities",
+    "Id": "DataStorageLoSCapabilities",
     "Name": "DataStorageLoSCapabilities",
     "SupportedAccessCapabilities": [
         "Read",
@@ -13,7 +14,13 @@
     "SupportsSpaceEfficiency": true,
     "SupportedLinesOfService": [
         {
-            "@odata.id": "/redfish/v1/StorageServices/1/LinesOfService/DataSecurityLinesOfService"
+          "@odata.type": "#DataStorageLineOfService.v1_3_1.DataStorageLineOfService",
+          "Id": "HA-Thin",
+          "Name": "HA-Thin",
+          "RecoveryTimeObjectives": "OnlineActive",
+          "ProvisioningPolicy": "Thin",
+          "IsSpaceEfficient": true,
+          "@odata.id": "/redfish/v1/StorageServices/1/LinesOfService/DataStorageLinesOfService/HA-Thin"
         }
     ],
     "@odata.id": "/redfish/v1/StorageServices/1/DataStorageLoSCapabilities",

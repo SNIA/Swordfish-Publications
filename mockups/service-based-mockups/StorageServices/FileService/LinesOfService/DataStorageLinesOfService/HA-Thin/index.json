@@ -1,6 +1,8 @@
 {
     "@odata.type": "#DataStorageLineOfService.v1_3_1.DataStorageLineOfService",
+    "Id": "HA-Thin",
     "Name": "HA-Thin",
+
     "RecoveryTimeObjectives": "OnlineActive",
     "ProvisioningPolicy": "Thin",
     "IsSpaceEfficient": true,

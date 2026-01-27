@@ -23,8 +23,15 @@
             "SupportsTrafficBasedKeepAlive": false,
             "SupportsExceedingPowerOfNonOperationalState": false,
             "Supports128BitHostId": false
-        }
+        },
+      "NVMeSMARTCriticalWarnings": {
+        "MediaInReadOnly": false,
+        "OverallSubsystemDegraded": false,
+        "SpareCapacityWornOut": false
+      },
+      "MaxQueueSize": 1
     },
+
     "Links": {
         "NetworkDeviceFunctions": [
             {

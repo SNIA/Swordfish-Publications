@@ -1,5 +1,5 @@
 {
-    "@odata.type": "#Endpoint.v1_5_1.Endpoint",
+    "@odata.type": "#Endpoint.v1_7_0.Endpoint",
     "Id": "D2-NDF11100",
     "Name": "Drive1 NDF 111000 (Target)",
     "EndpointProtocol": "Ethernet",
@@ -18,6 +18,9 @@
             }
         }
     ],
+    "IPTransportDetails": [{
+      "TransportProtocol": "Ethernet"
+    }],
     "Links": {},
     "@odata.id": "/redfish/v1/Fabrics/Ethernet/Endpoints/D2-NDF11100",
     "@Redfish.Copyright": "Copyright 2015-2022 SNIA. All rights reserved."

@@ -1,5 +1,5 @@
 {
-    "@odata.type": "#Endpoint.v1_4_0.Endpoint",
+    "@odata.type": "#Endpoint.v1_7_0.Endpoint",
     "Id": "TargetEndpoint1",
     "Name": "TargetEndpoint1",
     "Description": "iSCSI target Endpoint 5",

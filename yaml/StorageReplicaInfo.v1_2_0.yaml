@@ -243,10 +243,11 @@ components:
             null.
         SourceReplica:
           $ref: http://redfish.dmtf.org/schemas/v1/odata-v4.yaml#/components/schemas/odata-v4_idRef
-          description: The resource that is the source of this replica.
+          description: The URI to the source replica when located on a different Swordfish
+            service instance.
           readOnly: true
-          x-longDescription: The value shall reference the resource that is the source
-            of this replica.
+          x-longDescription: The value shall contain the URI to the source replica
+            when located on a different Swordfish service instance.
           x-versionAdded: v1_2_0
         SyncMaintained:
           description: Synchronization is maintained.

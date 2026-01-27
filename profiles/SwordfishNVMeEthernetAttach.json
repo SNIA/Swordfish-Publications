@@ -1,7 +1,7 @@
 {
   "SchemaDefinition": "./SwordfishInteroperabilityProfile.v1_0_0.json",
-  "ProfileName": "SwordfishNVMeDriveEthernetAttach",
-  "ProfileVersion": "1.0.1",
+  "ProfileName": "SwordfishNVMeEthernetAttach",
+  "ProfileVersion": "1.1.0",
   "OwningEntity": "SNIA.org",
   "Purpose": "Define requirements for resources and relationships for Ethernet Attach support on Swordfish conformant implementations of NVMe Drives.",
   "ContactInfo": "SNIA.org",
@@ -119,10 +119,10 @@
         "DeviceEnabled": {},
         "Ethernet": {
           "PropertyRequirements": {
-            "MacAddress": {},
+            "MACAddress": {},
             "MTUSize": {},
             "MTUSizeMaximum": {},
-            "PermanentMacAddress": {}
+            "PermanentMACAddress": {}
           }
         },
         "FibreChannel": {
@@ -146,7 +146,7 @@
         "Name": {},
         "NetDevFuncCapabilities": {},
         "NetDevFuncType": {},
-        "PhysicalNetworkPortAssignment": {},
+
         "iSCSIBoot": {
           "ReadRequirement": "None",
           "Purpose": "This property is recommended as 'Do not implement' for this device and protocol type."
@@ -161,7 +161,8 @@
           "PropertyRequirements": {
             "FlowControlConfiguration": {},
             "FlowControlStatus": {},
-            "SupportedEthernetCapabilities": {}
+            "EEEEnabled": {},
+            "WakeOnLANEnabled": {}
           }
         },
         "FibreChannel": {

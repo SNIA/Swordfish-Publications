@@ -2,7 +2,10 @@
     "@odata.type": "#Volume.v1_8_0.Volume",
     "Id": "1",
     "Name": "Namespace 1",
-    "LogicalUnitNumber": 1,
+    "Description": "A Namespace is a quantity of non-volatile memory that may be formatted into logical blocks. When formatted, a namespace of size n is a collection of logical blocks with logical block addresses from 0 to (n-1). NVMe systems can support multiple namespaces.",
+    "DisplayName": "DB Vol 1",
+    "RAIDType": "None",
+
     "Status": {
         "State": "Enabled",
         "Health": "OK"
@@ -13,6 +16,7 @@
             "DurableName": "nqn.2014-08.org.nvmexpress:uuid:6c5fe566-10e6-4fb6-aad4-8b4159029384"
         }
     ],
+    "BlockSizeBytes": 5368709120,
     "RemainingCapacityPercent": 100,
     "Capacity": {
         "Data": {
@@ -22,7 +26,18 @@
     },
     "CapacitySources": [
         {
-            "@odata.id": "/redfish/v1/Storage/FabricAttachArray/StoragePools/NVMeSet1/CapacitySources/Source1"
+          "@odata.type": "#Capacity.v1_2_0.CapacitySource",
+          "Id": "Source1",
+          "Name": "Source1",
+          "ProvidedCapacity": {
+              "Data": {
+                  "AllocatedBytes": 10737418240
+              }
+          },
+          "ProvidingPools": {
+              "@odata.id": "/redfish/v1/Storage/FabricAttachArray/StoragePools/EnduranceGroup1/CapacitySources/Source1/ProvidingPools"
+          },
+          "@odata.id": "/redfish/v1/Storage/FabricAttachArray/StoragePools/NVMeSet1/CapacitySources/Source1"
         }
     ],
     "NVMeNamespaceProperties": {

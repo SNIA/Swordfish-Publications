@@ -45,7 +45,7 @@ info:
   description: This contains the definition of the Swordfish extensions to a Redfish
     service.
   title: Swordfish API
-  version: v1.2.4
+  version: v1.2.4a
   x-copyright: Copyright 2015-2022 Storage Networking Industry Association (SNIA),
     USA. All rights reserved.
 openapi: 3.0.1
@@ -3920,7 +3920,7 @@ paths:
           content:
             application/json:
               schema:
-                $ref: http://redfish.dmtf.org/schemas/swordfish/v1/ConsistencyGroup.v1_0_1.yaml#/components/schemas/ConsistencyGroup_v1_0_1_ConsistencyGroup
+                $ref: http://redfish.dmtf.org/schemas/swordfish/v1/ConsistencyGroup.v1_1_0.yaml#/components/schemas/ConsistencyGroup_v1_1_0_ConsistencyGroup
           description: The response contains a representation of the ConsistencyGroup
             resource
         '202':
@@ -3956,7 +3956,7 @@ paths:
           content:
             application/json:
               schema:
-                $ref: http://redfish.dmtf.org/schemas/swordfish/v1/ConsistencyGroup.v1_0_1.yaml#/components/schemas/ConsistencyGroup_v1_0_1_ConsistencyGroup
+                $ref: http://redfish.dmtf.org/schemas/swordfish/v1/ConsistencyGroup.v1_1_0.yaml#/components/schemas/ConsistencyGroup_v1_1_0_ConsistencyGroup
           description: The response contains a representation of the ConsistencyGroup
             resource
         default:
@@ -3983,14 +3983,14 @@ paths:
         content:
           application/json:
             schema:
-              $ref: http://redfish.dmtf.org/schemas/swordfish/v1/ConsistencyGroup.v1_0_1.yaml#/components/schemas/ConsistencyGroup_v1_0_1_ConsistencyGroup
+              $ref: http://redfish.dmtf.org/schemas/swordfish/v1/ConsistencyGroup.v1_1_0.yaml#/components/schemas/ConsistencyGroup_v1_1_0_ConsistencyGroup
         required: true
       responses:
         '200':
           content:
             application/json:
               schema:
-                $ref: http://redfish.dmtf.org/schemas/swordfish/v1/ConsistencyGroup.v1_0_1.yaml#/components/schemas/ConsistencyGroup_v1_0_1_ConsistencyGroup
+                $ref: http://redfish.dmtf.org/schemas/swordfish/v1/ConsistencyGroup.v1_1_0.yaml#/components/schemas/ConsistencyGroup_v1_1_0_ConsistencyGroup
           description: The response contains a representation of the ConsistencyGroup
             resource
         '202':
@@ -4025,14 +4025,14 @@ paths:
         content:
           application/json:
             schema:
-              $ref: http://redfish.dmtf.org/schemas/swordfish/v1/ConsistencyGroup.v1_0_1.yaml#/components/schemas/ConsistencyGroup_v1_0_1_ConsistencyGroup
+              $ref: http://redfish.dmtf.org/schemas/swordfish/v1/ConsistencyGroup.v1_1_0.yaml#/components/schemas/ConsistencyGroup_v1_1_0_ConsistencyGroup
         required: true
       responses:
         '200':
           content:
             application/json:
               schema:
-                $ref: http://redfish.dmtf.org/schemas/swordfish/v1/ConsistencyGroup.v1_0_1.yaml#/components/schemas/ConsistencyGroup_v1_0_1_ConsistencyGroup
+                $ref: http://redfish.dmtf.org/schemas/swordfish/v1/ConsistencyGroup.v1_1_0.yaml#/components/schemas/ConsistencyGroup_v1_1_0_ConsistencyGroup
           description: The response contains a representation of the ConsistencyGroup
             resource
         '202':
@@ -4068,7 +4068,7 @@ paths:
         content:
           application/json:
             schema:
-              $ref: http://redfish.dmtf.org/schemas/swordfish/v1/ConsistencyGroup.v1_0_1.yaml#/components/schemas/ConsistencyGroup_v1_0_1_AssignReplicaTargetRequestBody
+              $ref: http://redfish.dmtf.org/schemas/swordfish/v1/ConsistencyGroup.v1_1_0.yaml#/components/schemas/ConsistencyGroup_v1_1_0_AssignReplicaTargetRequestBody
         required: true
       responses:
         '200':
@@ -4118,7 +4118,7 @@ paths:
         content:
           application/json:
             schema:
-              $ref: http://redfish.dmtf.org/schemas/swordfish/v1/ConsistencyGroup.v1_0_1.yaml#/components/schemas/ConsistencyGroup_v1_0_1_CreateReplicaTargetRequestBody
+              $ref: http://redfish.dmtf.org/schemas/swordfish/v1/ConsistencyGroup.v1_1_0.yaml#/components/schemas/ConsistencyGroup_v1_1_0_CreateReplicaTargetRequestBody
         required: true
       responses:
         '200':
@@ -4168,7 +4168,7 @@ paths:
         content:
           application/json:
             schema:
-              $ref: http://redfish.dmtf.org/schemas/swordfish/v1/ConsistencyGroup.v1_0_1.yaml#/components/schemas/ConsistencyGroup_v1_0_1_RemoveReplicaRelationshipRequestBody
+              $ref: http://redfish.dmtf.org/schemas/swordfish/v1/ConsistencyGroup.v1_1_0.yaml#/components/schemas/ConsistencyGroup_v1_1_0_RemoveReplicaRelationshipRequestBody
         required: true
       responses:
         '200':
@@ -4218,7 +4218,7 @@ paths:
         content:
           application/json:
             schema:
-              $ref: http://redfish.dmtf.org/schemas/swordfish/v1/ConsistencyGroup.v1_0_1.yaml#/components/schemas/ConsistencyGroup_v1_0_1_ResumeReplicationRequestBody
+              $ref: http://redfish.dmtf.org/schemas/swordfish/v1/ConsistencyGroup.v1_1_0.yaml#/components/schemas/ConsistencyGroup_v1_1_0_ResumeReplicationRequestBody
         required: true
       responses:
         '200':
@@ -4268,7 +4268,7 @@ paths:
         content:
           application/json:
             schema:
-              $ref: http://redfish.dmtf.org/schemas/swordfish/v1/ConsistencyGroup.v1_0_1.yaml#/components/schemas/ConsistencyGroup_v1_0_1_ReverseReplicationRelationshipRequestBody
+              $ref: http://redfish.dmtf.org/schemas/swordfish/v1/ConsistencyGroup.v1_1_0.yaml#/components/schemas/ConsistencyGroup_v1_1_0_ReverseReplicationRelationshipRequestBody
         required: true
       responses:
         '200':
@@ -4318,7 +4318,7 @@ paths:
         content:
           application/json:
             schema:
-              $ref: http://redfish.dmtf.org/schemas/swordfish/v1/ConsistencyGroup.v1_0_1.yaml#/components/schemas/ConsistencyGroup_v1_0_1_SplitReplicationRequestBody
+              $ref: http://redfish.dmtf.org/schemas/swordfish/v1/ConsistencyGroup.v1_1_0.yaml#/components/schemas/ConsistencyGroup_v1_1_0_SplitReplicationRequestBody
         required: true
       responses:
         '200':
@@ -4366,7 +4366,7 @@ paths:
         content:
           application/json:
             schema:
-              $ref: http://redfish.dmtf.org/schemas/swordfish/v1/ConsistencyGroup.v1_0_1.yaml#/components/schemas/ConsistencyGroup_v1_0_1_SuspendReplicationRequestBody
+              $ref: http://redfish.dmtf.org/schemas/swordfish/v1/ConsistencyGroup.v1_1_0.yaml#/components/schemas/ConsistencyGroup_v1_1_0_SuspendReplicationRequestBody
         required: true
       responses:
         '200':
@@ -15387,7 +15387,7 @@ paths:
           content:
             application/json:
               schema:
-                $ref: http://redfish.dmtf.org/schemas/swordfish/v1/ConsistencyGroup.v1_0_1.yaml#/components/schemas/ConsistencyGroup_v1_0_1_ConsistencyGroup
+                $ref: http://redfish.dmtf.org/schemas/swordfish/v1/ConsistencyGroup.v1_1_0.yaml#/components/schemas/ConsistencyGroup_v1_1_0_ConsistencyGroup
           description: The response contains a representation of the ConsistencyGroup
             resource
         '202':
@@ -15423,7 +15423,7 @@ paths:
           content:
             application/json:
               schema:
-                $ref: http://redfish.dmtf.org/schemas/swordfish/v1/ConsistencyGroup.v1_0_1.yaml#/components/schemas/ConsistencyGroup_v1_0_1_ConsistencyGroup
+                $ref: http://redfish.dmtf.org/schemas/swordfish/v1/ConsistencyGroup.v1_1_0.yaml#/components/schemas/ConsistencyGroup_v1_1_0_ConsistencyGroup
           description: The response contains a representation of the ConsistencyGroup
             resource
         default:
@@ -15450,14 +15450,14 @@ paths:
         content:
           application/json:
             schema:
-              $ref: http://redfish.dmtf.org/schemas/swordfish/v1/ConsistencyGroup.v1_0_1.yaml#/components/schemas/ConsistencyGroup_v1_0_1_ConsistencyGroup
+              $ref: http://redfish.dmtf.org/schemas/swordfish/v1/ConsistencyGroup.v1_1_0.yaml#/components/schemas/ConsistencyGroup_v1_1_0_ConsistencyGroup
         required: true
       responses:
         '200':
           content:
             application/json:
               schema:
-                $ref: http://redfish.dmtf.org/schemas/swordfish/v1/ConsistencyGroup.v1_0_1.yaml#/components/schemas/ConsistencyGroup_v1_0_1_ConsistencyGroup
+                $ref: http://redfish.dmtf.org/schemas/swordfish/v1/ConsistencyGroup.v1_1_0.yaml#/components/schemas/ConsistencyGroup_v1_1_0_ConsistencyGroup
           description: The response contains a representation of the ConsistencyGroup
             resource
         '202':
@@ -15492,14 +15492,14 @@ paths:
         content:
           application/json:
             schema:
-              $ref: http://redfish.dmtf.org/schemas/swordfish/v1/ConsistencyGroup.v1_0_1.yaml#/components/schemas/ConsistencyGroup_v1_0_1_ConsistencyGroup
+              $ref: http://redfish.dmtf.org/schemas/swordfish/v1/ConsistencyGroup.v1_1_0.yaml#/components/schemas/ConsistencyGroup_v1_1_0_ConsistencyGroup
         required: true
       responses:
         '200':
           content:
             application/json:
               schema:
-                $ref: http://redfish.dmtf.org/schemas/swordfish/v1/ConsistencyGroup.v1_0_1.yaml#/components/schemas/ConsistencyGroup_v1_0_1_ConsistencyGroup
+                $ref: http://redfish.dmtf.org/schemas/swordfish/v1/ConsistencyGroup.v1_1_0.yaml#/components/schemas/ConsistencyGroup_v1_1_0_ConsistencyGroup
           description: The response contains a representation of the ConsistencyGroup
             resource
         '202':
@@ -15535,7 +15535,7 @@ paths:
         content:
           application/json:
             schema:
-              $ref: http://redfish.dmtf.org/schemas/swordfish/v1/ConsistencyGroup.v1_0_1.yaml#/components/schemas/ConsistencyGroup_v1_0_1_AssignReplicaTargetRequestBody
+              $ref: http://redfish.dmtf.org/schemas/swordfish/v1/ConsistencyGroup.v1_1_0.yaml#/components/schemas/ConsistencyGroup_v1_1_0_AssignReplicaTargetRequestBody
         required: true
       responses:
         '200':
@@ -15585,7 +15585,7 @@ paths:
         content:
           application/json:
             schema:
-              $ref: http://redfish.dmtf.org/schemas/swordfish/v1/ConsistencyGroup.v1_0_1.yaml#/components/schemas/ConsistencyGroup_v1_0_1_CreateReplicaTargetRequestBody
+              $ref: http://redfish.dmtf.org/schemas/swordfish/v1/ConsistencyGroup.v1_1_0.yaml#/components/schemas/ConsistencyGroup_v1_1_0_CreateReplicaTargetRequestBody
         required: true
       responses:
         '200':
@@ -15635,7 +15635,7 @@ paths:
         content:
           application/json:
             schema:
-              $ref: http://redfish.dmtf.org/schemas/swordfish/v1/ConsistencyGroup.v1_0_1.yaml#/components/schemas/ConsistencyGroup_v1_0_1_RemoveReplicaRelationshipRequestBody
+              $ref: http://redfish.dmtf.org/schemas/swordfish/v1/ConsistencyGroup.v1_1_0.yaml#/components/schemas/ConsistencyGroup_v1_1_0_RemoveReplicaRelationshipRequestBody
         required: true
       responses:
         '200':
@@ -15685,7 +15685,7 @@ paths:
         content:
           application/json:
             schema:
-              $ref: http://redfish.dmtf.org/schemas/swordfish/v1/ConsistencyGroup.v1_0_1.yaml#/components/schemas/ConsistencyGroup_v1_0_1_ResumeReplicationRequestBody
+              $ref: http://redfish.dmtf.org/schemas/swordfish/v1/ConsistencyGroup.v1_1_0.yaml#/components/schemas/ConsistencyGroup_v1_1_0_ResumeReplicationRequestBody
         required: true
       responses:
         '200':
@@ -15735,7 +15735,7 @@ paths:
         content:
           application/json:
             schema:
-              $ref: http://redfish.dmtf.org/schemas/swordfish/v1/ConsistencyGroup.v1_0_1.yaml#/components/schemas/ConsistencyGroup_v1_0_1_ReverseReplicationRelationshipRequestBody
+              $ref: http://redfish.dmtf.org/schemas/swordfish/v1/ConsistencyGroup.v1_1_0.yaml#/components/schemas/ConsistencyGroup_v1_1_0_ReverseReplicationRelationshipRequestBody
         required: true
       responses:
         '200':
@@ -15785,7 +15785,7 @@ paths:
         content:
           application/json:
             schema:
-              $ref: http://redfish.dmtf.org/schemas/swordfish/v1/ConsistencyGroup.v1_0_1.yaml#/components/schemas/ConsistencyGroup_v1_0_1_SplitReplicationRequestBody
+              $ref: http://redfish.dmtf.org/schemas/swordfish/v1/ConsistencyGroup.v1_1_0.yaml#/components/schemas/ConsistencyGroup_v1_1_0_SplitReplicationRequestBody
         required: true
       responses:
         '200':
@@ -15833,7 +15833,7 @@ paths:
         content:
           application/json:
             schema:
-              $ref: http://redfish.dmtf.org/schemas/swordfish/v1/ConsistencyGroup.v1_0_1.yaml#/components/schemas/ConsistencyGroup_v1_0_1_SuspendReplicationRequestBody
+              $ref: http://redfish.dmtf.org/schemas/swordfish/v1/ConsistencyGroup.v1_1_0.yaml#/components/schemas/ConsistencyGroup_v1_1_0_SuspendReplicationRequestBody
         required: true
       responses:
         '200':
@@ -27634,7 +27634,7 @@ paths:
           content:
             application/json:
               schema:
-                $ref: http://redfish.dmtf.org/schemas/swordfish/v1/ConsistencyGroup.v1_0_1.yaml#/components/schemas/ConsistencyGroup_v1_0_1_ConsistencyGroup
+                $ref: http://redfish.dmtf.org/schemas/swordfish/v1/ConsistencyGroup.v1_1_0.yaml#/components/schemas/ConsistencyGroup_v1_1_0_ConsistencyGroup
           description: The response contains a representation of the ConsistencyGroup
             resource
         '202':
@@ -27676,7 +27676,7 @@ paths:
           content:
             application/json:
               schema:
-                $ref: http://redfish.dmtf.org/schemas/swordfish/v1/ConsistencyGroup.v1_0_1.yaml#/components/schemas/ConsistencyGroup_v1_0_1_ConsistencyGroup
+                $ref: http://redfish.dmtf.org/schemas/swordfish/v1/ConsistencyGroup.v1_1_0.yaml#/components/schemas/ConsistencyGroup_v1_1_0_ConsistencyGroup
           description: The response contains a representation of the ConsistencyGroup
             resource
         default:
@@ -27709,14 +27709,14 @@ paths:
         content:
           application/json:
             schema:
-              $ref: http://redfish.dmtf.org/schemas/swordfish/v1/ConsistencyGroup.v1_0_1.yaml#/components/schemas/ConsistencyGroup_v1_0_1_ConsistencyGroup
+              $ref: http://redfish.dmtf.org/schemas/swordfish/v1/ConsistencyGroup.v1_1_0.yaml#/components/schemas/ConsistencyGroup_v1_1_0_ConsistencyGroup
         required: true
       responses:
         '200':
           content:
             application/json:
               schema:
-                $ref: http://redfish.dmtf.org/schemas/swordfish/v1/ConsistencyGroup.v1_0_1.yaml#/components/schemas/ConsistencyGroup_v1_0_1_ConsistencyGroup
+                $ref: http://redfish.dmtf.org/schemas/swordfish/v1/ConsistencyGroup.v1_1_0.yaml#/components/schemas/ConsistencyGroup_v1_1_0_ConsistencyGroup
           description: The response contains a representation of the ConsistencyGroup
             resource
         '202':
@@ -27757,14 +27757,14 @@ paths:
         content:
           application/json:
             schema:
-              $ref: http://redfish.dmtf.org/schemas/swordfish/v1/ConsistencyGroup.v1_0_1.yaml#/components/schemas/ConsistencyGroup_v1_0_1_ConsistencyGroup
+              $ref: http://redfish.dmtf.org/schemas/swordfish/v1/ConsistencyGroup.v1_1_0.yaml#/components/schemas/ConsistencyGroup_v1_1_0_ConsistencyGroup
         required: true
       responses:
         '200':
           content:
             application/json:
               schema:
-                $ref: http://redfish.dmtf.org/schemas/swordfish/v1/ConsistencyGroup.v1_0_1.yaml#/components/schemas/ConsistencyGroup_v1_0_1_ConsistencyGroup
+                $ref: http://redfish.dmtf.org/schemas/swordfish/v1/ConsistencyGroup.v1_1_0.yaml#/components/schemas/ConsistencyGroup_v1_1_0_ConsistencyGroup
           description: The response contains a representation of the ConsistencyGroup
             resource
         '202':
@@ -27806,7 +27806,7 @@ paths:
         content:
           application/json:
             schema:
-              $ref: http://redfish.dmtf.org/schemas/swordfish/v1/ConsistencyGroup.v1_0_1.yaml#/components/schemas/ConsistencyGroup_v1_0_1_AssignReplicaTargetRequestBody
+              $ref: http://redfish.dmtf.org/schemas/swordfish/v1/ConsistencyGroup.v1_1_0.yaml#/components/schemas/ConsistencyGroup_v1_1_0_AssignReplicaTargetRequestBody
         required: true
       responses:
         '200':
@@ -27862,7 +27862,7 @@ paths:
         content:
           application/json:
             schema:
-              $ref: http://redfish.dmtf.org/schemas/swordfish/v1/ConsistencyGroup.v1_0_1.yaml#/components/schemas/ConsistencyGroup_v1_0_1_CreateReplicaTargetRequestBody
+              $ref: http://redfish.dmtf.org/schemas/swordfish/v1/ConsistencyGroup.v1_1_0.yaml#/components/schemas/ConsistencyGroup_v1_1_0_CreateReplicaTargetRequestBody
         required: true
       responses:
         '200':
@@ -27918,7 +27918,7 @@ paths:
         content:
           application/json:
             schema:
-              $ref: http://redfish.dmtf.org/schemas/swordfish/v1/ConsistencyGroup.v1_0_1.yaml#/components/schemas/ConsistencyGroup_v1_0_1_RemoveReplicaRelationshipRequestBody
+              $ref: http://redfish.dmtf.org/schemas/swordfish/v1/ConsistencyGroup.v1_1_0.yaml#/components/schemas/ConsistencyGroup_v1_1_0_RemoveReplicaRelationshipRequestBody
         required: true
       responses:
         '200':
@@ -27974,7 +27974,7 @@ paths:
         content:
           application/json:
             schema:
-              $ref: http://redfish.dmtf.org/schemas/swordfish/v1/ConsistencyGroup.v1_0_1.yaml#/components/schemas/ConsistencyGroup_v1_0_1_ResumeReplicationRequestBody
+              $ref: http://redfish.dmtf.org/schemas/swordfish/v1/ConsistencyGroup.v1_1_0.yaml#/components/schemas/ConsistencyGroup_v1_1_0_ResumeReplicationRequestBody
         required: true
       responses:
         '200':
@@ -28030,7 +28030,7 @@ paths:
         content:
           application/json:
             schema:
-              $ref: http://redfish.dmtf.org/schemas/swordfish/v1/ConsistencyGroup.v1_0_1.yaml#/components/schemas/ConsistencyGroup_v1_0_1_ReverseReplicationRelationshipRequestBody
+              $ref: http://redfish.dmtf.org/schemas/swordfish/v1/ConsistencyGroup.v1_1_0.yaml#/components/schemas/ConsistencyGroup_v1_1_0_ReverseReplicationRelationshipRequestBody
         required: true
       responses:
         '200':
@@ -28086,7 +28086,7 @@ paths:
         content:
           application/json:
             schema:
-              $ref: http://redfish.dmtf.org/schemas/swordfish/v1/ConsistencyGroup.v1_0_1.yaml#/components/schemas/ConsistencyGroup_v1_0_1_SplitReplicationRequestBody
+              $ref: http://redfish.dmtf.org/schemas/swordfish/v1/ConsistencyGroup.v1_1_0.yaml#/components/schemas/ConsistencyGroup_v1_1_0_SplitReplicationRequestBody
         required: true
       responses:
         '200':
@@ -28140,7 +28140,7 @@ paths:
         content:
           application/json:
             schema:
-              $ref: http://redfish.dmtf.org/schemas/swordfish/v1/ConsistencyGroup.v1_0_1.yaml#/components/schemas/ConsistencyGroup_v1_0_1_SuspendReplicationRequestBody
+              $ref: http://redfish.dmtf.org/schemas/swordfish/v1/ConsistencyGroup.v1_1_0.yaml#/components/schemas/ConsistencyGroup_v1_1_0_SuspendReplicationRequestBody
         required: true
       responses:
         '200':
@@ -28651,7 +28651,7 @@ paths:
           content:
             application/json:
               schema:
-                $ref: http://redfish.dmtf.org/schemas/swordfish/v1/ConsistencyGroup.v1_0_1.yaml#/components/schemas/ConsistencyGroup_v1_0_1_ConsistencyGroup
+                $ref: http://redfish.dmtf.org/schemas/swordfish/v1/ConsistencyGroup.v1_1_0.yaml#/components/schemas/ConsistencyGroup_v1_1_0_ConsistencyGroup
           description: The response contains a representation of the ConsistencyGroup
             resource
         '202':
@@ -28693,7 +28693,7 @@ paths:
           content:
             application/json:
               schema:
-                $ref: http://redfish.dmtf.org/schemas/swordfish/v1/ConsistencyGroup.v1_0_1.yaml#/components/schemas/ConsistencyGroup_v1_0_1_ConsistencyGroup
+                $ref: http://redfish.dmtf.org/schemas/swordfish/v1/ConsistencyGroup.v1_1_0.yaml#/components/schemas/ConsistencyGroup_v1_1_0_ConsistencyGroup
           description: The response contains a representation of the ConsistencyGroup
             resource
         default:
@@ -28726,14 +28726,14 @@ paths:
         content:
           application/json:
             schema:
-              $ref: http://redfish.dmtf.org/schemas/swordfish/v1/ConsistencyGroup.v1_0_1.yaml#/components/schemas/ConsistencyGroup_v1_0_1_ConsistencyGroup
+              $ref: http://redfish.dmtf.org/schemas/swordfish/v1/ConsistencyGroup.v1_1_0.yaml#/components/schemas/ConsistencyGroup_v1_1_0_ConsistencyGroup
         required: true
       responses:
         '200':
           content:
             application/json:
               schema:
-                $ref: http://redfish.dmtf.org/schemas/swordfish/v1/ConsistencyGroup.v1_0_1.yaml#/components/schemas/ConsistencyGroup_v1_0_1_ConsistencyGroup
+                $ref: http://redfish.dmtf.org/schemas/swordfish/v1/ConsistencyGroup.v1_1_0.yaml#/components/schemas/ConsistencyGroup_v1_1_0_ConsistencyGroup
           description: The response contains a representation of the ConsistencyGroup
             resource
         '202':
@@ -28774,14 +28774,14 @@ paths:
         content:
           application/json:
             schema:
-              $ref: http://redfish.dmtf.org/schemas/swordfish/v1/ConsistencyGroup.v1_0_1.yaml#/components/schemas/ConsistencyGroup_v1_0_1_ConsistencyGroup
+              $ref: http://redfish.dmtf.org/schemas/swordfish/v1/ConsistencyGroup.v1_1_0.yaml#/components/schemas/ConsistencyGroup_v1_1_0_ConsistencyGroup
         required: true
       responses:
         '200':
           content:
             application/json:
               schema:
-                $ref: http://redfish.dmtf.org/schemas/swordfish/v1/ConsistencyGroup.v1_0_1.yaml#/components/schemas/ConsistencyGroup_v1_0_1_ConsistencyGroup
+                $ref: http://redfish.dmtf.org/schemas/swordfish/v1/ConsistencyGroup.v1_1_0.yaml#/components/schemas/ConsistencyGroup_v1_1_0_ConsistencyGroup
           description: The response contains a representation of the ConsistencyGroup
             resource
         '202':
@@ -28823,7 +28823,7 @@ paths:
         content:
           application/json:
             schema:
-              $ref: http://redfish.dmtf.org/schemas/swordfish/v1/ConsistencyGroup.v1_0_1.yaml#/components/schemas/ConsistencyGroup_v1_0_1_AssignReplicaTargetRequestBody
+              $ref: http://redfish.dmtf.org/schemas/swordfish/v1/ConsistencyGroup.v1_1_0.yaml#/components/schemas/ConsistencyGroup_v1_1_0_AssignReplicaTargetRequestBody
         required: true
       responses:
         '200':
@@ -28879,7 +28879,7 @@ paths:
         content:
           application/json:
             schema:
-              $ref: http://redfish.dmtf.org/schemas/swordfish/v1/ConsistencyGroup.v1_0_1.yaml#/components/schemas/ConsistencyGroup_v1_0_1_CreateReplicaTargetRequestBody
+              $ref: http://redfish.dmtf.org/schemas/swordfish/v1/ConsistencyGroup.v1_1_0.yaml#/components/schemas/ConsistencyGroup_v1_1_0_CreateReplicaTargetRequestBody
         required: true
       responses:
         '200':
@@ -28935,7 +28935,7 @@ paths:
         content:
           application/json:
             schema:
-              $ref: http://redfish.dmtf.org/schemas/swordfish/v1/ConsistencyGroup.v1_0_1.yaml#/components/schemas/ConsistencyGroup_v1_0_1_RemoveReplicaRelationshipRequestBody
+              $ref: http://redfish.dmtf.org/schemas/swordfish/v1/ConsistencyGroup.v1_1_0.yaml#/components/schemas/ConsistencyGroup_v1_1_0_RemoveReplicaRelationshipRequestBody
         required: true
       responses:
         '200':
@@ -28991,7 +28991,7 @@ paths:
         content:
           application/json:
             schema:
-              $ref: http://redfish.dmtf.org/schemas/swordfish/v1/ConsistencyGroup.v1_0_1.yaml#/components/schemas/ConsistencyGroup_v1_0_1_ResumeReplicationRequestBody
+              $ref: http://redfish.dmtf.org/schemas/swordfish/v1/ConsistencyGroup.v1_1_0.yaml#/components/schemas/ConsistencyGroup_v1_1_0_ResumeReplicationRequestBody
         required: true
       responses:
         '200':
@@ -29047,7 +29047,7 @@ paths:
         content:
           application/json:
             schema:
-              $ref: http://redfish.dmtf.org/schemas/swordfish/v1/ConsistencyGroup.v1_0_1.yaml#/components/schemas/ConsistencyGroup_v1_0_1_ReverseReplicationRelationshipRequestBody
+              $ref: http://redfish.dmtf.org/schemas/swordfish/v1/ConsistencyGroup.v1_1_0.yaml#/components/schemas/ConsistencyGroup_v1_1_0_ReverseReplicationRelationshipRequestBody
         required: true
       responses:
         '200':
@@ -29103,7 +29103,7 @@ paths:
         content:
           application/json:
             schema:
-              $ref: http://redfish.dmtf.org/schemas/swordfish/v1/ConsistencyGroup.v1_0_1.yaml#/components/schemas/ConsistencyGroup_v1_0_1_SplitReplicationRequestBody
+              $ref: http://redfish.dmtf.org/schemas/swordfish/v1/ConsistencyGroup.v1_1_0.yaml#/components/schemas/ConsistencyGroup_v1_1_0_SplitReplicationRequestBody
         required: true
       responses:
         '200':
@@ -29157,7 +29157,7 @@ paths:
         content:
           application/json:
             schema:
-              $ref: http://redfish.dmtf.org/schemas/swordfish/v1/ConsistencyGroup.v1_0_1.yaml#/components/schemas/ConsistencyGroup_v1_0_1_SuspendReplicationRequestBody
+              $ref: http://redfish.dmtf.org/schemas/swordfish/v1/ConsistencyGroup.v1_1_0.yaml#/components/schemas/ConsistencyGroup_v1_1_0_SuspendReplicationRequestBody
         required: true
       responses:
         '200':

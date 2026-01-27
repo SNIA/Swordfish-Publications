@@ -21,7 +21,7 @@
     }
   ],
   "IPTransportDetails": [{
-    "TransportProtocol": "RoCEv2",
+    "TransportProtocol": "Ethernet",
     "IPv4Address": {
       "Address": "192.168.22.1"
     },

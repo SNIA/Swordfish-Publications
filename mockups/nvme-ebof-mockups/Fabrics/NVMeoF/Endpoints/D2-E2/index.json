@@ -28,7 +28,7 @@
     ],
     "IPTransportDetails": [
         {
-            "TransportProtocol": "RoCEv2",
+            "TransportProtocol": "Ethernet",
             "IPv4Address": {
                 "Address": "192.168.155.23"
             },
@@ -43,6 +43,7 @@
         "@odata.id": "/redfish/v1/Fabrics/NVMeoF/Connections/1"
         }]
     },
+    "Links": {},
     "@odata.id": "/redfish/v1/Fabrics/NVMeoF/Endpoints/D1-E2",
     "@Redfish.Copyright": "Copyright 2015-2022 SNIA. All rights reserved."
 }

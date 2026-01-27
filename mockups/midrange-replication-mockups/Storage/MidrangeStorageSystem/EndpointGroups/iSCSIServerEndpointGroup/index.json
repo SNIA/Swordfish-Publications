@@ -1,6 +1,7 @@
 {
     "@odata.type": "#EndpointGroup.v1_2_0.EndpointGroup",
-    "Name": "iSCSI  Server (target) Endpoint group",
+    "Name": "iSCSI Server (target) Endpoint group",
+    "Id": "iSCSIServerEndpointGroup",
     "Description": "Group of target endpoints for the midrange storage system",
     "AccessState": "Optimized",
     "TargetEndpointGroupIdentifier": 3,

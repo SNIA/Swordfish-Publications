@@ -1,14 +1,14 @@
 {
   "SchemaDefinition": "./SwordfishInteroperabilityProfile.v1_0_0.json",
   "ProfileName": "SwordfishNVMeEBOF",
-  "ProfileVersion": "1.0.0",
+  "ProfileVersion": "1.1.0",
   "OwningEntity": "SNIA.org",
   "Purpose": "Defines the Swordfish NVMe EBOF Requirements.",
   "ContactInfo": "SNIA.org",
   "RequiredProfiles": {
-    "SwordfishNVMeDriveEthernetAttach": {
+    "SwordfishNVMeEthernetAttach": {
       "Repository": "https://redfish.dmtf.org/profiles/swordfish",
-      "MinVersion": "1.0.1"
+      "MinVersion": "1.1.0"
     },
     "SwordfishFabricConnectivityRightsforEthernet": {
       "Repository": "https://redfish.dmtf.org/profiles/swordfish",

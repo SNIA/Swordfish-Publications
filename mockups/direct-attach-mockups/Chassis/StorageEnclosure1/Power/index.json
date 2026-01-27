@@ -1,5 +1,5 @@
 {
-    "@odata.type": "#Power.v1_5_0.Power",
+    "@odata.type": "#Power.v1_7_1.Power",
     "Id": "Power",
     "Name": "Power",
     "PowerControl": [
@@ -7,21 +7,26 @@
             "@odata.id": "/redfish/v1/Chassis/StorageEnclosure1/Power#/PowerControl/0",
             "MemberId": "0",
             "Name": "System Power Control",
-            "PowerConsumedWatts": 8000,
-            "PowerRequestedWatts": 8500,
-            "PowerAvailableWatts": 8500,
-            "PowerCapacityWatts": 10000,
-            "PowerAllocatedWatts": 8500,
+            "PowerConsumedWatts": 559,
+            "PowerRequestedWatts": 0,
+            "PowerAvailableWatts": 0,
+            "PowerCapacityWatts": 0,
+            "PowerAllocatedWatts": 0,
             "PowerMetrics": {
-                "IntervalInMin": 30,
-                "MinConsumedWatts": 7500,
-                "MaxConsumedWatts": 8200,
-                "AverageConsumedWatts": 8000
+                "IntervalInMin": 0,
+                "MinConsumedWatts": 0,
+                "MaxConsumedWatts": 0,
+                "AverageConsumedWatts": 0
             },
             "PowerLimit": {
-                "LimitInWatts": 9000,
-                "LimitException": "LogEventOnly",
-                "CorrectionInMs": 42
+                "LimitInWatts": null,
+                "LimitException": "NoAction",
+                "CorrectionInMs": 0
+            },
+            "Status": {
+                "State": "Enabled",
+                "HealthRollup": "OK",
+                "Health": "OK"
             },
             "RelatedItem": [
                 {
@@ -181,7 +186,7 @@
                 }
             ],
             "Status": {
-                "State": "Offline",
+                "State": "StandbyOffline",
                 "Health": "OK"
             }
         }

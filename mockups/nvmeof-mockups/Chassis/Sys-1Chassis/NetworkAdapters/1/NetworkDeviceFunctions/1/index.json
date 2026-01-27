@@ -7,6 +7,8 @@
     "NetDevFuncCapabilities": [
         "Ethernet"
     ],
+    "MaxVirtualFunctions": 1,
+    "VirtualFunctionsEnabled": false,
     "Ethernet": {
         "PermanentMACAddress": "00:0C:29:9A:98:ED",
         "MACAddress": "00:0C:29:9A:98:ED",

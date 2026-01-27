@@ -1,5 +1,6 @@
 {
     "@odata.type": "#EndpointGroup.v1_2_0.EndpointGroup",
+    "Id": "CEPG1",
     "Name": "CEPG1",
     "Description": "Group of client endpoints for 1",
     "GroupType": "Client",

@@ -1,5 +1,5 @@
 {
-    "@odata.type": "#StorageController.v1_1_0.StorageController",
+    "@odata.type": "#StorageController.v1_6_0.StorageController",
     "Id": "NVMeIOController",
     "Name": "NVMe I/O Controller",
     "Description": "An NVM IO controller is a general-purpose controller that provides access to logical block data and metadata stored on an NVM subsystem’s non-volatile storage medium. IO Controllers may also support management capabilities.",
@@ -19,7 +19,9 @@
     "SupportedDeviceProtocols": [
         "NVMe"
     ],
+    "SupportedRAIDTypes": ["None"],
     "NVMeControllerProperties": {
+        "ControllerType": "IO",
         "NVMeVersion": "1.3",
         "NVMeControllerAttributes": {
             "ReportsUUIDList": false,
@@ -32,6 +34,12 @@
             "SupportsNVMSets": false,
             "SupportsExceedingPowerOfNonOperationalState": false,
             "Supports128BitHostId": false
+        },
+        "MaxQueueSize": 1,
+        "NVMeSMARTCriticalWarnings": {
+          "MediaInReadOnly": false,
+          "OverallSubsystemDegraded": false,
+          "SpareCapacityWornOut": false
         }
     },
     "Links": {

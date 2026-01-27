@@ -5,7 +5,7 @@
     "Socket": "CPU 2",
     "ProcessorType": "CPU",
     "Status": {
-        "@odata.type": "#Resource.Status",
+         
         "State": "Absent"
     },
     "@odata.id": "/redfish/v1/Systems/556ST22255E/Processors/CPU2",

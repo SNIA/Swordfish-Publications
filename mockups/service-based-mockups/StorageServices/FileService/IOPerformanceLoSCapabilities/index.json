@@ -1,5 +1,6 @@
 {
     "@odata.type": "#IOPerformanceLoSCapabilities.v1_3_0.IOPerformanceLoSCapabilities",
+    "Id": "IOPerformanceLoSCapabilities",
     "Name": "IOPerformanceLoSCapabilities",
     "IOLimitingIsSupported": true,
     "MinSamplePeriod": "PT5S",
@@ -16,23 +17,47 @@
             "Name": "Duplicon:Streaming",
             "Components": [
                 {
-                    "AccessPattern ": "SequentialRead",
-                    "AverageIOBytes ": 8192,
-                    "PercentOfData ": 66,
-                    "PercentOfIOPS ": 33
+                    "IOAccessPattern": "SequentialRead",
+                    "AverageIOBytes": 8192,
+                    "PercentOfData": 66,
+                    "PercentOfIOPS": 33
                 },
                 {
-                    "AccessPattern ": "SequentialWrite",
-                    "AverageIOBytes ": 4096,
-                    "PercentOfData ": 33,
-                    "PercentOfIOPS ": 66
+                    "IOAccessPattern": "SequentialWrite",
+                    "AverageIOBytes": 4096,
+                    "PercentOfData": 33,
+                    "PercentOfIOPS": 66
                 }
             ]
         }
     ],
     "SupportedLinesOfService": [
         {
-            "@odata.id": "/redfish/v1/StorageServices/FileService/LinesOfService/IOPerformanceLinesOfService"
+          "@odata.type": "#IOPerformanceLineOfService.v1_1_1.IOPerformanceLineOfService",
+          "Id": "Heavy-OLTP-HDD",
+          "Name": "Heavy-OLTP-HDD",
+
+          "IOOperationsPerSecondIsLimited": false,
+          "SamplePeriod": "PT720H",
+          "MaxIOOperationsPerSecondPerTerabyte": 83,
+          "AverageIOOperationLatencyMicroseconds": 8000,
+          "IOWorkload": {
+              "Name": "Duplicon:OLTP"
+          },
+          "@odata.id": "/redfish/v1/StorageServices/FileService/LinesOfService/IOPerformanceLinesOfService/Heavy-OLTP-HDD"
+        },
+        {
+          "@odata.type": "#IOPerformanceLineOfService.v1_1_1.IOPerformanceLineOfService",
+          "Id": "Lite-OLTP-HDD",
+          "Name": "Lite-OLTP-HDD",
+          "IOOperationsPerSecondIsLimited": false,
+          "SamplePeriod": "PT720H",
+          "MaxIOOperationsPerSecondPerTerabyte": 133,
+          "AverageIOOperationLatencyMicroseconds": 5000,
+          "IOWorkload": {
+              "Name": "Duplicon:OLTP"
+          },
+          "@odata.id": "/redfish/v1/StorageServices/FileService/LinesOfService/IOPerformanceLinesOfService/Lite-OLTP-HDD"
         }
     ],
     "@odata.id": "/redfish/v1/StorageServices/FileService/IOPerformanceLoSCapabilities",

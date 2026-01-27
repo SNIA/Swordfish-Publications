@@ -16,7 +16,19 @@
     },
     "CapacitySources": [
         {
-            "@odata.id": "/redfish/v1/Storage/OpaqueArray/StoragePools/StoragePool1/CapacitySources/Source1"
+          "@odata.type": "#Capacity.v1_2_0.CapacitySource",
+          "Id": "Source1",
+          "Name": "Source1",
+          "ProvidedCapacity": {
+              "Data": {
+                  "ConsumedBytes": 600135780272,
+                  "AllocatedBytes": 600135780272
+              }
+          },
+          "ProvidingDrives": {
+              "@odata.id": "/redfish/v1/Storage/OpaqueArray/StoragePools/StoragePool1/CapacitySources/Source1/ProvidingDrives"
+          },
+          "@odata.id": "/redfish/v1/Storage/OpaqueArray/StoragePools/StoragePool1/CapacitySources/Source1"
         }
     ],
     "AllocatedVolumes": {
