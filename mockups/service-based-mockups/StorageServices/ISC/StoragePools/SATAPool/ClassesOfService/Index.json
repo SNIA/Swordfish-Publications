@@ -1,9 +1,12 @@
 {
-  "@Redfish.Copyright": "Copyright 2014-2020 SNIA. All rights reserved.",
-  "@odata.id": "/redfish/v1/StorageServices/ISC/StoragePools/SATAPool/ClassesOfService",
-  "@odata.type": "#ClassOfServiceCollection.ClassOfServiceCollection",
-  "Name": "ClassesOfService",
-  "Members@odata.count": 1,
-  "Members":  [
-      {"@odata.id": "/redfish/v1/StorageServices/ISC/ClassesOfService/SATA"}]
+    "@Redfish.Copyright": "Copyright 2015-2021 SNIA. All rights reserved.",
+    "@odata.id": "/redfish/v1/StorageServices/ISC/StoragePools/SATAPool/ClassesOfService",
+    "@odata.type": "#ClassOfServiceCollection.ClassOfServiceCollection",
+    "Name": "ClassesOfService",
+    "Members@odata.count": 1,
+    "Members": [
+        {
+            "@odata.id": "/redfish/v1/StorageServices/ISC/ClassesOfService/SATA"
+        }
+    ]
 }

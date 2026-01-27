@@ -1,5 +1,5 @@
 {
-    "@Redfish.Copyright": "Copyright 2014-2020 SNIA. All rights reserved.",
+    "@Redfish.Copyright": "Copyright 2015-2021 SNIA. All rights reserved.",
     "@odata.id": "/redfish/v1/Registries/AdvertisedFeatures.v1_0_0",
     "@odata.type": "#MessageRegistryFile.v1_1_3.MessageRegistryFile",
     "Id": "AdvertisedFeatures.v1_0_0",
@@ -13,7 +13,7 @@
         {
             "Language": "en",
             "PublicationUri": "https://contoso.com/productX/featureinfo/AdvertisedFeatures.v1_0_0.json",
-            "Uri": "/redfish/v1/AdvertisedFeatures.v1_0_0.json"
+            "Uri": "/redfish/v1/Registries/AdvertisedFeatures.v1_0_0.json"
         }
     ],
     "Oem": {}

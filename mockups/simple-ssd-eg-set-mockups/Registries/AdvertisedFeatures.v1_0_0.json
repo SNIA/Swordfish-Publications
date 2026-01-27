@@ -2,7 +2,6 @@
     "@odata.type": "#FeaturesRegistry.v1_0_0.FeaturesRegistry",
     "Id": "GlobalRegistry",
     "Name": "Global Features Registry",
-
     "Features": [
         {
             "FeatureName": "SNIA.Swordfish.NVMeDrive",

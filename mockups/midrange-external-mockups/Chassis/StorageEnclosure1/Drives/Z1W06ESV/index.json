@@ -1,6 +1,6 @@
 {
-  "@odata.id": "/redfish/v1/Chassis/StorageEnclosure1/Drives/Z1W06ESV",
-    "@Redfish.Copyright": "Copyright 2014-2020 SNIA. All rights reserved.",
+    "@odata.id": "/redfish/v1/Chassis/StorageEnclosure1/Drives/Z1W06ESV",
+    "@Redfish.Copyright": "Copyright 2015-2021 SNIA. All rights reserved.",
     "@odata.type": "#Drive.v1_12_0.Drive",
     "Id": "Z1W06ESV",
     "Name": "Drive 10",
@@ -24,6 +24,5 @@
     ],
     "BlockSizeBytes": 512,
     "NegotiatedSpeedGbs": 6,
-    "Links": {
-    }
+    "Links": {}
 }

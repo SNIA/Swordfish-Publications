@@ -8,5 +8,5 @@
         }
     ],
     "@odata.id": "/redfish/v1/Chassis/Sys-1Chassis/NetworkAdapters",
-    "@Redfish.Copyright": "Copyright 2014-2021 SNIA. All rights reserved."
+    "@Redfish.Copyright": "Copyright 2015-2021 SNIA. All rights reserved."
 }

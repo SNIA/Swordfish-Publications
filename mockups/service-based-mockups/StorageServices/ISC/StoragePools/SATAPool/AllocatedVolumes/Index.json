@@ -1,9 +1,12 @@
 {
-  "@Redfish.Copyright": "Copyright 2014-2019 SNIA. All rights reserved.",
- 
-  "@odata.id": "/redfish/v1/StorageServices/ISC/StoragePools/SATAPool/AllocatedVolumes",
-  "@odata.type": "#VolumeCollection.VolumeCollection",
-  "Name": "AllocatedVolumes",
-  "Members@odata.count": 1,
-  "Members": [{"@odata.id": "/redfish/v1/StorageServices/ISC/Volumes/2"}]
+    "@Redfish.Copyright": "Copyright 2015-2021 SNIA. All rights reserved.",
+    "@odata.id": "/redfish/v1/StorageServices/ISC/StoragePools/SATAPool/AllocatedVolumes",
+    "@odata.type": "#VolumeCollection.VolumeCollection",
+    "Name": "AllocatedVolumes",
+    "Members@odata.count": 1,
+    "Members": [
+        {
+            "@odata.id": "/redfish/v1/StorageServices/ISC/Volumes/2"
+        }
+    ]
 }

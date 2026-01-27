@@ -1,12 +1,12 @@
 {
   "SchemaDefinition": "./RedfishInteroperabilityProfile.v1_3_1.json",
   "ProfileName": "SwordfishEnergyStar",
-  "ProfileVersion": "1.1.0",
+  "ProfileVersion": "1.1.1",
   "OwningEntity": "SNIA.org",
   "Purpose": "Defines Requirements for Swordfish to meet EnergyStar reporting for storage.",
   "ContactInfo": "SNIA.org",
   "ConditionalRequirements": [{
-    "Purpose": "Either SwordfishDiscoveryor SwordfishCoSDiscovery must be supported.",
+    "Purpose": "Either SwordfishDiscovery or SwordfishCoSDiscovery must be supported.",
     "CompareProperty": "RequiredProfiles",
     "CompareType": "AnyOf",
     "CompareValues": [
@@ -14,21 +14,21 @@
         "SwordfishDiscovery": {
           "OwningEntity": "SNIA.org",
           "Repository": "https://redfish.dmtf.org/profiles/swordfish",
-          "MinVersion": "1.1.0"
+          "MinVersion": "1.1.1"
         }
       }],
       [{
         "CoSDiscovery": {
           "OwningEntity": "SNIA.org",
           "Repository": "https://redfish.dmtf.org/profiles/swordfish",
-          "MinVersion": "1.1.0"
+          "MinVersion": "1.1.1"
         }
       }]
     ]
   }],
   "Registries": {
     "Features": {
-      "MinVersion": "1.0.2",
+      "MinVersion": "1.2.0",
       "Repository": "https://redfish.dmtf.org/registries/swordfish/v1",
       "SupportedFeatures": {
         "SNIA.Swordfish.EnergyStar": {}

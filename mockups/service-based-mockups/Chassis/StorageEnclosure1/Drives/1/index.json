@@ -1,7 +1,6 @@
 {
- 
-  "@odata.id": "/redfish/v1/Chassis/StorageEnclosure1/Drives/1",
-    "@Redfish.Copyright": "Copyright 2014-2020 SNIA. All rights reserved.",
+    "@odata.id": "/redfish/v1/Chassis/StorageEnclosure1/Drives/1",
+    "@Redfish.Copyright": "Copyright 2015-2021 SNIA. All rights reserved.",
     "@odata.type": "#Drive.v1_12_0.Drive",
     "Id": "1",
     "Name": "Drive 1",
@@ -26,6 +25,5 @@
     "RotationSpeedRPM": 15000,
     "BlockSizeBytes": 512,
     "NegotiatedSpeedGbs": 12,
-    "Links": {
-    }
+    "Links": {}
 }

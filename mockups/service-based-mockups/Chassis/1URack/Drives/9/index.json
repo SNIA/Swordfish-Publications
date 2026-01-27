@@ -1,6 +1,6 @@
 {
-  "@odata.id": "/redfish/v1/Chassis/1URack/Drives/9",
-  "@Redfish.Copyright": "Copyright 2015-2019 SNIA. All rights reserved.",
+    "@odata.id": "/redfish/v1/Chassis/1URack/Drives/9",
+    "@Redfish.Copyright": "Copyright 2015-2021 SNIA. All rights reserved.",
     "@odata.type": "#Drive.v1_12_0.Drive",
     "Id": "9",
     "Name": "Drive 9",
@@ -25,8 +25,10 @@
     "BlockSizeBytes": 512,
     "NegotiatedSpeedGbs": 6,
     "Links": {
-        "Volumes": [{
-            "@odata.id": "/redfish/v1/StorageServices/ISC/Volumes/2"
-        }]
+        "Volumes": [
+            {
+                "@odata.id": "/redfish/v1/StorageServices/ISC/Volumes/2"
+            }
+        ]
     }
-  }
+}

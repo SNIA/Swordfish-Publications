@@ -1,5 +1,5 @@
 {
-    "@Redfish.Copyright": "Copyright 2014-2019 DMTF. All rights reserved.",
+    "@Redfish.Copyright": "Copyright 2015-2021 SNIA. All rights reserved.",
     "@odata.id": "/redfish/v1/Chassis/IPAttachedDrive/NetworkAdapters/8fd725a1/NetworkDeviceFunctions",
     "@odata.type": "#NetworkDeviceFunctionCollection.NetworkDeviceFunctionCollection",
     "Name": "Network Device Function Collection",

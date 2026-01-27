@@ -8,7 +8,6 @@
     "SKU": "6914260",
     "SerialNumber": "529QB9450R6",
     "PartNumber": "166480-S23",
-
     "PowerState": "On",
     "IndicatorLED": "Off",
     "Status": {
@@ -19,17 +18,18 @@
         "@odata.id": "/redfish/v1/Chassis/NVMeDrive2/Thermal"
     },
     "Drives": {
-      "@odata.id": "/redfish/v1/Chassis/NVMeDrive2/Drives"
-      },
+        "@odata.id": "/redfish/v1/Chassis/NVMeDrive2/Drives"
+    },
     "Links": {
-      "Storage": [{
-        "@odata.id": "/redfish/v1/Storage/NVMeJBOF"
-      }],
-
-      "ContainedBy": {
-        "@odata.id": "/redfish/v1/Chassis/NVMeJBOF"
-      }
+        "Storage": [
+            {
+                "@odata.id": "/redfish/v1/Storage/NVMeJBOF"
+            }
+        ],
+        "ContainedBy": {
+            "@odata.id": "/redfish/v1/Chassis/NVMeJBOF"
+        }
     },
     "@odata.id": "/redfish/v1/Chassis/NVMeDrive2",
-    "@Redfish.Copyright": "Copyright 2014-2020 SNIA. All rights reserved."
+    "@Redfish.Copyright": "Copyright 2015-2021 SNIA. All rights reserved."
 }

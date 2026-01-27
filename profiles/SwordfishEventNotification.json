@@ -1,7 +1,7 @@
 {
   "SchemaDefinition": "./RedfishInteroperabilityProfile.v1_3_1.json",
   "ProfileName": "SwordfishEventNotification",
-  "ProfileVersion": "1.2.0",
+  "ProfileVersion": "1.2.2",
   "OwningEntity": "SNIA.org",
   "Purpose": "Defines Swordfish Event Notification requirements.",
   "ContactInfo": "SNIA.org",
@@ -15,21 +15,21 @@
         "SwordfishDiscovery": {
           "OwningEntity": "SNIA.org",
           "Repository": "https://redfish.dmtf.org/profiles/swordfish",
-          "MinVersion": "1.1.0"
+          "MinVersion": "1.1.1"
         }
       }],
       [{
         "CoSDiscovery": {
           "OwningEntity": "SNIA.org",
           "Repository": "https://redfish.dmtf.org/profiles/swordfish",
-          "MinVersion": "1.1.0"
+          "MinVersion": "1.1.1"
         }
       }]
     ]
   }],
   "Registries": {
     "Features": {
-      "MinVersion": "1.1.0",
+      "MinVersion": "1.1.1",
       "Repository": "https://redfish.dmtf.org/registries/swordfish/v1",
       "SupportedFeatures": {
         "SNIA.Swordfish.EventNotification": {}
@@ -45,7 +45,7 @@
       }
     },
     "ResourceEvent": {
-      "MinVersion": "1.0.2",
+      "MinVersion": "1.2.0",
       "Repository": "https://redfish.dmtf.org/registries/v1",
       "Messages": {
         "ResourceCreated": {

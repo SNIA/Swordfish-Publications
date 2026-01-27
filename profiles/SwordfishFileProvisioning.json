@@ -1,7 +1,7 @@
 {
   "SchemaDefinition": "./RedfishInteroperabilityProfile.v1_3_1.json",
   "ProfileName": "SwordfishFileProvisioning",
-  "ProfileVersion": "1.1.0",
+  "ProfileVersion": "1.1.1",
   "OwningEntity": "SNIA.org",
   "Purpose": "Defines File Provisioning requirements for service-based Swordfish implementations.",
   "ContactInfo": "SNIA.org",
@@ -14,14 +14,14 @@
         "SwordfishDiscovery": {
           "OwningEntity": "SNIA.org",
           "Repository": "https://redfish.dmtf.org/profiles/swordfish",
-          "MinVersion": "1.1.0"
+          "MinVersion": "1.1.1"
         }
       }],
       [{
         "CoSDiscovery": {
           "OwningEntity": "SNIA.org",
           "Repository": "https://redfish.dmtf.org/profiles/swordfish",
-          "MinVersion": "1.1.0"
+          "MinVersion": "1.1.1"
         }
       }]
     ]
@@ -29,7 +29,7 @@
 
   "Registries": {
     "Features": {
-      "MinVersion": "1.0.2",
+      "MinVersion": "1.2.0",
       "Repository": "https://redfish.dmtf.org/registries/swordfish/v1",
       "SupportedFeatures": {
         "SNIA.Swordfish.File.Provisioning": {}

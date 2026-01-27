@@ -2,7 +2,6 @@
     "@odata.type": "#FeaturesRegistry.v1_0_0.FeaturesRegistry",
     "Id": "GlobalRegistry",
     "Name": "Global Features Registry",
-
     "Features": [
         {
             "FeatureName": "SNIA.Swordfish.NVMeDrive",
@@ -17,5 +16,5 @@
             "CorrespondingProfileDefinition": "SwordfishNVMeDriveEthernetAttach.json"
         }
     ],
-    "@Redfish.Copyright": "Copyright 2019-2021 SNIA. All rights reserved."
+    "@Redfish.Copyright": "Copyright 2015-2021 SNIA. All rights reserved."
 }

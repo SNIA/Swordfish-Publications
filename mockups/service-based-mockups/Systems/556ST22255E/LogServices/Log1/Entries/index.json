@@ -11,7 +11,6 @@
             "Name": "Log Entry 1",
             "EntryType": "SEL",
             "OemRecordFormat": "Contoso",
-            "Id": "1",
             "Severity": "Warning",
             "Created": "2012-03-07T14:44:00Z",
             "EntryCode": "Assert",
@@ -38,7 +37,6 @@
             "Name": "Log Entry 2",
             "EntryType": "SEL",
             "OemRecordFormat": "Contoso",
-            "Id": "2",
             "Severity": "Critical",
             "Created": "2012-03-07T14:45:00Z",
             "EntryCode": "Assert",
@@ -60,7 +58,6 @@
         }
     ],
     "@odata.nextLink": "/redfish/v1/Systems/556ST22255E/LogServices/Log1/Entries?$skiptoken=2",
-   
     "@odata.id": "/redfish/v1/Systems/556ST22255E/LogServices/Log1/Entries",
-    "@Redfish.Copyright": "Copyright 2014-2018 Distributed Management Task Force, Inc. (DMTF). For the full DMTF copyright policy, see http://www.dmtf.org/about/policies/copyright."
+    "@Redfish.Copyright": "Copyright 2015-2021 SNIA. All rights reserved."
 }

@@ -1,20 +1,34 @@
 {
   "SchemaDefinition": "./RedfishInteroperabilityProfile.v1_3_1.json",
   "ProfileName": "SwordfishBlockMappingMasking",
-  "ProfileVersion": "1.1.0",
+  "ProfileVersion": "1.1.1",
   "OwningEntity": "SNIA.org",
   "Purpose": "Defines the Swordfish Block Mapping and Masking Feature details.",
   "ContactInfo": "SNIA.org",
-  "RequiredProfiles": {
-    "SwordfishBlockProvisioning": {
-      "OwningEntity": "SNIA.org",
-      "Repository": "https://redfish.dmtf.org/profiles/swordfish",
-      "MinVersion": "1.1.0"
-    }
-  },
+  "ConditionalRequirements": [{
+    "Purpose": "Either SwordfishDiscovery or SwordfishCoSDiscovery must be supported.",
+    "CompareProperty": "RequiredProfiles",
+    "CompareType": "AnyOf",
+    "CompareValues": [
+      [{
+        "SwordfishDiscovery": {
+          "OwningEntity": "SNIA.org",
+          "Repository": "https://redfish.dmtf.org/profiles/swordfish",
+          "MinVersion": "1.1.1"
+        }
+      }],
+      [{
+        "CoSDiscovery": {
+          "OwningEntity": "SNIA.org",
+          "Repository": "https://redfish.dmtf.org/profiles/swordfish",
+          "MinVersion": "1.1.1"
+        }
+      }]
+    ]
+  }],
   "Registries": {
     "Features": {
-      "MinVersion": "1.0.2",
+      "MinVersion": "1.2.0",
       "Repository": "https://redfish.dmtf.org/registries/swordfish/v1",
       "SupportedFeatures": {
         "SNIA.Swordfish.Block.MappingMasking": {}

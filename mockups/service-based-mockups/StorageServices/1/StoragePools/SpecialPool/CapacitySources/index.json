@@ -8,7 +8,6 @@
             "@odata.id": "/redfish/v1/StorageServices/1/Volumes/3/CapacitySources/Source1"
         }
     ],
-
     "@odata.id": "/redfish/v1/StorageServices/1/StoragePools/SpecialPool/CapacitySources",
-    "@Redfish.Copyright": "Copyright 2014-2020 SNIA. All rights reserved."
+    "@Redfish.Copyright": "Copyright 2015-2021 SNIA. All rights reserved."
 }

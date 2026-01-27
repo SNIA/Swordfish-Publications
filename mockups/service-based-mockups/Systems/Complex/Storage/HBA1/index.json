@@ -1,6 +1,5 @@
 {
-    "@Redfish.Copyright": "Copyright 2014-2020 SNIA. All rights reserved.",
-   
+    "@Redfish.Copyright": "Copyright 2015-2021 SNIA. All rights reserved.",
     "@odata.id": "/redfish/v1/Systems/Complex/Storage/HBA1",
     "@odata.type": "#Storage.v1_3_0.Storage",
     "Id": "HBA1",
@@ -37,9 +36,9 @@
             ]
         }
     ],
-    "Volumes": {"@odata.id": "/redfish/v1/Systems/Complex/Storage/HBA1/Volumes"},
-    "Links": {
+    "Volumes": {
+        "@odata.id": "/redfish/v1/Systems/Complex/Storage/HBA1/Volumes"
     },
-    "Actions": {
-    }
+    "Links": {},
+    "Actions": {}
 }
