@@ -14,9 +14,11 @@ components:
       description: Relate a SCSI Logical Unit Number to a Volume.
       properties:
         AccessCapability:
-          $ref: '#/components/schemas/StorageGroup_AccessCapability'
           description: Supported IO access capability.
-          nullable: true
+          oneOf:
+          - $ref: '#/components/schemas/StorageGroup_AccessCapability'
+          - enum:
+            - 'null'
           readOnly: false
           x-longDescription: Each entry shall specify the storage access capability
             for this mapped volume.

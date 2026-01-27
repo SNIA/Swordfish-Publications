@@ -45,8 +45,10 @@ components:
             microseconds calculated over sample periods (see SamplePeriodSeconds).
           x-units: us
         Description:
-          $ref: http://redfish.dmtf.org/schemas/v1/Resource.yaml#/components/schemas/Resource_Description
-          nullable: true
+          oneOf:
+          - $ref: http://redfish.dmtf.org/schemas/v1/Resource.yaml#/components/schemas/Resource_Description
+          - enum:
+            - 'null'
           readOnly: true
         IOOperationsPerSecondIsLimited:
           description: Limit the IOPS.

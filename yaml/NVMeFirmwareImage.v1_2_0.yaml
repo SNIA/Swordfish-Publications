@@ -50,8 +50,10 @@ components:
           x-longDescription: This property shall contain the available actions for
             this resource.
         Description:
-          $ref: http://redfish.dmtf.org/schemas/v1/Resource.yaml#/components/schemas/Resource_Description
-          nullable: true
+          oneOf:
+          - $ref: http://redfish.dmtf.org/schemas/v1/Resource.yaml#/components/schemas/Resource_Description
+          - enum:
+            - 'null'
           readOnly: true
         FirmwareVersion:
           description: The firmware version of the available NVMe firmware image.
@@ -64,9 +66,11 @@ components:
           $ref: http://redfish.dmtf.org/schemas/v1/Resource.yaml#/components/schemas/Resource_Id
           readOnly: true
         NVMeDeviceType:
-          $ref: http://redfish.dmtf.org/schemas/swordfish/v1/NVMeFirmwareImage.yaml#/components/schemas/NVMeFirmwareImage_NVMeDeviceType
           description: The type of NVMe Device this image is associated with.
-          nullable: true
+          oneOf:
+          - $ref: http://redfish.dmtf.org/schemas/swordfish/v1/NVMeFirmwareImage.yaml#/components/schemas/NVMeFirmwareImage_NVMeDeviceType
+          - enum:
+            - 'null'
           readOnly: true
           x-longDescription: This property shall specify the type of NVMe device for
             this NVMe firmware image.

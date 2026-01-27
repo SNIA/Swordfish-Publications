@@ -41,8 +41,10 @@ components:
         '@odata.type':
           $ref: http://redfish.dmtf.org/schemas/v1/odata-v4.yaml#/components/schemas/odata-v4_type
         Description:
-          $ref: http://redfish.dmtf.org/schemas/v1/Resource.yaml#/components/schemas/Resource_Description
-          nullable: true
+          oneOf:
+          - $ref: http://redfish.dmtf.org/schemas/v1/Resource.yaml#/components/schemas/Resource_Description
+          - enum:
+            - 'null'
           readOnly: true
         IOLimitingIsSupported:
           description: Limiting IOPS is supported.
@@ -96,8 +98,10 @@ components:
         SupportedIOWorkloads:
           description: A collection of supported workloads.
           items:
-            $ref: '#/components/schemas/IOPerformanceLoSCapabilities_v1_0_0_IOWorkload'
-            nullable: true
+            oneOf:
+            - $ref: '#/components/schemas/IOPerformanceLoSCapabilities_v1_0_0_IOWorkload'
+            - enum:
+              - 'null'
           type: array
           x-longDescription: The value shall be a collection of supported workloads.
         SupportedLinesOfService:
@@ -129,8 +133,10 @@ components:
         Components:
           description: An array of IO workload component descriptions.
           items:
-            $ref: '#/components/schemas/IOPerformanceLoSCapabilities_v1_0_0_IOWorkloadComponent'
-            nullable: true
+            oneOf:
+            - $ref: '#/components/schemas/IOPerformanceLoSCapabilities_v1_0_0_IOWorkloadComponent'
+            - enum:
+              - 'null'
           type: array
           x-longDescription: The value shall be an array of IO workload component
             descriptions.
@@ -171,9 +177,11 @@ components:
             is specified and otherwise shall not be specified.
           x-units: s
         IOAccessPattern:
-          $ref: '#/components/schemas/IOPerformanceLoSCapabilities_v1_0_0_IOAccessPattern'
           description: Expected access pattern for this component.
-          nullable: true
+          oneOf:
+          - $ref: '#/components/schemas/IOPerformanceLoSCapabilities_v1_0_0_IOAccessPattern'
+          - enum:
+            - 'null'
           readOnly: false
           x-longDescription: The enumeration literal shall be the expected access
             pattern.
