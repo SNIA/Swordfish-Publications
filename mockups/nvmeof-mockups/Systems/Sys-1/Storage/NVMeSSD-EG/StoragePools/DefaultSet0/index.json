@@ -1,5 +1,5 @@
 {
-    "@odata.type": "#StoragePool.v1_9_0.StoragePool",
+    "@odata.type": "#StoragePool.v1_10_0.StoragePool",
     "Id": "0",
     "Name": "Default Set 0",
     "Description": "Default Set",
@@ -18,6 +18,14 @@
     },
     "AllocatedVolumes": {
         "@odata.id": "/redfish/v1/Systems/Sys-1/Storage/NVMeSSD-EG/StoragePools/DefaultSet0/AllocatedVolumes"
+    },
+    "Actions": {
+        "#StoragePool.GetRawLogPage": {
+            "target": "/redfish/v1/Systems/Sys-1/Storage/NVMeSSD-EG/StoragePools/DefaultSet0/Actions/StoragePool.GetRawLogPage"
+        },
+        "#StoragePool.GetSupportedLogPages": {
+            "target": "/redfish/v1/Systems/Sys-1/Storage/NVMeSSD-EG/StoragePools/DefaultSet0/Actions/StoragePool.GetSupportedLogPages"
+        }
     },
     "@odata.id": "/redfish/v1/Systems/Sys-1/Storage/NVMeSSD-EG/StoragePools/DefaultSet0",
     "@Redfish.Copyright": "Copyright 2015-2026 SNIA. All rights reserved."

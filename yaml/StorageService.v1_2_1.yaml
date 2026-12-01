@@ -206,7 +206,7 @@ components:
             - null
           readOnly: true
         Drives:
-          $ref: http://redfish.dmtf.org/schemas/v1/odata-v4.yaml#/components/schemas/odata-v4_idRef
+          $ref: http://redfish.dmtf.org/schemas/v1/DriveCollection.yaml#/components/schemas/DriveCollection_DriveCollection
           description: The set of drives managed by this storage service.
           readOnly: true
           x-longDescription: A collection that indicates all the drives managed by

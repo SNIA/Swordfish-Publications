@@ -60,7 +60,7 @@ components:
         Drives:
           description: The drive(s) to be added.
           items:
-            $ref: http://redfish.dmtf.org/schemas/v1/odata-v4.yaml#/components/schemas/odata-v4_idRef
+            $ref: http://redfish.dmtf.org/schemas/v1/Drive.yaml#/components/schemas/Drive_Drive
           type: array
           x-longDescription: This parameter shall contain the Uri to the existing
             drive or drives to be added to a capacity source of the storage pool.

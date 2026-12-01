@@ -1,5 +1,5 @@
 {
-    "@odata.type": "#Drive.v1_15_0.Drive",
+    "@odata.type": "#Drive.v1_23_0.Drive",
     "Name": "NVMeDrive3",
     "Id": "NVMeDrive3",
     "Model": "ST9146802SS",
@@ -43,6 +43,12 @@
         ]
     },
     "Actions": {
+        "#Drive.GetRawLogPage": {
+            "target": "/redfish/v1/Chassis/NVMeDrive3/Drives/NVMeDrive3/Actions/Drive.GetRawLogPage"
+        },
+        "#Drive.GetSupportedLogPages": {
+            "target": "/redfish/v1/Chassis/NVMeDrive3/Drives/NVMeDrive3/Actions/Drive.GetSupportedLogPages"
+        },
         "#Drive.Reset": {
             "target": "/redfish/v1/Chassis/NVMeDrive3/Drives/NVMeDrive3/Actions/Drive.Reset"
         }

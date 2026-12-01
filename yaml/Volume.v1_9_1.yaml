@@ -112,7 +112,7 @@ components:
         Drives:
           description: An array of the drives to be used by the volume.
           items:
-            $ref: http://redfish.dmtf.org/schemas/v1/odata-v4.yaml#/components/schemas/odata-v4_idRef
+            $ref: http://redfish.dmtf.org/schemas/v1/Drive.yaml#/components/schemas/Drive_Drive
           type: array
           x-longDescription: This parameter shall contain an array of the drives to
             be used by the volume.

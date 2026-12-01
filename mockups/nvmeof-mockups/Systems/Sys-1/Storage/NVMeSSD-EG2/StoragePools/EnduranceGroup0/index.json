@@ -1,5 +1,5 @@
 {
-    "@odata.type": "#StoragePool.v1_9_0.StoragePool",
+    "@odata.type": "#StoragePool.v1_10_0.StoragePool",
     "Id": "0",
     "Name": "Endurance Group 0",
     "Description": "Default Endurance Group",
@@ -31,6 +31,14 @@
             "@odata.id": "/redfish/v1/Systems/Sys-1/Storage/NVMeSSD-EG2/StoragePools/EnduranceGroup0/CapacitySources/Source1"
         }
     ],
+    "Actions": {
+        "#StoragePool.GetRawLogPage": {
+            "target": "/redfish/v1/Systems/Sys-1/Storage/NVMeSSD-EG2/StoragePools/EnduranceGroup0/Actions/StoragePool.GetRawLogPage"
+        },
+        "#StoragePool.GetSupportedLogPages": {
+            "target": "/redfish/v1/Systems/Sys-1/Storage/NVMeSSD-EG2/StoragePools/EnduranceGroup0/Actions/StoragePool.GetSupportedLogPages"
+        }
+    },
     "@odata.id": "/redfish/v1/Systems/Sys-1/Storage/NVMeSSD-EG2/StoragePools/EnduranceGroup0",
     "@Redfish.Copyright": "Copyright 2015-2026 SNIA. All rights reserved."
 }

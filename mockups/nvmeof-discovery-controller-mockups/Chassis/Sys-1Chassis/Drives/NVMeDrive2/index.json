@@ -33,6 +33,9 @@
     "Actions": {
         "#Drive.Reset": {
             "target": "/redfish/v1/Chassis/Sys-1Chassis/Drives/NVMeDrive1/Actions/Drive.Reset"
+        },
+        "#Drive.RevertToOriginalFactoryState": {
+            "target": "/redfish/v1/Chassis/Sys-1Chassis/Drives/NVMeDrive1/Actions/Drive.RevertToOriginalFactoryState"
         }
     },
     "@odata.id": "/redfish/v1/Chassis/Sys-1Chassis/Drives/NVMeDrive1",

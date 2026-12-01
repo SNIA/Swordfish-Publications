@@ -1,5 +1,5 @@
 {
-    "@odata.type": "#Volume.v1_11_0.Volume",
+    "@odata.type": "#Volume.v1_12_0.Volume",
     "Id": "1",
     "Name": "Namespace 1",
     "LogicalUnitNumber": 1,
@@ -94,6 +94,14 @@
                 "@odata.id": "/redfish/v1/Systems/Sys-1/Storage/NVMeSSD-EG/Controllers/NVMeIOController"
             }
         ]
+    },
+    "Actions": {
+        "#Volume.GetRawLogPage": {
+            "target": "/redfish/v1/Systems/Sys-1/Storage/NVMeSSD-EG/Volumes/Namespace1/Actions/Volume.GetRawLogPage"
+        },
+        "#Volume.GetSupportedLogPages": {
+            "target": "/redfish/v1/Systems/Sys-1/Storage/NVMeSSD-EG/Volumes/Namespace1/Actions/Volume.GetSupportedLogPages"
+        }
     },
     "@odata.id": "/redfish/v1/Systems/Sys-1/Storage/NVMeSSD-EG/Volumes/Namespace1",
     "@Redfish.Copyright": "Copyright 2015-2026 SNIA. All rights reserved."

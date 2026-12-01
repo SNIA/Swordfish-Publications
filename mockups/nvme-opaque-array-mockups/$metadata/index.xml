@@ -132,7 +132,7 @@
 
 <edmx:Reference Uri="http://redfish.dmtf.org/schemas/v1/Storage_v1.xml">
   <edmx:Include Namespace="Storage"/>
-  <edmx:Include Namespace="Storage.v1_20_0"/>
+  <edmx:Include Namespace="Storage.v1_24_0"/>
 </edmx:Reference>
 
 <edmx:Reference Uri="http://redfish.dmtf.org/schemas/v1/StorageCollection_v1.xml">
@@ -141,7 +141,7 @@
 
 <edmx:Reference Uri="http://redfish.dmtf.org/schemas/v1/StorageController_v1.xml">
   <edmx:Include Namespace="StorageController"/>
-  <edmx:Include Namespace="StorageController.v1_3_0"/>
+  <edmx:Include Namespace="StorageController.v1_13_0"/>
 </edmx:Reference>
 
 <edmx:Reference Uri="http://redfish.dmtf.org/schemas/v1/StorageControllerCollection_v1.xml">
@@ -168,7 +168,7 @@
 
 <edmx:Reference Uri="http://redfish.dmtf.org/schemas/swordfish/v1/Volume_v1.xml">
   <edmx:Include Namespace="Volume"/>
-  <edmx:Include Namespace="Volume.v1_10_0"/>
+  <edmx:Include Namespace="Volume.v1_12_0"/>
 </edmx:Reference>
 
 <edmx:Reference Uri="http://redfish.dmtf.org/schemas/swordfish/v1/VolumeCollection_v1.xml">

@@ -45,6 +45,9 @@
         },
         "#Drive.SecureErase": {
             "target": "/redfish/v1/Chassis/NVMeDrive1/Drives/NVMeDrive1/Actions/Drive.SecureErase"
+        },
+        "#Drive.RevertToOriginalFactoryState": {
+            "target": "/redfish/v1/Chassis/NVMeDrive1/Drives/NVMeDrive1/Actions/Drive.RevertToOriginalFactoryState"
         }
     },
     "@odata.id": "/redfish/v1/Chassis/NVMeDrive1/Drives/NVMeDrive1",

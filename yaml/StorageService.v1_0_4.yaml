@@ -187,7 +187,7 @@ components:
           x-longDescription: The value of each entry in the array shall reference
             an EndpointGroup.
         Endpoints:
-          $ref: http://redfish.dmtf.org/schemas/v1/odata-v4.yaml#/components/schemas/odata-v4_idRef
+          $ref: http://redfish.dmtf.org/schemas/v1/EndpointCollection.yaml#/components/schemas/EndpointCollection_EndpointCollection
           description: Endpoints.
           readOnly: true
           x-longDescription: The value of each entry in the array shall reference

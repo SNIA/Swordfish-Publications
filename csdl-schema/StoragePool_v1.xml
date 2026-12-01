@@ -168,6 +168,58 @@
         </Parameter>
       </Action>
 
+      <Action Name="GetRawLogPage" IsBound="true">
+        <Annotation Term="OData.Description" String="This action is used to retrieve raw log pages from the storage pool or namespace."/>
+        <Annotation Term="OData.LongDescription" String="This action shall retrieve raw log pages from the storage pool or namespace."/>
+        <Parameter Name="StoragePool" Type="StoragePool.v1_3_0.Actions"/>
+        <Parameter Name="LogPageNumber" Type="Edm.Int64" Nullable="false">
+          <Annotation Term="OData.Description" String="The number of the log page to retrieve."/>
+          <Annotation Term="OData.LongDescription" String="This parameter shall contain the number of the log page to retrieve."/>
+        </Parameter>
+        <Parameter Name="ChunkSize" Type="Edm.Int64">
+          <Annotation Term="Validation.Minimum" Int="0"/>
+          <Annotation Term="OData.Description" String="The number of bytes to retrieve from the log page."/>
+          <Annotation Term="OData.LongDescription" String="This parameter shall contain the number of bytes to retrieve from the log page.  If this parameter is not provided, the value shall be assumed to be the maximum chunk size supported by the service.  Services should support the `@Redfish.AllowableNumbers` annotation for this parameter to provide the maximum chunk size supported."/>
+        </Parameter>
+        <Parameter Name="StartingOffset" Type="Edm.Int64">
+          <Annotation Term="Validation.Minimum" Int="0"/>
+          <Annotation Term="OData.Description" String="The starting offset, in bytes, to retrieve from the beginning of the log page."/>
+          <Annotation Term="OData.LongDescription" String="This parameter shall contain starting offset, in bytes, to retrieve from the beginning of the log page.  If this parameter is not provided, the value shall be assumed to be `0`."/>
+        </Parameter>
+        <Parameter Name="LogSpecificParameter" Type="Edm.Int64">
+          <Annotation Term="OData.Description" String="The log-specific parameter for the log page to retrieve."/>
+          <Annotation Term="OData.LongDescription" String="This parameter shall contain the log-specific parameter for the log page to retrieve.  If this parameter is not provided, the value shall be assumed to be `0`.  This parameter only applies to NVMe devices."/>
+        </Parameter>
+        <Parameter Name="LogSpecificIdentifier" Type="Edm.Int64">
+          <Annotation Term="OData.Description" String="The log-specific identifier for the log page to retrieve."/>
+          <Annotation Term="OData.LongDescription" String="This parameter shall contain the log-specific identifier for the log page to retrieve.  If this parameter is not provided, the value shall be assumed to be `0`.  This parameter only applies to NVMe devices."/>
+        </Parameter>
+        <ReturnType Type="StoragePool.v1_10_0.LogResponse" Nullable="false"/>
+        <Annotation Term="Redfish.Revisions">
+          <Collection>
+            <Record>
+              <PropertyValue Property="Kind" EnumMember="Redfish.RevisionKind/Added"/>
+              <PropertyValue Property="Version" String="v1_10_0"/>
+            </Record>
+          </Collection>
+        </Annotation>
+      </Action>
+
+      <Action Name="GetSupportedLogPages" IsBound="true">
+        <Annotation Term="OData.Description" String="This action is used to retrieve supported log pages."/>
+        <Annotation Term="OData.LongDescription" String="This action shall retrieve supported log pages."/>
+        <Parameter Name="StoragePool" Type="StoragePool.v1_3_0.Actions"/>
+        <ReturnType Type="StoragePool.v1_10_0.LogTypesSupportedResponse" Nullable="false"/>
+        <Annotation Term="Redfish.Revisions">
+          <Collection>
+            <Record>
+              <PropertyValue Property="Kind" EnumMember="Redfish.RevisionKind/Added"/>
+              <PropertyValue Property="Version" String="v1_10_0"/>
+            </Record>
+          </Collection>
+        </Annotation>
+      </Action>
+
       <EnumType Name="PoolType">
         <Annotation Term="Redfish.Revisions">
           <Collection>
@@ -914,6 +966,35 @@
       <Annotation Term="Redfish.OwningEntity" String="SNIA"/>
      <Annotation Term="OData.LongDescription" String="Change Capacity references to unversioned."/>
       <EntityType Name="StoragePool" BaseType="StoragePool.v1_9_1.StoragePool"/>
+    </Schema>
+
+    <Schema xmlns="http://docs.oasis-open.org/odata/ns/edm" Namespace="StoragePool.v1_10_0">
+      <Annotation Term="Redfish.OwningEntity" String="SNIA"/>
+      <Annotation Term="Redfish.Release" String="1.2.10"/>
+      <Annotation Term="OData.Description" String="This version was created to add actions to retrieve supported and specific log pages."/>
+      <EntityType Name="StoragePool" BaseType="StoragePool.v1_9_2.StoragePool"/>
+      <ComplexType Name="LogResponse">
+        <Annotation Term="OData.AdditionalProperties" Bool="false"/>
+        <Annotation Term="OData.Description" String="The response body for the `GetRawLogPage` action."/>
+        <Annotation Term="OData.LongDescription" String="This type shall contain the properties found in the response body for the `GetRawLogPage` action."/>
+        <Property Name="LogPage" Type="Edm.String" Nullable="false">
+          <Annotation Term="OData.Permissions" EnumMember="OData.Permission/Read"/>
+          <Annotation Term="OData.Description" String="The requested log page data as a Base64-encoded string."/>
+          <Annotation Term="OData.LongDescription" String="This property shall contain the requested log page data as a Base64-encoded string, with padding characters."/>
+          <Annotation Term="Redfish.Required"/>
+        </Property>
+      </ComplexType>
+      <ComplexType Name="LogTypesSupportedResponse">
+        <Annotation Term="OData.AdditionalProperties" Bool="false"/>
+        <Annotation Term="OData.Description" String="The response body for the `GetSupportedLogPages` action."/>
+        <Annotation Term="OData.LongDescription" String="This type shall contain the properties found in the response body for the `GetSupportedLogPages` action."/>
+        <Property Name="LogPagesSupported" Type="Collection(Edm.Int64)" Nullable="false">
+          <Annotation Term="OData.Permissions" EnumMember="OData.Permission/Read"/>
+          <Annotation Term="OData.Description" String="The identifiers of the supported log pages."/>
+          <Annotation Term="OData.LongDescription" String="This property shall contain an array of integers representing the identifiers of the supported log pages."/>
+          <Annotation Term="Redfish.Required"/>
+        </Property>
+      </ComplexType>
     </Schema>
 
   </edmx:DataServices>

@@ -117,8 +117,8 @@
 
 <edmx:Reference Uri="http://redfish.dmtf.org/schemas/v1/EthernetInterface_v1.xml">
   <edmx:Include Namespace="EthernetInterface"/>
-  <edmx:Include Namespace="EthernetInterface.v1_4_0"/>
   <edmx:Include Namespace="EthernetInterface.v1_7_0"/>
+  <edmx:Include Namespace="EthernetInterface.v1_4_0"/>
 </edmx:Reference>
 
 <edmx:Reference Uri="http://redfish.dmtf.org/schemas/v1/EthernetInterfaceCollection_v1.xml">
@@ -260,8 +260,8 @@
 
 <edmx:Reference Uri="http://redfish.dmtf.org/schemas/v1/Power_v1.xml">
   <edmx:Include Namespace="Power"/>
-  <edmx:Include Namespace="Power.v1_3_0"/>
   <edmx:Include Namespace="Power.v1_7_1"/>
+  <edmx:Include Namespace="Power.v1_3_0"/>
 </edmx:Reference>
 
 <edmx:Reference Uri="http://redfish.dmtf.org/schemas/v1/Processor_v1.xml">
@@ -331,8 +331,8 @@
 
 <edmx:Reference Uri="http://redfish.dmtf.org/schemas/swordfish/v1/StoragePoolMetrics_v1.xml">
   <edmx:Include Namespace="StoragePoolMetrics"/>
-  <edmx:Include Namespace="StoragePoolMetrics.v1_1_0"/>
   <edmx:Include Namespace="StoragePoolMetrics.v1_0_1"/>
+  <edmx:Include Namespace="StoragePoolMetrics.v1_1_0"/>
 </edmx:Reference>
 
 <edmx:Reference Uri="http://redfish.dmtf.org/schemas/swordfish/v1/StorageService_v1.xml">
@@ -346,8 +346,8 @@
 
 <edmx:Reference Uri="http://redfish.dmtf.org/schemas/swordfish/v1/StorageServiceMetrics_v1.xml">
   <edmx:Include Namespace="StorageServiceMetrics"/>
-  <edmx:Include Namespace="StorageServiceMetrics.v1_1_0"/>
   <edmx:Include Namespace="StorageServiceMetrics.v1_0_1"/>
+  <edmx:Include Namespace="StorageServiceMetrics.v1_1_0"/>
 </edmx:Reference>
 
 <edmx:Reference Uri="http://redfish.dmtf.org/schemas/swordfish/v1/StorageSystemCollection_v1.xml">
@@ -370,8 +370,8 @@
 
 <edmx:Reference Uri="http://redfish.dmtf.org/schemas/v1/Thermal_v1.xml">
   <edmx:Include Namespace="Thermal"/>
-  <edmx:Include Namespace="Thermal.v1_3_0"/>
   <edmx:Include Namespace="Thermal.v1_7_1"/>
+  <edmx:Include Namespace="Thermal.v1_3_0"/>
 </edmx:Reference>
 
 <edmx:Reference Uri="http://redfish.dmtf.org/schemas/v1/VLanNetworkInterface_v1.xml">
@@ -395,8 +395,8 @@
 
 <edmx:Reference Uri="http://redfish.dmtf.org/schemas/swordfish/v1/VolumeMetrics_v1.xml">
   <edmx:Include Namespace="VolumeMetrics"/>
-  <edmx:Include Namespace="VolumeMetrics.v1_2_0"/>
   <edmx:Include Namespace="VolumeMetrics.v1_1_1"/>
+  <edmx:Include Namespace="VolumeMetrics.v1_2_0"/>
 </edmx:Reference>
 <edmx:DataServices>
 

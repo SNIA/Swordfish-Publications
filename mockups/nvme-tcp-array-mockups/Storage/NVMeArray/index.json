@@ -122,5 +122,10 @@
         ]
     },
     "@odata.id": "/redfish/v1/Storage/NVMeArray",
-    "@Redfish.Copyright": "Copyright 2015-2026 SNIA. All rights reserved."
+    "@Redfish.Copyright": "Copyright 2015-2026 SNIA. All rights reserved.",
+    "Actions": {
+        "#Storage.ResetToDefaults": {
+            "target": "/redfish/v1/Storage/NVMeArray/Actions/Storage.ResetToDefaults"
+        }
+    }
 }

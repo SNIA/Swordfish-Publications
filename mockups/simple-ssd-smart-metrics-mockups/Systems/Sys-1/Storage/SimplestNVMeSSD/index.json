@@ -33,5 +33,10 @@
         ]
     },
     "@odata.id": "/redfish/v1/Systems/Sys-1/Storage/SimplestNVMeSSD",
-    "@Redfish.Copyright": "Copyright 2015-2026 SNIA. All rights reserved."
+    "@Redfish.Copyright": "Copyright 2015-2026 SNIA. All rights reserved.",
+    "Actions": {
+        "#Storage.ResetToDefaults": {
+            "target": "/redfish/v1/Systems/Sys-1/Storage/SimplestNVMeSSD/Actions/Storage.ResetToDefaults"
+        }
+    }
 }

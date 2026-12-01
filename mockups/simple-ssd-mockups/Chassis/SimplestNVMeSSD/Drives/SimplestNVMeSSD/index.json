@@ -1,5 +1,5 @@
 {
-    "@odata.type": "#Drive.v1_20_0.Drive",
+    "@odata.type": "#Drive.v1_23_0.Drive",
     "Name": "NVMe SSD Drive",
     "Id": "SimplestNVMeSSD",
     "BlockSizeBytes": 512,
@@ -55,6 +55,12 @@
         ]
     },
     "Actions": {
+        "#Drive.GetRawLogPage": {
+            "target": "/redfish/v1/Chassis/SimplestNVMeSSD/Drives/SimplestNVMeSSD/Actions/Drive.GetRawLogPage"
+        },
+        "#Drive.GetSupportedLogPages": {
+            "target": "/redfish/v1/Chassis/SimplestNVMeSSD/Drives/SimplestNVMeSSD/Actions/Drive.GetSupportedLogPages"
+        },
         "#Drive.Reset": {
             "target": "/redfish/v1/Chassis/SimplestNVMeSSD/Drives/SimplestNVMeSSD/Actions/Drive.Reset"
         },

@@ -221,7 +221,7 @@ components:
           description: An array of references to the drives which are dedicated spares
             for this StoragePool.
           items:
-            $ref: http://redfish.dmtf.org/schemas/v1/odata-v4.yaml#/components/schemas/odata-v4_idRef
+            $ref: http://redfish.dmtf.org/schemas/v1/Drive.yaml#/components/schemas/Drive_Drive
           readOnly: true
           type: array
           x-longDescription: The value of this property shall be a reference to the

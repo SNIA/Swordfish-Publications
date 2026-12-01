@@ -1,5 +1,5 @@
 {
-    "@odata.type": "#Volume.v1_10_0.Volume",
+    "@odata.type": "#Volume.v1_12_0.Volume",
     "Id": "Namespace2",
     "Name": "Namespace 2",
     "Description": "A Namespace is a quantity of non-volatile memory that may be formatted into logical blocks. When formatted, a namespace of size n is a collection of logical blocks with logical block addresses from 0 to (n-1). NVMe systems can support multiple namespaces.",
@@ -71,6 +71,14 @@
                 "@odata.id": "/redfish/v1/Storage/OpaqueArray/Controllers/NVMeIOController2"
             }
         ]
+    },
+    "Actions": {
+        "#Volume.GetRawLogPage": {
+            "target": "/redfish/v1/Storage/OpaqueArray/StoragePools/StoragePool1/AllocatedVolumes/Namespace2/Actions/Volume.GetRawLogPage"
+        },
+        "#Volume.GetSupportedLogPages": {
+            "target": "/redfish/v1/Storage/OpaqueArray/StoragePools/StoragePool1/AllocatedVolumes/Namespace2/Actions/Volume.GetSupportedLogPages"
+        }
     },
     "@odata.id": "/redfish/v1/Storage/OpaqueArray/StoragePools/StoragePool1/AllocatedVolumes/Namespace2",
     "@Redfish.Copyright": "Copyright 2015-2026 SNIA. All rights reserved."

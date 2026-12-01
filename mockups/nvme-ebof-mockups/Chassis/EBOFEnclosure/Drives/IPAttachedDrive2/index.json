@@ -1,5 +1,5 @@
 {
-    "@odata.type": "#Drive.v1_15_0.Drive",
+    "@odata.type": "#Drive.v1_23_0.Drive",
     "Name": "NVMe IPAttachedDrive Drive",
     "Id": "IPAttachedDrive",
     "BlockSizeBytes": 512,
@@ -52,6 +52,12 @@
         ]
     },
     "Actions": {
+        "#Drive.GetRawLogPage": {
+            "target": "/redfish/v1/Chassis/EBOFEnclosure/Drives/IPAttachedDrive2/Actions/Drive.GetRawLogPage"
+        },
+        "#Drive.GetSupportedLogPages": {
+            "target": "/redfish/v1/Chassis/EBOFEnclosure/Drives/IPAttachedDrive2/Actions/Drive.GetSupportedLogPages"
+        },
         "#Drive.Reset": {
             "target": "/redfish/v1/Chassis/IPAttachedDrive/Drives/IPAttachedDrive2/Actions/Drive.Reset"
         },

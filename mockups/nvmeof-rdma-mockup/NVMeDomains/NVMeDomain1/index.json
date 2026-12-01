@@ -1,5 +1,5 @@
 {
-    "@odata.type": "#NVMeDomain.v1_1_0.NVMeDomain",
+    "@odata.type": "#NVMeDomain.v1_3_0.NVMeDomain",
     "Id": "NVMeDomain1",
     "Name": "NVMeDomain 1",
     "Description": "NVMeDomain contains NVMe I/O controllers from two devices",
@@ -25,6 +25,14 @@
             "@odata.id": "/redfish/v1/NVMeDomains/NVMeDomain1/AvailableFirmwareImages/2"
         }
     ],
+    "Actions": {
+        "#NVMeDomain.GetRawLogPage": {
+            "target": "/redfish/v1/NVMeDomains/NVMeDomain1/Actions/NVMeDomain.GetRawLogPage"
+        },
+        "#NVMeDomain.GetSupportedLogPages": {
+            "target": "/redfish/v1/NVMeDomains/NVMeDomain1/Actions/NVMeDomain.GetSupportedLogPages"
+        }
+    },
     "@odata.id": "/redfish/v1/NVMeDomains/NVMeDomain1",
     "@Redfish.Copyright": "Copyright 2015-2026 SNIA. All rights reserved."
 }
